@@ -40,10 +40,14 @@ class TestV2Phase2And3(unittest.TestCase):
 
     def test_lesson_builder_save_load_duplicate_and_attach_asset(self) -> None:
         lesson, _rec = self.builder.build_default_lesson(
-            LessonConditions(story_id="nt_35", prep_minutes=30, teacher_count=2, age_profile="平均")
+            LessonConditions(story_id="nt_35", prep_minutes=30, teacher_count=2, age_profile="平均", parent_mode="不安排")
         )
-        self.assertEqual(lesson.total_minutes, 60)
-        self.assertEqual(len(lesson.stages), 5)
+        # 4 flexible stages with rest & regulation time, no rigid timer and no 親子回應
+        self.assertEqual(len(lesson.stages), 4)
+        stage_names = [s.name for s in lesson.stages]
+        self.assertIn("休息與調整", stage_names)
+        self.assertNotIn("親子回應", stage_names)
+        self.assertIn("自制力", lesson.teacher_notes)
         self.lesson_repo.save_lesson(lesson)
 
         sample_img = ImageResult(
@@ -67,7 +71,6 @@ class TestV2Phase2And3(unittest.TestCase):
         assert loaded is not None
         self.assertEqual(loaded.story_id, "nt_35")
         self.assertEqual(len(loaded.assets), 1)
-        self.assertIsNotNone(loaded.parent_guide)
 
         duplicated = self.lesson_repo.duplicate_lesson(lesson.id)
         self.assertIsNotNone(duplicated)
@@ -76,22 +79,19 @@ class TestV2Phase2And3(unittest.TestCase):
         self.assertIn("複本", duplicated.title_zh)
         self.assertEqual(len(duplicated.assets), 1)
 
-    def test_export_manager_generates_all_4_traditional_chinese_documents(self) -> None:
-        lesson, _rec = self.builder.build_default_lesson(LessonConditions(story_id="ot_22"))
+    def test_export_manager_generates_simplified_traditional_chinese_documents(self) -> None:
+        lesson, _rec = self.builder.build_default_lesson(LessonConditions(story_id="ot_22", parent_mode="不安排"))
         story = self.story_repo.get_story("ot_22")
         assert story is not None
         scenes = self.story_repo.get_scenes_for_story("ot_22")
 
         teacher_html = self.exporter.render_teacher_plan_html(lesson, story, scenes)
-        materials_html = self.exporter.render_materials_html(lesson)
-        parent_html = self.exporter.render_parent_guide_html(lesson, story)
         slides_html = self.exporter.render_slides_html(lesson, story)
 
         self.assertIn("大衛與歌利亞", teacher_html)
-        self.assertIn("3–4 歲幼兒引導", teacher_html)
-        self.assertIn("材料準備清單", materials_html)
-        self.assertIn("親子延伸卡", parent_html)
-        self.assertIn("今天我們學到", slides_html)
+        self.assertIn("自制力", teacher_html)
+        self.assertIn("休息與調整", teacher_html)
+        self.assertIn("今天記住一句話", slides_html)
 
 
 if __name__ == "__main__":

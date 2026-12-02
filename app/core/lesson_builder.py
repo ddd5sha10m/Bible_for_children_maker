@@ -74,39 +74,38 @@ class LessonBuilder:
         rec = self._rec_engine.recommend(conditions)
         story = rec.story
         scenes = self._story_repo.get_scenes_for_story(story.id)
-        scene_summary = " → ".join(sc.title_zh for sc in scenes) if scenes else story.summary
+        # Keep story narrative concise (top 3 key beats) so preschoolers grasp the main point quickly
+        key_beats = [sc.title_zh for sc in scenes[:3]] if scenes else [story.title_zh]
+        short_flow = " → ".join(key_beats)
 
-        worship_title = rec.worship_activity.title_zh if rec.worship_activity else "兒童讚美詩歌與禱告"
+        worship_title = rec.worship_activity.title_zh if rec.worship_activity else "兒童讚美詩歌"
         primary_title = rec.primary_activity.title_zh if rec.primary_activity else "故事互動遊戲"
-        backup_note = f"（備用活動：{rec.backup_activity.title_zh}）" if rec.backup_activity else ""
+        backup_note = f"（備用：{rec.backup_activity.title_zh}）" if rec.backup_activity else ""
 
+        # 4 flexible stages with NO rigid minute quotas and NO parent-response block;
+        # includes dedicated rest & emotional regulation time for 3-6 year-olds.
         stages = [
             LessonStage(
-                name="詩歌敬拜",
-                minutes=10,
-                content=f"暖身詩歌與禱告：{worship_title}",
+                name="暖身與詩歌",
+                minutes=0,
+                content=f"輕鬆開場、唱詩歌《{worship_title}》，練習跟著老師做動作與安靜坐好。",
                 activity_id=rec.worship_activity.id if rec.worship_activity else None,
             ),
             LessonStage(
-                name="核心信息",
-                minutes=15,
-                content=f"講述《{story.title_zh}》（{story.bible_reference}）：{scene_summary}",
+                name="簡明故事",
+                minutes=0,
+                content=f"用 3 個重點畫面講《{story.title_zh}》：{short_flow}（核心：{story.core_message or story.title_zh}）",
             ),
             LessonStage(
-                name="唱遊活動",
-                minutes=20,
-                content=f"主要活動：{primary_title}{backup_note}",
+                name="休息與調整",
+                minutes=0,
+                content="彈性喝水、上廁所、伸懶腰或深呼吸數到 3，讓孩子緩和情緒並準備好進入遊戲。",
+            ),
+            LessonStage(
+                name="主題活動與禱告",
+                minutes=0,
+                content=f"進行《{primary_title}》{backup_note}，練習排隊輪流與聽指令停頓，最後用 1 句簡短禱告結束。",
                 activity_id=rec.primary_activity.id if rec.primary_activity else None,
-            ),
-            LessonStage(
-                name="親子回應",
-                minutes=10,
-                content="複習記憶句、溫柔祝福禱告、發放 3–5 分鐘親子延伸卡。",
-            ),
-            LessonStage(
-                name="彈性緩衝",
-                minutes=5,
-                content="點名迎新、上廁所洗手、轉場與收拾安全整理。",
             ),
         ]
 
@@ -116,12 +115,18 @@ class LessonBuilder:
             "平均": "3–6 歲混齡",
         }.get(conditions.age_profile, "3–6 歲混齡")
 
+        self_control_tip = (
+            "【自制力培養提醒】3–6 歲幼兒自制力仍在發展中：活動前先用一句話約定規則，"
+            "多練習「排隊輪流、聽指令停頓、玩完慢慢深呼吸收心」，並隨時依孩子狀態安排短暫休息。"
+        )
+        combined_notes = f"{self_control_tip}\n{story.teaching_notes}".strip()
+
         lesson = LessonPlan(
             id=f"lesson_{uuid.uuid4().hex[:10]}",
             story_id=story.id,
-            title_zh=f"《{story.title_zh}》60 分鐘幼兒主日學教案",
+            title_zh=f"《{story.title_zh}》幼兒主日學彈性教案",
             target_age=age_label,
-            total_minutes=60,
+            total_minutes=0,
             teacher_count=conditions.teacher_count,
             prep_minutes=conditions.prep_minutes,
             core_message=story.core_message or story.summary,
@@ -132,7 +137,7 @@ class LessonBuilder:
             backup_activity=rec.backup_activity,
             materials=list(rec.materials_summary),
             parent_guide=rec.parent_guide,
-            teacher_notes=story.teaching_notes,
+            teacher_notes=combined_notes,
             status="draft",
         )
         return lesson, rec

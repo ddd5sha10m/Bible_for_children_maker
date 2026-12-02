@@ -42,7 +42,7 @@ class SearchPage(QWidget):
         top_bar.addWidget(back_btn)
         top_bar.addStretch(1)
 
-        self.create_lesson_btn = QPushButton("以此故事建立 60 分鐘教案")
+        self.create_lesson_btn = QPushButton("以此故事建立彈性教案")
         self.create_lesson_btn.setProperty("secondary", True)
         self.create_lesson_btn.clicked.connect(self._on_create_lesson)
         top_bar.addWidget(self.create_lesson_btn)

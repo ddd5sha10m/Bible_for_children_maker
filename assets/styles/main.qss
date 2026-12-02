@@ -1,19 +1,24 @@
-/* Bible Story Finder — 溫馨極簡繁體中文介面樣式 */
+/* Bible Story Finder / Sunday School Toolkit — 溫暖直覺繁體中文介面樣式 */
 
 QMainWindow, QDialog {
-    background-color: #FAF8F5;
-    color: #2C2A29;
+    background-color: #F7F5F0;
+    color: #262523;
     font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
     font-size: 14px;
 }
 
 QFrame#TopNavBar {
     background-color: #FFFFFF;
-    border-bottom: 1px solid #E6E0D8;
+    border-bottom: 1px solid #E5DFD5;
+}
+
+QFrame#BottomActionBar {
+    background-color: #FFFFFF;
+    border-top: 1px solid #E5DFD5;
 }
 
 QPushButton {
-    background-color: #3B6E8C;
+    background-color: #2E6B8A;
     color: #FFFFFF;
     border: none;
     border-radius: 8px;
@@ -22,57 +27,77 @@ QPushButton {
 }
 
 QPushButton:hover {
-    background-color: #2F5A73;
+    background-color: #23556F;
 }
 
 QPushButton:disabled {
-    background-color: #C7C2BA;
-    color: #F4F2EE;
+    background-color: #C9C3B8;
+    color: #F6F4F0;
 }
 
 QPushButton[secondary="true"] {
     background-color: #EFECE6;
-    color: #2C2A29;
+    color: #2E2C29;
 }
 
 QPushButton[secondary="true"]:hover {
-    background-color: #E2DDD4;
+    background-color: #E2DDD3;
+}
+
+QPushButton[nav_active="true"] {
+    background-color: #2E6B8A;
+    color: #FFFFFF;
 }
 
 QPushButton[chip="true"] {
-    background-color: #EEF5F9;
-    color: #2C5770;
-    border: 1px solid #C8DDE9;
+    background-color: #EBF4F8;
+    color: #245770;
+    border: 1px solid #C6DFEC;
     border-radius: 14px;
-    padding: 5px 12px;
+    padding: 5px 13px;
     font-weight: 500;
 }
 
 QPushButton[chip="true"]:hover {
-    background-color: #D9EAF4;
+    background-color: #D5E9F3;
 }
 
-QLineEdit, QComboBox, QTextEdit {
+QLineEdit, QComboBox, QTextEdit, QSpinBox {
     background-color: #FFFFFF;
-    border: 1px solid #D8D1C7;
+    border: 1px solid #D6CFC4;
     border-radius: 8px;
-    padding: 8px 12px;
+    padding: 7px 10px;
 }
 
-QLineEdit:focus, QComboBox:focus, QTextEdit:focus {
-    border: 1.5px solid #3B6E8C;
+QLineEdit:focus, QComboBox:focus, QTextEdit:focus, QSpinBox:focus {
+    border: 1.5px solid #2E6B8A;
 }
 
 QFrame#Card {
     background-color: #FFFFFF;
-    border: 1px solid #E6E0D8;
+    border: 1px solid #E6E0D6;
     border-radius: 12px;
 }
 
+QFrame#ActivityPreviewBox {
+    background-color: #F8FBFD;
+    border: 1px solid #D2E4EE;
+    border-radius: 10px;
+}
+
 QLabel#TitleLabel {
-    font-size: 22px;
+    font-size: 21px;
     font-weight: 700;
-    color: #1F3B4D;
+    color: #1C3A4B;
+}
+
+QLabel#SectionBadge {
+    background-color: #EBF4F8;
+    color: #1F516B;
+    border-radius: 6px;
+    padding: 3px 10px;
+    font-size: 13px;
+    font-weight: 700;
 }
 
 QLabel#SubtitleLabel {
@@ -96,4 +121,21 @@ QLabel#BadgeUnverified {
     padding: 2px 8px;
     font-size: 12px;
     font-weight: 600;
+}
+
+QListWidget {
+    background-color: #FFFFFF;
+    border: 1px solid #E6E0D6;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+QListWidget::item {
+    padding: 6px 8px;
+    border-radius: 6px;
+}
+
+QListWidget::item:selected {
+    background-color: #EBF4F8;
+    color: #1C3A4B;
 }

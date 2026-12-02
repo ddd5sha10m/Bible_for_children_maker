@@ -61,10 +61,11 @@ class MainWindow(QMainWindow):
         self._cache_service = CacheService()
 
         self.setWindowTitle("Sunday School Toolkit｜聖經故事素材與幼兒教案備課工具")
-        self.resize(1160, 780)
+        self.resize(1180, 800)
         self._load_stylesheet()
         self._build_ui()
         self._setup_hidden_admin_shortcut()
+        self._set_active_nav("home")
 
     def _load_stylesheet(self) -> None:
         qss_path = ASSETS_DIR / "styles" / "main.qss"
@@ -77,32 +78,30 @@ class MainWindow(QMainWindow):
         root_layout.setContentsMargins(0, 0, 0, 0)
         root_layout.setSpacing(0)
 
-        # Top navigation bar
+        # Top navigation bar with active-tab state
         nav = QFrame()
         nav.setObjectName("TopNavBar")
         nav_layout = QHBoxLayout(nav)
         nav_layout.setContentsMargins(20, 10, 20, 10)
+        nav_layout.setSpacing(10)
 
-        brand = QLabel("Sunday School Toolkit｜聖經故事素材與幼兒教案備課工具")
-        brand.setStyleSheet("font-size: 16px; font-weight: 700; color: #1F3B4D;")
+        brand = QLabel("Sunday School Toolkit｜幼兒主日學備課工具")
+        brand.setStyleSheet("font-size: 16px; font-weight: 700; color: #1C3A4B;")
         nav_layout.addWidget(brand)
         nav_layout.addStretch(1)
 
-        home_btn = QPushButton("首頁搜尋")
-        home_btn.setProperty("secondary", True)
-        home_btn.clicked.connect(self._go_home)
+        self.home_nav_btn = QPushButton("1. 找故事與插畫")
+        self.home_nav_btn.clicked.connect(self._go_home)
 
-        lesson_btn = QPushButton("教案產生器與匯出")
-        lesson_btn.setProperty("secondary", True)
-        lesson_btn.clicked.connect(self._go_lesson_planner)
+        self.lesson_nav_btn = QPushButton("2. 教案產生器與匯出")
+        self.lesson_nav_btn.clicked.connect(self._go_lesson_planner)
 
-        fav_btn = QPushButton("我的收藏")
-        fav_btn.setProperty("secondary", True)
-        fav_btn.clicked.connect(self._go_favorites)
+        self.fav_nav_btn = QPushButton("我的收藏")
+        self.fav_nav_btn.clicked.connect(self._go_favorites)
 
-        nav_layout.addWidget(home_btn)
-        nav_layout.addWidget(lesson_btn)
-        nav_layout.addWidget(fav_btn)
+        nav_layout.addWidget(self.home_nav_btn)
+        nav_layout.addWidget(self.lesson_nav_btn)
+        nav_layout.addWidget(self.fav_nav_btn)
         root_layout.addWidget(nav)
 
         # Stacked pages
@@ -142,6 +141,22 @@ class MainWindow(QMainWindow):
             lambda: self.stack.setCurrentWidget(self.search_page)
         )
         self.result_page.add_to_lesson_requested.connect(self._on_add_image_to_lesson)
+        self.lesson_page.search_images_for_story_requested.connect(
+            lambda sid: self._on_search_images_requested(sid, None)
+        )
+
+    def _set_active_nav(self, active: str) -> None:
+        mapping = {
+            "home": self.home_nav_btn,
+            "lesson": self.lesson_nav_btn,
+            "favorites": self.fav_nav_btn,
+        }
+        for key, btn in mapping.items():
+            is_active = key == active
+            btn.setProperty("nav_active", is_active)
+            btn.setProperty("secondary", not is_active)
+            btn.style().unpolish(btn)
+            btn.style().polish(btn)
 
     def _setup_hidden_admin_shortcut(self) -> None:
         if not DEFAULT_POLICY.enable_admin_mode:
@@ -157,14 +172,17 @@ class MainWindow(QMainWindow):
 
     def _go_home(self) -> None:
         self.home_page.refresh_data()
+        self._set_active_nav("home")
         self.stack.setCurrentWidget(self.home_page)
 
     def _go_lesson_planner(self) -> None:
         self.lesson_page.refresh_dropdowns()
+        self._set_active_nav("lesson")
         self.stack.setCurrentWidget(self.lesson_page)
 
     def _go_favorites(self) -> None:
         self.favorites_page.refresh()
+        self._set_active_nav("favorites")
         self.stack.setCurrentWidget(self.favorites_page)
 
     def _on_query_submitted(self, query: str) -> None:
@@ -182,10 +200,12 @@ class MainWindow(QMainWindow):
             themed = self._story_engine.search_by_teaching_point(query)
             if len(themed) > 1:
                 self.home_page.show_theme_results(query)
+                self._set_active_nav("home")
                 self.stack.setCurrentWidget(self.home_page)
                 return
 
         self.search_page.show_story(top.story, top.scenes, match=top, original_query=query)
+        self._set_active_nav("home")
         self.stack.setCurrentWidget(self.search_page)
 
     def _on_story_selected(self, story_id: str) -> None:
@@ -193,6 +213,7 @@ class MainWindow(QMainWindow):
         if not story:
             return
         self.search_page.show_story(story, scenes)
+        self._set_active_nav("home")
         self.stack.setCurrentWidget(self.search_page)
 
     def _on_search_images_requested(self, story_id: str, scene_id: Optional[str]) -> None:
@@ -201,11 +222,13 @@ class MainWindow(QMainWindow):
             return
         scene = next((sc for sc in scenes if sc.id == scene_id), None) if scene_id else None
         keywords = self._story_engine.get_english_keywords(story_id, scene_id=scene_id)
+        self._set_active_nav("home")
         self.stack.setCurrentWidget(self.result_page)
         self.result_page.start_search(story, scene, keywords)
 
     def _on_create_lesson_for_story(self, story_id: str) -> None:
         self.lesson_page.start_lesson_for_story(story_id)
+        self._set_active_nav("lesson")
         self.stack.setCurrentWidget(self.lesson_page)
 
     def _on_add_image_to_lesson(self, image: ImageResult, story_id: Optional[str]) -> None:
@@ -214,5 +237,5 @@ class MainWindow(QMainWindow):
             self,
             "已加入教案",
             f"已將圖片「{image.title[:40]}」加入《{lesson_title}》，\n"
-            "可切到「教案產生器與匯出」頁一鍵匯出教學簡報 PDF！",
+            "可切到「2. 教案產生器與匯出」一鍵匯出教學簡報 PDF！",
         )
