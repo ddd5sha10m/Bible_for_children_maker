@@ -1,0 +1,38 @@
+# Sprint 3 授權驗收抽查表（隨機 30 張可下載圖片）
+
+- 抽查來源圖庫：`Openverse` + `Wikimedia Commons`（`Openclipart` 依決策暫停使用）
+- 本次驗證總數：**70 張**（通過可下載：`37`｜授權證據不足轉僅顯示來源：`33`｜授權衝突排除：`0`）
+- 隨機抽取待人工確認：**30 張**（依規格書第 7 節：30 張全部確認通過後即可作為正式版授權驗收基準）
+
+| # | 故事 | 來源 | 圖片名稱 | 授權 | 系統驗證證據 | 原始頁面連結 | 人工確認 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 過紅海 | wikimedia | The crossing of the Red Sea | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Agnolo_Bronzino_-_The_crossing_of_the_Red_Sea_-_Google_Art_Project.jpg) | [ ] 通過 |
+| 2 | 挪亞方舟 | wikimedia | Noah's Ark by John Landis | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Noah%27s_Ark_by_John_Landis.jpg) | [ ] 通過 |
+| 3 | 耶穌降生 | wikimedia | Nativity icon | `CC0` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Nativity_icon.jpg) | [ ] 通過 |
+| 4 | 耶穌降生 | wikimedia | Nativity | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Master_of_the_Vy%C5%A1%C5%A1%C3%AD_Brod_Altarpiece_-_Nativity_-_Google_Art_Project.jpg) | [ ] 通過 |
+| 5 | 耶穌降生 | wikimedia | Left portal tympanum with Nativity, Sint-Jozefskerk, Os | `CC0` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Left_portal_tympanum_with_Nativity,_Sint-Jozefskerk,_Ostend,_2026.jpg) | [ ] 通過 |
+| 6 | 過紅海 | wikimedia | The crossing of the Red Sea | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Agnolo_Bronzino_-_The_crossing_of_the_Red_Sea_-_Google_Art_ProjectFXD.jpg) | [ ] 通過 |
+| 7 | 神創造天地 | wikimedia | Maitre de Rohan january | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Maitre_de_Rohan_january.jpg) | [ ] 通過 |
+| 8 | 過紅海 | wikimedia | Crossing the Red Sea, Roslin, 1266 | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Crossing_the_Red_Sea,_Roslin,_1266.jpg) | [ ] 通過 |
+| 9 | 神創造天地 | wikimedia | Figures 001 In the beginning God Created the Heaven and | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Figures_001_In_the_beginning_God_Created_the_Heaven_and_the_Earth.jpg) | [ ] 通過 |
+| 10 | 但以理在獅子坑 | wikimedia | Daniel in the Lions' Den | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Daniel_in_the_Lions%27_Den_(Peter_Paul_Rubens).jpg) | [ ] 通過 |
+| 11 | 但以理在獅子坑 | wikimedia | Daniel in the Lions' Den, by Briton Rivière, warmed ima | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Daniel_in_the_Lions%27_Den,_by_Briton_Rivi%C3%A8re,_warmed_image.jpg) | [ ] 通過 |
+| 12 | 過紅海 | wikimedia | Crossing the Red Sea | `CC0` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:George_Henry_Phillips_-_Crossing_the_Red_Sea_-_B1977.14.11391_-_Yale_Center_for_British_Art.jpg) | [ ] 通過 |
+| 13 | 耶穌降生 | wikimedia | Saint Joseph Church (Macon, GA) - stained glass, apse,  | `CC0` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Saint_Joseph_Church_(Macon,_GA)_-_stained_glass,_apse,_The_Nativity_of_Christ_-_detial.jpg) | [ ] 通過 |
+| 14 | 耶穌降生 | wikimedia | La Nativité de Jésus-Christ (The Nativity of Christ) | `CC0` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:La_Nativit%C3%A9_de_J%C3%A9sus-Christ_(The_Nativity_of_Christ)_MET_DP829310.jpg) | [ ] 通過 |
+| 15 | 但以理在獅子坑 | wikimedia | Daniel in the lions' den icon | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Daniel_in_the_lions%27_den_icon.jpg) | [ ] 通過 |
+| 16 | 挪亞方舟 | wikimedia | Noah's Ark | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Noahs_Ark.jpg) | [ ] 通過 |
+| 17 | 神創造天地 | wikimedia | Satan Before the Throne of God, from Illustrations of t | `CC0` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Satan_Before_the_Throne_of_God,_from_Illustrations_of_the_Book_of_Job_MET_DP816541.jpg) | [ ] 通過 |
+| 18 | 過紅海 | wikimedia | French: Le Passage de la mer Rouge The Crossing of the  | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:The_Crossing_of_The_Red_Sea.jpg) | [ ] 通過 |
+| 19 | 但以理在獅子坑 | wikimedia | Hosios Loukas (diakonikon) - Daniel in the lions' den 0 | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Hosios_Loukas_(diakonikon)_-_Daniel_in_the_lions%27_den_01.jpg) | [ ] 通過 |
+| 20 | 耶穌降生 | wikimedia | Nativity | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_St._Lorenz_Dreik%C3%B6nigsaltar_Geburt_01.jpg) | [ ] 通過 |
+| 21 | 但以理在獅子坑 | wikimedia | Daniel in the Lions Den, from 1896 Salon catalog | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Daniel_in_the_Lions_Den,_from_1896_Salon_catalog.jpg) | [ ] 通過 |
+| 22 | 神創造天地 | wikimedia | Illuminated Manuscript, Bible (part), Creation of the w | `CC0` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Illuminated_Manuscript,_Bible_(part),_Creation_of_the_world,_and_Eve,_Walters_Manuscript_W.805,_fol._6v.jpg) | [ ] 通過 |
+| 23 | 過紅海 | wikimedia | The crossing of the Red Sea (detail of Strozzi family c | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Agnolo_Bronzino_-_The_Crossing_of_the_Red_Sea_-_Detail_of_Strozzi_Coat_of_Arms.jpg) | [ ] 通過 |
+| 24 | 過紅海 | wikimedia | The crossing of the Red Sea | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Angelo_Bronzino_-_Crossing_of_the_Red_Sea_-_WGA03294.jpg) | [ ] 通過 |
+| 25 | 但以理在獅子坑 | wikimedia | Daniel in the Lions' Den | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Sir_Peter_Paul_Rubens_-_Daniel_in_the_Lions%27_Den_-_Google_Art_Project.jpg) | [ ] 通過 |
+| 26 | 但以理在獅子坑 | wikimedia | Daniel in the Lions' Den | `CC0` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Sir_Peter_Paul_Rubens,_Daniel_in_the_Lions%27_Den,_c._1614-1616,_NGA_50298.jpg) | [ ] 通過 |
+| 27 | 但以理在獅子坑 | wikimedia | Daniel in the Lions' Den, by Briton Rivière | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Daniel_in_the_Lions%27_Den,_by_Briton_Rivi%C3%A8re.jpg) | [ ] 通過 |
+| 28 | 但以理在獅子坑 | wikimedia | Daniel in the Lions' Den | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Daniel_in_the_Lion%27s_Den_c1615_Peter_Paul_Rubens.jpg) | [ ] 通過 |
+| 29 | 神創造天地 | wikimedia | Get Thee Behind Me, Satan | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Ilya_Repin_-_Get_Thee_Behind_Me,_Satan_-_1895.png) | [ ] 通過 |
+| 30 | 過紅海 | wikimedia | The Israelites after Crossing the Red Sea | `PDM` | Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過 | [原始頁](https://commons.wikimedia.org/wiki/File:Simon_de_Vos_-_The_Israelites_after_Crossing_the_Red_Sea_-_WGA25334.jpg) | [ ] 通過 |

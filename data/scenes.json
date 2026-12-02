@@ -1,0 +1,3656 @@
+[
+  {
+    "id": "ot_01_s1",
+    "story_id": "ot_01",
+    "title_zh": "神創造光與天地",
+    "keywords_en": [
+      "creation light sky earth",
+      "genesis day one light"
+    ],
+    "sequence": 1,
+    "bible_reference": "創世記 1:1–10",
+    "key_verse": "創世記 1:1「起初，神創造天地。」",
+    "teaching_points": [
+      "創造",
+      "敬畏神",
+      "秩序"
+    ],
+    "life_application": "看見陽光和天空時，記得感謝創造世界的大能天父。"
+  },
+  {
+    "id": "ot_01_s2",
+    "story_id": "ot_01",
+    "title_zh": "創造植物與日月星辰",
+    "keywords_en": [
+      "sun moon stars creation",
+      "plants trees genesis"
+    ],
+    "sequence": 2,
+    "bible_reference": "創世記 1:11–19",
+    "key_verse": "詩篇 19:1「諸天述說神的榮耀，穹蒼傳揚他的手段。」",
+    "teaching_points": [
+      "讚美",
+      "感恩",
+      "奇妙創造"
+    ],
+    "life_application": "抬頭看星星、太陽和花草時，可以開口讚美神的奇妙。"
+  },
+  {
+    "id": "ot_01_s3",
+    "story_id": "ot_01",
+    "title_zh": "創造海中生物與飛鳥走獸",
+    "keywords_en": [
+      "creation animals birds fish",
+      "genesis animals nature"
+    ],
+    "sequence": 3,
+    "bible_reference": "創世記 1:20–25",
+    "key_verse": "詩篇 104:24「耶和華啊，你所造的何其多！都是你用智慧造成的。」",
+    "teaching_points": [
+      "愛護生命",
+      "智慧",
+      "感恩"
+    ],
+    "life_application": "珍惜並善待每一隻小動物，因為牠們都是神細心創造的。"
+  },
+  {
+    "id": "ot_01_s4",
+    "story_id": "ot_01",
+    "title_zh": "神照自己形像造人並安息",
+    "keywords_en": [
+      "creation of man genesis",
+      "seventh day rest creation"
+    ],
+    "sequence": 4,
+    "bible_reference": "創世記 1:26–2:3",
+    "key_verse": "創世記 1:27「神就照著自己的形像造人。」",
+    "teaching_points": [
+      "自我價值",
+      "安息",
+      "恩典"
+    ],
+    "life_application": "每個人都是神獨一無二的寶貝，也要學習在主日好好休息親近神。"
+  },
+  {
+    "id": "ot_02_s1",
+    "story_id": "ot_02",
+    "title_zh": "美麗的伊甸園",
+    "keywords_en": [
+      "garden of eden paradise",
+      "adam eve garden animals"
+    ],
+    "sequence": 1,
+    "bible_reference": "創世記 2:8–25",
+    "key_verse": "創世記 2:15「耶和華神將那人安置在伊甸園，使他修理，看守。」",
+    "teaching_points": [
+      "責任",
+      "感恩",
+      "管家精神"
+    ],
+    "life_application": "用心照顧自己的東西與環境，做神眼中盡責的小管家。"
+  },
+  {
+    "id": "ot_02_s2",
+    "story_id": "ot_02",
+    "title_zh": "蛇引誘夏娃",
+    "keywords_en": [
+      "serpent tempts eve",
+      "tree of knowledge forbidden fruit"
+    ],
+    "sequence": 2,
+    "bible_reference": "創世記 3:1–5",
+    "key_verse": "雅各書 4:7「故此，你們要順服神。務要抵擋魔鬼，魔鬼就必離開你們逃跑了。」",
+    "teaching_points": [
+      "警醒",
+      "分辨對錯",
+      "順服"
+    ],
+    "life_application": "當有人鼓吹做不對的事時，要勇敢說不，選擇聽神的話。"
+  },
+  {
+    "id": "ot_02_s3",
+    "story_id": "ot_02",
+    "title_zh": "亞當與夏娃吃禁果",
+    "keywords_en": [
+      "adam and eve forbidden fruit",
+      "eve eating fruit bible"
+    ],
+    "sequence": 3,
+    "bible_reference": "創世記 3:6–13",
+    "key_verse": "羅馬書 3:23「因為世人都犯了罪，虧缺了神的榮耀。」",
+    "teaching_points": [
+      "誠實",
+      "承擔責任",
+      "順服"
+    ],
+    "life_application": "做錯事時不要推卸責任或躲起來，要誠實向神和大人認錯。"
+  },
+  {
+    "id": "ot_02_s4",
+    "story_id": "ot_02",
+    "title_zh": "離開伊甸園",
+    "keywords_en": [
+      "expulsion from garden of eden",
+      "adam and eve leaving eden"
+    ],
+    "sequence": 4,
+    "bible_reference": "創世記 3:21–24",
+    "key_verse": "創世記 3:21「耶和華神為亞當和他妻子用皮子做衣服給他們穿。」",
+    "teaching_points": [
+      "恩典",
+      "饒恕",
+      "神的愛"
+    ],
+    "life_application": "即使我們犯錯，神的愛和恩典仍然遮蓋並願意挽回我們。"
+  },
+  {
+    "id": "ot_03_s1",
+    "story_id": "ot_03",
+    "title_zh": "該隱耕地與亞伯牧羊",
+    "keywords_en": [
+      "cain farmer abel shepherd",
+      "abel tending sheep bible"
+    ],
+    "sequence": 1,
+    "bible_reference": "創世記 4:1–2",
+    "key_verse": "歌羅西書 3:23「無論做什麼，都要從心裡做，像是給主做的。」",
+    "teaching_points": [
+      "殷勤",
+      "誠心",
+      "敬拜"
+    ],
+    "life_application": "不論幫忙做家事或讀書，都存著甘心樂意的心做到最好。"
+  },
+  {
+    "id": "ot_03_s2",
+    "story_id": "ot_03",
+    "title_zh": "兩兄弟向神獻祭",
+    "keywords_en": [
+      "cain and abel sacrifice altar",
+      "abel offering lamb"
+    ],
+    "sequence": 2,
+    "bible_reference": "創世記 4:3–5",
+    "key_verse": "撒母耳記上 16:7「耶和華不像人看人：人是看外貌，耶和華是看內心。」",
+    "teaching_points": [
+      "真誠",
+      "奉獻",
+      "敬拜"
+    ],
+    "life_application": "神最看重我們愛他的真心，而不只是外表的表現。"
+  },
+  {
+    "id": "ot_03_s3",
+    "story_id": "ot_03",
+    "title_zh": "神勸戒生氣的該隱",
+    "keywords_en": [
+      "cain angry jealous bible",
+      "cain and abel talking"
+    ],
+    "sequence": 3,
+    "bible_reference": "創世記 4:6–8",
+    "key_verse": "以弗所書 4:26「生氣卻不要犯罪，不可含怒到日落。」",
+    "teaching_points": [
+      "情緒管理",
+      "忍耐",
+      "勝過嫉妒"
+    ],
+    "life_application": "心裡覺得生氣或嫉妒時，先停下來深呼吸禱告，不讓怒氣控制自己。"
+  },
+  {
+    "id": "ot_03_s4",
+    "story_id": "ot_03",
+    "title_zh": "該隱離開神的面",
+    "keywords_en": [
+      "cain wandering exile bible",
+      "cain leaving land of nod"
+    ],
+    "sequence": 4,
+    "bible_reference": "創世記 4:9–16",
+    "key_verse": "約翰一書 4:21「愛神的，也當愛弟兄，這是我們從神所受的命令。」",
+    "teaching_points": [
+      "愛護手足",
+      "和平",
+      "悔改"
+    ],
+    "life_application": "好好愛身邊的兄弟姊妹和同學，用溫柔代替比較和爭吵。"
+  },
+  {
+    "id": "ot_04_s1",
+    "story_id": "ot_04",
+    "title_zh": "神吩咐挪亞",
+    "keywords_en": [
+      "god speaks to noah",
+      "noah praying listening god"
+    ],
+    "sequence": 1,
+    "bible_reference": "創世記 6:9–14",
+    "key_verse": "創世記 6:9「挪亞是個義人，在當時的世代是個完全人。挪亞與神同行。」",
+    "teaching_points": [
+      "與神同行",
+      "順服",
+      "忠心"
+    ],
+    "life_application": "就算別人都做錯的事，我們仍然可以堅持做神喜悅的好孩子。"
+  },
+  {
+    "id": "ot_04_s2",
+    "story_id": "ot_04",
+    "title_zh": "建造方舟",
+    "keywords_en": [
+      "noah building the ark",
+      "wooden ark construction bible"
+    ],
+    "sequence": 2,
+    "bible_reference": "創世記 6:15–22",
+    "key_verse": "創世記 6:22「挪亞就這樣行。凡神所吩咐的，他都照樣行了。」",
+    "teaching_points": [
+      "忍耐",
+      "堅持",
+      "順服"
+    ],
+    "life_application": "建造方舟需要好多年，遇到困難或被取笑時仍要忍耐堅持做對的事。"
+  },
+  {
+    "id": "ot_04_s3",
+    "story_id": "ot_04",
+    "title_zh": "動物進入方舟",
+    "keywords_en": [
+      "animals entering noah's ark",
+      "two by two animals ark"
+    ],
+    "sequence": 3,
+    "bible_reference": "創世記 7:1–16",
+    "key_verse": "詩篇 91:2「我要論到耶和華說：他是我的避難所，是我的山寨，是我的神，是我所倚靠的。」",
+    "teaching_points": [
+      "保護",
+      "秩序",
+      "信靠"
+    ],
+    "life_application": "神細心安排並保護進入方舟的每一個生命，我們也可以安心倚靠他。"
+  },
+  {
+    "id": "ot_04_s4",
+    "story_id": "ot_04",
+    "title_zh": "洪水降臨",
+    "keywords_en": [
+      "noah's ark great flood rain",
+      "ark floating on flood water"
+    ],
+    "sequence": 4,
+    "bible_reference": "創世記 7:17–24",
+    "key_verse": "詩篇 46:1「神是我們的避難所，是我們的力量，是我們在患難中隨時的幫助。」",
+    "teaching_points": [
+      "平安",
+      "忍耐",
+      "等候神"
+    ],
+    "life_application": "在大風大雨或等待的時刻，相信神始終看顧，沒有忘記我們。"
+  },
+  {
+    "id": "ot_04_s5",
+    "story_id": "ot_04",
+    "title_zh": "彩虹之約",
+    "keywords_en": [
+      "noah's ark rainbow covenant",
+      "dove olive branch rainbow noah"
+    ],
+    "sequence": 5,
+    "bible_reference": "創世記 8:1–9:17",
+    "key_verse": "創世記 9:13「我把虹放在雲彩中，這就可作我與地立約的記號了。」",
+    "teaching_points": [
+      "信實",
+      "恩典",
+      "感恩"
+    ],
+    "life_application": "每次看見彩虹就想起神的信實與恩典，並像挪亞一樣向神獻上感謝。"
+  },
+  {
+    "id": "ot_05_s1",
+    "story_id": "ot_05",
+    "title_zh": "眾人同說一種語言",
+    "keywords_en": [
+      "people gathering shinar plain",
+      "ancient city builders bible"
+    ],
+    "sequence": 1,
+    "bible_reference": "創世記 11:1–2",
+    "key_verse": "詩篇 133:1「看哪，弟兄和睦同居是何等地善，何等地美！」",
+    "teaching_points": [
+      "合一",
+      "合作",
+      "謙卑"
+    ],
+    "life_application": "團結合作是美好的，但要記得把力量用來榮耀神而不是炫耀自己。"
+  },
+  {
+    "id": "ot_05_s2",
+    "story_id": "ot_05",
+    "title_zh": "建造通天巴別塔",
+    "keywords_en": [
+      "building tower of babel",
+      "tall brick tower babel"
+    ],
+    "sequence": 2,
+    "bible_reference": "創世記 11:3–4",
+    "key_verse": "箴言 16:18「驕傲在敗壞以先，狂心在跌倒之前。」",
+    "teaching_points": [
+      "謙卑",
+      "不驕傲",
+      "敬畏神"
+    ],
+    "life_application": "有好成績或才幹時保持謙卑，不自誇，把榮耀歸給幫助我們的神。"
+  },
+  {
+    "id": "ot_05_s3",
+    "story_id": "ot_05",
+    "title_zh": "神變亂眾人的語言",
+    "keywords_en": [
+      "confusion of languages babel",
+      "workers confused tower of babel"
+    ],
+    "sequence": 3,
+    "bible_reference": "創世記 11:5–7",
+    "key_verse": "箴言 3:5「你要專心仰賴耶和華，不可倚靠自己的聰明。」",
+    "teaching_points": [
+      "順服",
+      "倚靠神",
+      "謙卑"
+    ],
+    "life_application": "做決定前先問問神的心意，不靠自己的小聰明硬闖。"
+  },
+  {
+    "id": "ot_05_s4",
+    "story_id": "ot_05",
+    "title_zh": "人們分散到全地",
+    "keywords_en": [
+      "people scattering earth babel",
+      "tower of babel abandoned"
+    ],
+    "sequence": 4,
+    "bible_reference": "創世記 11:8–9",
+    "key_verse": "詩篇 117:1「萬國啊，你們都當讚美耶和華！萬民哪，你們都當頌讚他！」",
+    "teaching_points": [
+      "尊重多元",
+      "敬拜",
+      "接納"
+    ],
+    "life_application": "欣賞不同語言和文化的朋友，因為世界各國的人都是神所愛的。"
+  },
+  {
+    "id": "ot_06_s1",
+    "story_id": "ot_06",
+    "title_zh": "神呼召亞伯拉罕離開本鄉",
+    "keywords_en": [
+      "call of abraham bible",
+      "abraham listening to god"
+    ],
+    "sequence": 1,
+    "bible_reference": "創世記 12:1–3",
+    "key_verse": "希伯來書 11:8「亞伯拉罕因著信，蒙召的時候就遵命出去。」",
+    "teaching_points": [
+      "信心",
+      "順服",
+      "勇敢"
+    ],
+    "life_application": "當神帶領我們面對新環境（如新班級）時，勇敢帶著信心踏出第一步。"
+  },
+  {
+    "id": "ot_06_s2",
+    "story_id": "ot_06",
+    "title_zh": "亞伯拉罕憑信心啟程",
+    "keywords_en": [
+      "abraham journey desert caravan",
+      "abraham sarah camels tent"
+    ],
+    "sequence": 2,
+    "bible_reference": "創世記 12:4–6",
+    "key_verse": "詩篇 37:5「當將你的事交託耶和華，並倚靠他，他就必成全。」",
+    "teaching_points": [
+      "交託",
+      "勇敢",
+      "同行"
+    ],
+    "life_application": "離開熟悉的地方雖然會緊張，但把擔心交給神就能安心前行。"
+  },
+  {
+    "id": "ot_06_s3",
+    "story_id": "ot_06",
+    "title_zh": "抵達迦南地築壇敬拜",
+    "keywords_en": [
+      "abraham builds altar canaan",
+      "abraham worship altar"
+    ],
+    "sequence": 3,
+    "bible_reference": "創世記 12:7–9",
+    "key_verse": "詩篇 95:6「來啊，我們要屈身敬拜，在造我們的耶和華面前跪下。」",
+    "teaching_points": [
+      "敬拜",
+      "感恩",
+      "記念神"
+    ],
+    "life_application": "無論去到哪裡，都要把敬拜神和禱告放在生活的第一位。"
+  },
+  {
+    "id": "ot_06_s4",
+    "story_id": "ot_06",
+    "title_zh": "仰望星空領受應許",
+    "keywords_en": [
+      "abraham counting stars night sky",
+      "god promise stars abraham"
+    ],
+    "sequence": 4,
+    "bible_reference": "創世記 15:1–6",
+    "key_verse": "創世記 15:6「亞伯蘭信耶和華，耶和華就以此為他的義。」",
+    "teaching_points": [
+      "盼望",
+      "信心",
+      "忍耐等候"
+    ],
+    "life_application": "就算還看不見結果，也相信神的應許一定會按著他的時間實現。"
+  },
+  {
+    "id": "ot_07_s1",
+    "story_id": "ot_07",
+    "title_zh": "亞伯拉罕與以撒前往摩利亞山",
+    "keywords_en": [
+      "abraham and isaac walking mountain",
+      "isaac carrying wood"
+    ],
+    "sequence": 1,
+    "bible_reference": "創世記 22:1–8",
+    "key_verse": "箴言 3:6「在你一切所行的事上都要認定他，他必指引你的路。」",
+    "teaching_points": [
+      "順服",
+      "信靠",
+      "愛神"
+    ],
+    "life_application": "學習把最寶貴的心意交在神手中，相信神的帶領永遠最好。"
+  },
+  {
+    "id": "ot_07_s2",
+    "story_id": "ot_07",
+    "title_zh": "在山上築起祭壇",
+    "keywords_en": [
+      "abraham builds altar mount moriah",
+      "abraham and isaac altar"
+    ],
+    "sequence": 2,
+    "bible_reference": "創世記 22:9–10",
+    "key_verse": "馬太福音 22:37「你要盡心、盡性、盡意愛主你的神。」",
+    "teaching_points": [
+      "敬愛神",
+      "完全順服",
+      "信心"
+    ],
+    "life_application": "把愛神放在所有事情的最前面，用心回應天父的愛。"
+  },
+  {
+    "id": "ot_07_s3",
+    "story_id": "ot_07",
+    "title_zh": "天使及時呼叫阻止",
+    "keywords_en": [
+      "angel stops abraham sacrifice",
+      "angel calling abraham"
+    ],
+    "sequence": 3,
+    "bible_reference": "創世記 22:11–12",
+    "key_verse": "創世記 22:12「現在我知道你是敬畏神的了。」",
+    "teaching_points": [
+      "敬畏神",
+      "通過考驗",
+      "保護"
+    ],
+    "life_application": "神看見我們真心順服的心，並在最關鍵的時刻看顧我們。"
+  },
+  {
+    "id": "ot_07_s4",
+    "story_id": "ot_07",
+    "title_zh": "神預備公羊代替獻祭",
+    "keywords_en": [
+      "ram caught in thicket abraham",
+      "abraham isaac ram sacrifice"
+    ],
+    "sequence": 4,
+    "bible_reference": "創世記 22:13–19",
+    "key_verse": "創世記 22:14「亞伯拉罕給那地方起名叫『耶和華以勒』，意思就是耶和華必預備。」",
+    "teaching_points": [
+      "恩典",
+      "神的預備",
+      "感恩"
+    ],
+    "life_application": "相信神是「耶和華以勒」，他早已為我們的需要預備了恩典。"
+  },
+  {
+    "id": "ot_08_s1",
+    "story_id": "ot_08",
+    "title_zh": "一碗紅豆湯換長子名分",
+    "keywords_en": [
+      "esau jacob red stew bowl",
+      "jacob cooking lentil stew"
+    ],
+    "sequence": 1,
+    "bible_reference": "創世記 25:27–34",
+    "key_verse": "希伯來書 12:16「不可貪戀世俗，如以掃一樣，他因一點食物把自己長子的名分賣了。」",
+    "teaching_points": [
+      "珍惜祝福",
+      "節制",
+      "遠見"
+    ],
+    "life_application": "不要為了一時的貪玩或衝動，放棄更寶貴的品格與神的祝福。"
+  },
+  {
+    "id": "ot_08_s2",
+    "story_id": "ot_08",
+    "title_zh": "雅各領受以撒的祝福",
+    "keywords_en": [
+      "isaac blessing jacob",
+      "jacob disguised esau blessing"
+    ],
+    "sequence": 2,
+    "bible_reference": "創世記 27:1–29",
+    "key_verse": "箴言 12:22「說謊言的嘴為耶和華所憎惡，行事誠實的為他所喜悅。」",
+    "teaching_points": [
+      "誠實",
+      "不欺騙",
+      "正直"
+    ],
+    "life_application": "不靠說謊或作弊得到好處，因為誠實才能真正討神喜悅。"
+  },
+  {
+    "id": "ot_08_s3",
+    "story_id": "ot_08",
+    "title_zh": "雅各夢見通天梯子",
+    "keywords_en": [
+      "jacob's ladder angels dream",
+      "jacob sleeping stone pillow"
+    ],
+    "sequence": 3,
+    "bible_reference": "創世記 28:10–22",
+    "key_verse": "創世記 28:15「我也與你同在。你無論往哪裡去，我必保佑你。」",
+    "teaching_points": [
+      "恩典",
+      "神的同在",
+      "盼望"
+    ],
+    "life_application": "即使感到孤單害怕，神仍像天梯的異象一樣向我們顯出同在與恩典。"
+  },
+  {
+    "id": "ot_08_s4",
+    "story_id": "ot_08",
+    "title_zh": "兄弟重逢擁抱和好",
+    "keywords_en": [
+      "jacob and esau hugging reconciliation",
+      "brothers embracing bible"
+    ],
+    "sequence": 4,
+    "bible_reference": "創世記 33:1–11",
+    "key_verse": "以弗所書 4:32「並要以恩慈相待，存憐憫的心，彼此饒恕。」",
+    "teaching_points": [
+      "饒恕",
+      "和好",
+      "勇敢認錯"
+    ],
+    "life_application": "與家人朋友鬧彆扭時，勇敢先道歉或伸出手擁抱和好。"
+  },
+  {
+    "id": "ot_09_s1",
+    "story_id": "ot_09",
+    "title_zh": "雅各送約瑟彩衣",
+    "keywords_en": [
+      "joseph coat of many colors",
+      "jacob gives joseph colorful coat"
+    ],
+    "sequence": 1,
+    "bible_reference": "創世記 37:1–4",
+    "key_verse": "詩篇 139:14「我要稱謝你，因我受造奇妙可畏。」",
+    "teaching_points": [
+      "珍惜愛",
+      "謙卑",
+      "家庭關係"
+    ],
+    "life_application": "感受到家人疼愛時要心存感恩，同時也要體貼兄弟姊妹的感受。"
+  },
+  {
+    "id": "ot_09_s2",
+    "story_id": "ot_09",
+    "title_zh": "約瑟分享特別的夢",
+    "keywords_en": [
+      "joseph dream wheat sheaves stars",
+      "joseph telling brothers dream"
+    ],
+    "sequence": 2,
+    "bible_reference": "創世記 37:5–11",
+    "key_verse": "耶利米書 29:11「耶和華說：我知道我向你們所懷的意念是賜平安的意念，不是降災禍的意念，要叫你們末後有指望。」",
+    "teaching_points": [
+      "盼望",
+      "神的計畫",
+      "智慧說話"
+    ],
+    "life_application": "神在每個人生命中都有美好計畫，分享想法時也要學習謙卑與體貼。"
+  },
+  {
+    "id": "ot_09_s3",
+    "story_id": "ot_09",
+    "title_zh": "哥哥們把約瑟丟進坑裡",
+    "keywords_en": [
+      "joseph thrown into pit",
+      "joseph brothers jealous"
+    ],
+    "sequence": 3,
+    "bible_reference": "創世記 37:18–24",
+    "key_verse": "箴言 14:30「心中安靜是肉體的生命；嫉妒是骨中的朽爛。」",
+    "teaching_points": [
+      "勝過嫉妒",
+      "忍耐",
+      "保護"
+    ],
+    "life_application": "不嫉妒別人的優點，被誤會或委屈時仍要相信神在暗中看顧。"
+  },
+  {
+    "id": "ot_09_s4",
+    "story_id": "ot_09",
+    "title_zh": "約瑟被賣往埃及",
+    "keywords_en": [
+      "joseph sold to ishmaelites camels",
+      "joseph caravan egypt"
+    ],
+    "sequence": 4,
+    "bible_reference": "創世記 37:25–36",
+    "key_verse": "創世記 39:2「耶和華與他同在，他就百事順利。」",
+    "teaching_points": [
+      "忍耐",
+      "信靠",
+      "神的同在"
+    ],
+    "life_application": "就算遇到突如其來的困難，神依然與我們同在，不撇下我們。"
+  },
+  {
+    "id": "ot_10_s1",
+    "story_id": "ot_10",
+    "title_zh": "法老做了奇怪的夢",
+    "keywords_en": [
+      "pharaoh dream seven cows wheat",
+      "pharaoh sleeping dream egypt"
+    ],
+    "sequence": 1,
+    "bible_reference": "創世記 41:1–13",
+    "key_verse": "詩篇 37:7「你當默然倚靠耶和華，耐性等候他。」",
+    "teaching_points": [
+      "忍耐",
+      "等候神",
+      "忠心"
+    ],
+    "life_application": "在低谷或等待的時刻不要放棄，神正在預備改變的時機。"
+  },
+  {
+    "id": "ot_10_s2",
+    "story_id": "ot_10",
+    "title_zh": "約瑟靠神智慧為法老解夢",
+    "keywords_en": [
+      "joseph interpreting pharaoh dream",
+      "joseph before pharaoh"
+    ],
+    "sequence": 2,
+    "bible_reference": "創世記 41:14–36",
+    "key_verse": "創世記 41:16「約瑟回答法老說：這不在乎我，神必將平安的話回答法老。」",
+    "teaching_points": [
+      "謙卑",
+      "智慧",
+      "榮耀神"
+    ],
+    "life_application": "當別人稱讚我們聰明時，像約瑟一樣謙卑地說：這是神賜的智慧。"
+  },
+  {
+    "id": "ot_10_s3",
+    "story_id": "ot_10",
+    "title_zh": "約瑟受封為埃及宰相積存糧食",
+    "keywords_en": [
+      "joseph ruler of egypt chariot",
+      "egypt grain storehouses joseph"
+    ],
+    "sequence": 3,
+    "bible_reference": "創世記 41:37–57",
+    "key_verse": "路加福音 16:10「人在最小的事上忠心，在大事上也忠心。」",
+    "teaching_points": [
+      "忠心",
+      "預備",
+      "智慧管理"
+    ],
+    "life_application": "把今天交給我們的小任務做好，神就會託付更大的責任。"
+  },
+  {
+    "id": "ot_10_s4",
+    "story_id": "ot_10",
+    "title_zh": "約瑟與哥哥相認並饒恕他們",
+    "keywords_en": [
+      "joseph forgives his brothers",
+      "joseph hugging brothers egypt"
+    ],
+    "sequence": 4,
+    "bible_reference": "創世記 45:1–15",
+    "key_verse": "創世記 50:20「從前你們的意思是要害我，但神的意思原是好的。」",
+    "teaching_points": [
+      "饒恕",
+      "恩典",
+      "以善報惡"
+    ],
+    "life_application": "不記恨傷害過我們的人，用饒恕和恩典讓關係重新恢復溫暖。"
+  },
+  {
+    "id": "ot_11_s1",
+    "story_id": "ot_11",
+    "title_zh": "母親把小摩西放進蒲草箱",
+    "keywords_en": [
+      "baby moses in basket",
+      "mother placing moses basket"
+    ],
+    "sequence": 1,
+    "bible_reference": "出埃及記 2:1–3",
+    "key_verse": "詩篇 121:7「耶和華要保護你，免受一切的災害；他要保護你的性命。」",
+    "teaching_points": [
+      "信心",
+      "交託",
+      "勇敢"
+    ],
+    "life_application": "面對可怕的環境時，學習把最擔心的人事物交託在神的保護裡。"
+  },
+  {
+    "id": "ot_11_s2",
+    "story_id": "ot_11",
+    "title_zh": "姊姊米利暗在河邊看守",
+    "keywords_en": [
+      "miriam watching baby moses river",
+      "basket reeds nile river"
+    ],
+    "sequence": 2,
+    "bible_reference": "出埃及記 2:4",
+    "key_verse": "箴言 17:17「朋友乃時常親愛，弟兄為患難而生。」",
+    "teaching_points": [
+      "看顧家人",
+      "警醒",
+      "勇敢"
+    ],
+    "life_application": "像米利暗一樣細心照顧弟弟妹妹，在家人需要時勇敢伸出援手。"
+  },
+  {
+    "id": "ot_11_s3",
+    "story_id": "ot_11",
+    "title_zh": "法老女兒發現小摩西",
+    "keywords_en": [
+      "pharaoh's daughter finds baby moses",
+      "finding of moses nile"
+    ],
+    "sequence": 3,
+    "bible_reference": "出埃及記 2:5–6",
+    "key_verse": "詩篇 145:9「耶和華善待萬民，他的慈悲覆庇他一切所造的。」",
+    "teaching_points": [
+      "憐憫",
+      "恩典",
+      "奇妙安排"
+    ],
+    "life_application": "看見弱小或需要幫助的人時，存憐憫的心去關懷他們。"
+  },
+  {
+    "id": "ot_11_s4",
+    "story_id": "ot_11",
+    "title_zh": "小摩西平安長大",
+    "keywords_en": [
+      "mother nursing baby moses",
+      "pharaoh daughter adopting moses"
+    ],
+    "sequence": 4,
+    "bible_reference": "出埃及記 2:7–10",
+    "key_verse": "羅馬書 8:28「我們曉得萬事都互相效力，叫愛神的人得益處。」",
+    "teaching_points": [
+      "恩典",
+      "神的看顧",
+      "感恩"
+    ],
+    "life_application": "相信神能把看似危險的處境，變成充滿恩典的祝福。"
+  },
+  {
+    "id": "ot_12_s1",
+    "story_id": "ot_12",
+    "title_zh": "摩西在曠野牧羊",
+    "keywords_en": [
+      "moses shepherd sheep desert",
+      "moses tending flock midian"
+    ],
+    "sequence": 1,
+    "bible_reference": "出埃及記 3:1",
+    "key_verse": "詩篇 23:1「耶和華是我的牧者，我必不致缺乏。」",
+    "teaching_points": [
+      "忍耐",
+      "忠心",
+      "預備"
+    ],
+    "life_application": "在平凡的日常生活中安靜學習與預備，神正在塑造我們的心。"
+  },
+  {
+    "id": "ot_12_s2",
+    "story_id": "ot_12",
+    "title_zh": "看見燃燒卻未燒毀的荊棘",
+    "keywords_en": [
+      "moses burning bush fire",
+      "burning bush mountain exodus"
+    ],
+    "sequence": 2,
+    "bible_reference": "出埃及記 3:2–4",
+    "key_verse": "詩篇 46:10「你們要休息，要知道我是神！」",
+    "teaching_points": [
+      "專注",
+      "敬畏神",
+      "留心聽"
+    ],
+    "life_application": "放慢腳步安靜心靈，留心聆聽神透過聖經對我們說的話。"
+  },
+  {
+    "id": "ot_12_s3",
+    "story_id": "ot_12",
+    "title_zh": "神吩咐摩西脫下鞋來",
+    "keywords_en": [
+      "moses taking off sandals holy ground",
+      "moses kneeling burning bush"
+    ],
+    "sequence": 3,
+    "bible_reference": "出埃及記 3:5–6",
+    "key_verse": "出埃及記 3:5「當把你腳上的鞋脫下來，因為你所站之地是聖地。」",
+    "teaching_points": [
+      "敬畏神",
+      "尊重",
+      "謙卑"
+    ],
+    "life_application": "來到教會敬拜或禱告時，存著恭敬專心的態度親近神。"
+  },
+  {
+    "id": "ot_12_s4",
+    "story_id": "ot_12",
+    "title_zh": "神差派摩西拯救以色列人",
+    "keywords_en": [
+      "god calls moses staff",
+      "moses burning bush mission"
+    ],
+    "sequence": 4,
+    "bible_reference": "出埃及記 3:7–15",
+    "key_verse": "出埃及記 3:12「神說：我必與你同在。」",
+    "teaching_points": [
+      "勇敢",
+      "神的同在",
+      "勝過膽怯"
+    ],
+    "life_application": "覺得自己不夠厲害、不敢上台或不敢幫忙時，記得神應許與你同在。"
+  },
+  {
+    "id": "ot_13_s1",
+    "story_id": "ot_13",
+    "title_zh": "摩西與亞倫晉見法老",
+    "keywords_en": [
+      "moses aaron before pharaoh",
+      "let my people go moses"
+    ],
+    "sequence": 1,
+    "bible_reference": "出埃及記 7:1–13",
+    "key_verse": "使徒行傳 5:29「順從神，不順從人，是應當的。」",
+    "teaching_points": [
+      "勇敢",
+      "忠心傳話",
+      "順服"
+    ],
+    "life_application": "為對的事情勇敢發聲，即使對方很強大也不退縮。"
+  },
+  {
+    "id": "ot_13_s2",
+    "story_id": "ot_13",
+    "title_zh": "河水變血與青蛙等災難",
+    "keywords_en": [
+      "plagues of egypt frogs locusts",
+      "nile river blood plague"
+    ],
+    "sequence": 2,
+    "bible_reference": "出埃及記 7:14–10:29",
+    "key_verse": "詩篇 95:8「你們不可硬著心。」",
+    "teaching_points": [
+      "柔軟的心",
+      "悔改",
+      "順服"
+    ],
+    "life_application": "大人或聖經提醒我們改正錯誤時，不要硬著心腸，要願意立刻調整。"
+  },
+  {
+    "id": "ot_13_s3",
+    "story_id": "ot_13",
+    "title_zh": "以色列人預備逾越節",
+    "keywords_en": [
+      "passover doorpost israelites",
+      "passover meal exodus"
+    ],
+    "sequence": 3,
+    "bible_reference": "出埃及記 12:1–28",
+    "key_verse": "出埃及記 12:13「我一見這血，就越過你們去。」",
+    "teaching_points": [
+      "保護",
+      "恩典",
+      "拯救"
+    ],
+    "life_application": "感謝神在逾越節的保護，也預表耶穌用寶血帶給我們救恩。"
+  },
+  {
+    "id": "ot_13_s4",
+    "story_id": "ot_13",
+    "title_zh": "以色列百姓離開埃及",
+    "keywords_en": [
+      "israelites leaving egypt exodus",
+      "exodus crowd marching"
+    ],
+    "sequence": 4,
+    "bible_reference": "出埃及記 12:29–36",
+    "key_verse": "詩篇 107:1「你們要稱謝耶和華，因他本為善；他的慈愛永遠長存！」",
+    "teaching_points": [
+      "自由",
+      "拯救",
+      "感恩"
+    ],
+    "life_application": "記念神帶領我們走出困境的恩典，時常向他獻上感謝。"
+  },
+  {
+    "id": "ot_14_s1",
+    "story_id": "ot_14",
+    "title_zh": "雲柱火柱引導前行",
+    "keywords_en": [
+      "pillar of cloud and fire exodus",
+      "israelites desert red sea"
+    ],
+    "sequence": 1,
+    "bible_reference": "出埃及記 13:21–14:4",
+    "key_verse": "出埃及記 13:21「日間，耶和華在雲柱中領他們的路；夜間，在火柱中光照他們。」",
+    "teaching_points": [
+      "引導",
+      "平安",
+      "神的同在"
+    ],
+    "life_application": "不論白天黑夜，神都像雲柱火柱一樣引導並保護我們。"
+  },
+  {
+    "id": "ot_14_s2",
+    "story_id": "ot_14",
+    "title_zh": "埃及戰車緊追在後",
+    "keywords_en": [
+      "egyptian chariots chasing israelites",
+      "pharaoh army red sea"
+    ],
+    "sequence": 2,
+    "bible_reference": "出埃及記 14:5–14",
+    "key_verse": "出埃及記 14:13「不要懼怕，只管站住！看耶和華今天向你們所要施行的救恩。」",
+    "teaching_points": [
+      "勇敢",
+      "不懼怕",
+      "信靠"
+    ],
+    "life_application": "遇到看起來無路可走的難題時，先不要慌張，安靜禱告倚靠神。"
+  },
+  {
+    "id": "ot_14_s3",
+    "story_id": "ot_14",
+    "title_zh": "摩西伸杖紅海分開",
+    "keywords_en": [
+      "moses parting the red sea",
+      "moses staff red sea walls of water"
+    ],
+    "sequence": 3,
+    "bible_reference": "出埃及記 14:15–22",
+    "key_verse": "出埃及記 14:14「耶和華必為你們爭戰，你們只管靜默，不要作聲。」",
+    "teaching_points": [
+      "神蹟",
+      "順服",
+      "大能"
+    ],
+    "life_application": "神的大能超乎想像，他能在沒有路的地方為我們開出一條乾地。"
+  },
+  {
+    "id": "ot_14_s4",
+    "story_id": "ot_14",
+    "title_zh": "百姓平安走過乾地並讚美神",
+    "keywords_en": [
+      "israelites crossing red sea dry ground",
+      "miriam tambourine praising god"
+    ],
+    "sequence": 4,
+    "bible_reference": "出埃及記 14:23–15:21",
+    "key_verse": "出埃及記 15:2「耶和華是我的力量，我的詩歌，也成了我的拯救。」",
+    "teaching_points": [
+      "讚美",
+      "感恩",
+      "喜樂"
+    ],
+    "life_application": "經歷神的幫助後，記得開心唱詩讚美他、把好消息告訴別人。"
+  },
+  {
+    "id": "ot_15_s1",
+    "story_id": "ot_15",
+    "title_zh": "以色列人在曠野缺乏食物",
+    "keywords_en": [
+      "israelites hungry wilderness desert",
+      "exodus camp desert tents"
+    ],
+    "sequence": 1,
+    "bible_reference": "出埃及記 16:1–3",
+    "key_verse": "腓立比書 2:14「凡所行的，都不要發怨言，起爭論。」",
+    "teaching_points": [
+      "不抱怨",
+      "忍耐",
+      "感恩"
+    ],
+    "life_application": "遇到不順心或缺少東西時，用禱告代替抱怨，相信神知道我們的需要。"
+  },
+  {
+    "id": "ot_15_s2",
+    "story_id": "ot_15",
+    "title_zh": "神應許從天降下食物",
+    "keywords_en": [
+      "moses speaking to israelites desert",
+      "glory of god cloud wilderness"
+    ],
+    "sequence": 2,
+    "bible_reference": "出埃及記 16:4–12",
+    "key_verse": "馬太福音 6:31–32「你們需用的這一切東西，你們的天父是知道的。」",
+    "teaching_points": [
+      "信靠",
+      "天父的供應",
+      "平安"
+    ],
+    "life_application": "天父知道我們每天的需要，不用為明天過度擔心。"
+  },
+  {
+    "id": "ot_15_s3",
+    "story_id": "ot_15",
+    "title_zh": "清晨收集天降嗎哪與傍晚鵪鶉",
+    "keywords_en": [
+      "gathering manna from heaven",
+      "quail birds desert exodus"
+    ],
+    "sequence": 3,
+    "bible_reference": "出埃及記 16:13–21",
+    "key_verse": "馬太福音 6:11「我們日用的飲食，今日賜給我們。」",
+    "teaching_points": [
+      "感恩",
+      "恩典",
+      "天天倚靠"
+    ],
+    "life_application": "每一餐飯都是天父的恩典，吃飯前誠心謝飯、珍惜食物不浪費。"
+  },
+  {
+    "id": "ot_15_s4",
+    "story_id": "ot_15",
+    "title_zh": "學習守安息日與感恩",
+    "keywords_en": [
+      "israelites baskets manna sabbath",
+      "jar of manna bible"
+    ],
+    "sequence": 4,
+    "bible_reference": "出埃及記 16:22–35",
+    "key_verse": "出埃及記 20:8「當記念安息日，守為聖日。」",
+    "teaching_points": [
+      "順服",
+      "知足",
+      "安息"
+    ],
+    "life_application": "學習知足不貪心，並留出時間在主日開心敬拜天父。"
+  },
+  {
+    "id": "ot_16_s1",
+    "story_id": "ot_16",
+    "title_zh": "以色列人安營在西奈山下",
+    "keywords_en": [
+      "israelites camp mount sinai",
+      "mount sinai lightning cloud"
+    ],
+    "sequence": 1,
+    "bible_reference": "出埃及記 19:1–19",
+    "key_verse": "希伯來書 12:28「就當感恩，照神所喜悅的，用虔誠、敬畏的心事奉神。」",
+    "teaching_points": [
+      "敬畏神",
+      "預備心",
+      "專心"
+    ],
+    "life_application": "聚會和讀經前先安靜預備自己的心，迎接神的教導。"
+  },
+  {
+    "id": "ot_16_s2",
+    "story_id": "ot_16",
+    "title_zh": "摩西登上西奈山見神",
+    "keywords_en": [
+      "moses climbing mount sinai",
+      "moses praying on mountain"
+    ],
+    "sequence": 2,
+    "bible_reference": "出埃及記 19:20–25",
+    "key_verse": "詩篇 119:105「你的話是我腳前的燈，是我路上的光。」",
+    "teaching_points": [
+      "親近神",
+      "渴慕神的話",
+      "禱告"
+    ],
+    "life_application": "每天親近神讀一點聖經，讓神的話像明燈照亮我們的方向。"
+  },
+  {
+    "id": "ot_16_s3",
+    "story_id": "ot_16",
+    "title_zh": "神頒布十誡律法",
+    "keywords_en": [
+      "ten commandments stone tablets",
+      "two stone tablets sinai"
+    ],
+    "sequence": 3,
+    "bible_reference": "出埃及記 20:1–17",
+    "key_verse": "出埃及記 20:12「當孝敬父母，使你的日子在耶和華你神所賜你的地上得以長久。」",
+    "teaching_points": [
+      "愛神愛人",
+      "孝敬父母",
+      "守規矩"
+    ],
+    "life_application": "十誡不是束縛，而是神愛我們、保護我們過平安生活的指南。"
+  },
+  {
+    "id": "ot_16_s4",
+    "story_id": "ot_16",
+    "title_zh": "摩西手捧石版向百姓宣讀",
+    "keywords_en": [
+      "moses holding ten commandments",
+      "moses reading law to people"
+    ],
+    "sequence": 4,
+    "bible_reference": "出埃及記 20:18–21",
+    "key_verse": "約翰福音 14:15「你們若愛我，就必遵守我的命令。」",
+    "teaching_points": [
+      "順服",
+      "愛神",
+      "實踐"
+    ],
+    "life_application": "因為愛天父，我們甘心樂意遵守他的教導，做誠實有愛心的孩子。"
+  },
+  {
+    "id": "ot_17_s1",
+    "story_id": "ot_17",
+    "title_zh": "神向約書亞指示攻城方法",
+    "keywords_en": [
+      "joshua commander angel jericho",
+      "joshua looking at jericho walls"
+    ],
+    "sequence": 1,
+    "bible_reference": "約書亞記 6:1–5",
+    "key_verse": "約書亞記 1:9「你當剛強壯膽！不要懼怕，也不要驚惶，因為你無論往哪裡去，耶和華你的神必與你同在。」",
+    "teaching_points": [
+      "勇敢",
+      "信心",
+      "神的同在"
+    ],
+    "life_application": "面對像高牆一樣大的挑戰，記得神要我們剛強壯膽，他與我們同行。"
+  },
+  {
+    "id": "ot_17_s2",
+    "story_id": "ot_17",
+    "title_zh": "祭司抬約櫃吹角繞城六日",
+    "keywords_en": [
+      "marching around walls of jericho",
+      "priests ark of covenant trumpets"
+    ],
+    "sequence": 2,
+    "bible_reference": "約書亞記 6:6–14",
+    "key_verse": "希伯來書 11:30「以色列人因著信，圍繞耶利哥城七日，城牆就倒塌了。」",
+    "teaching_points": [
+      "忍耐",
+      "順服",
+      "安靜等候"
+    ],
+    "life_application": "就算神的方法看起來很不一樣，也要耐心一步一步照著去做。"
+  },
+  {
+    "id": "ot_17_s3",
+    "story_id": "ot_17",
+    "title_zh": "第七天繞城七次吹角呼喊",
+    "keywords_en": [
+      "blowing trumpets shouting jericho",
+      "joshua israelites blowing ram horns"
+    ],
+    "sequence": 3,
+    "bible_reference": "約書亞記 6:15–16",
+    "key_verse": "詩篇 47:1「萬民哪，你們都要拍掌，要用誇勝的聲音向神呼喊！」",
+    "teaching_points": [
+      "同心",
+      "讚美",
+      "勇敢"
+    ],
+    "life_application": "大家同心合意順服並讚美神，就能看見奇妙的突破。"
+  },
+  {
+    "id": "ot_17_s4",
+    "story_id": "ot_17",
+    "title_zh": "耶利哥城牆轟然倒塌",
+    "keywords_en": [
+      "walls of jericho falling down",
+      "collapse of jericho walls"
+    ],
+    "sequence": 4,
+    "bible_reference": "約書亞記 6:20–25",
+    "key_verse": "詩篇 20:7「有人靠車，有人靠馬，但我們要提到耶和華我們神的名。」",
+    "teaching_points": [
+      "得勝",
+      "信靠神",
+      "感恩"
+    ],
+    "life_application": "真正的得勝不是靠自己多厲害，而是全心倚靠全能的神。"
+  },
+  {
+    "id": "ot_18_s1",
+    "story_id": "ot_18",
+    "title_zh": "神在溪邊篩選三百勇士",
+    "keywords_en": [
+      "gideon soldiers drinking water river",
+      "gideon 300 men river"
+    ],
+    "sequence": 1,
+    "bible_reference": "士師記 7:1–8",
+    "key_verse": "哥林多後書 12:9「我的恩典夠你用的，因為我的能力是在人的軟弱上顯得完全。」",
+    "teaching_points": [
+      "恩典",
+      "謙卑",
+      "倚靠神"
+    ],
+    "life_application": "人少或覺得自己很弱小時不要怕，這正是看見神大能的好機會。"
+  },
+  {
+    "id": "ot_18_s2",
+    "story_id": "ot_18",
+    "title_zh": "分發號角、空瓶與火把",
+    "keywords_en": [
+      "gideon trumpets jars torches",
+      "gideon dividing 300 men"
+    ],
+    "sequence": 2,
+    "bible_reference": "士師記 7:15–18",
+    "key_verse": "撒迦利亞書 4:6「不是倚靠勢力，不是倚靠才能，乃是倚靠我的靈方能成事。」",
+    "teaching_points": [
+      "智慧",
+      "預備",
+      "同心"
+    ],
+    "life_application": "好好配合團隊的安排，每個人手上的小火把都能發光。"
+  },
+  {
+    "id": "ot_18_s3",
+    "story_id": "ot_18",
+    "title_zh": "夜裡打破空瓶高舉火把吹角",
+    "keywords_en": [
+      "gideon breaking jars holding torches",
+      "torches trumpets night battle bible"
+    ],
+    "sequence": 3,
+    "bible_reference": "士師記 7:19–20",
+    "key_verse": "馬太福音 5:16「你們的光也當這樣照在人前。」",
+    "teaching_points": [
+      "勇敢",
+      "發光",
+      "順服"
+    ],
+    "life_application": "在黑暗或困難的環境中勇敢站出來，為主發出溫暖的光芒。"
+  },
+  {
+    "id": "ot_18_s4",
+    "story_id": "ot_18",
+    "title_zh": "神使敵軍大亂逃跑得勝",
+    "keywords_en": [
+      "midianites fleeing gideon victory",
+      "gideon victory israel"
+    ],
+    "sequence": 4,
+    "bible_reference": "士師記 7:21–25",
+    "key_verse": "箴言 21:31「馬是為打仗之日預備的，得勝乃在乎耶和華。」",
+    "teaching_points": [
+      "得勝",
+      "榮耀神",
+      "感恩"
+    ],
+    "life_application": "事情成功時不誇耀自己，把一切榮耀和感謝歸給神。"
+  },
+  {
+    "id": "ot_19_s1",
+    "story_id": "ot_19",
+    "title_zh": "神賜給參孫無比的力量",
+    "keywords_en": [
+      "samson and the lion",
+      "strong samson bible"
+    ],
+    "sequence": 1,
+    "bible_reference": "士師記 13:24–14:6",
+    "key_verse": "以賽亞書 40:29「疲乏的，他賜能力；軟弱的，他加力量。」",
+    "teaching_points": [
+      "力量來源",
+      "勇敢",
+      "感恩"
+    ],
+    "life_application": "我們擁有的健康、才華和力量都是神賜的，要用來保護和幫助別人。"
+  },
+  {
+    "id": "ot_19_s2",
+    "story_id": "ot_19",
+    "title_zh": "參孫與大利拉的試探",
+    "keywords_en": [
+      "samson and delilah",
+      "delilah cutting samson hair"
+    ],
+    "sequence": 2,
+    "bible_reference": "士師記 16:4–20",
+    "key_verse": "箴言 4:23「你要保守你心，勝過保守一切。」",
+    "teaching_points": [
+      "警醒",
+      "守承諾",
+      "遠離試探"
+    ],
+    "life_application": "要珍惜對神的承諾，不因為好奇或別人的慫恿就做出讓神傷心的事。"
+  },
+  {
+    "id": "ot_19_s3",
+    "story_id": "ot_19",
+    "title_zh": "參孫悔改重新向神禱告",
+    "keywords_en": [
+      "samson praying between pillars",
+      "blind samson temple pillars"
+    ],
+    "sequence": 3,
+    "bible_reference": "士師記 16:21–28",
+    "key_verse": "詩篇 51:17「神啊，憂傷痛悔的心，你必不輕看。」",
+    "teaching_points": [
+      "悔改",
+      "禱告",
+      "恩典"
+    ],
+    "life_application": "就算跌倒失敗了，只要真心悔改向神禱告，神仍然願意施恩挽回。"
+  },
+  {
+    "id": "ot_19_s4",
+    "story_id": "ot_19",
+    "title_zh": "神再次賜力推倒神廟柱子",
+    "keywords_en": [
+      "samson pushing down pillars",
+      "samson destroys temple"
+    ],
+    "sequence": 4,
+    "bible_reference": "士師記 16:29–30",
+    "key_verse": "腓立比書 4:13「我靠著那加給我力量的，凡事都能做。」",
+    "teaching_points": [
+      "倚靠神",
+      "重新站起",
+      "勇敢"
+    ],
+    "life_application": "力量不在頭髮而在神身上，隨時向神支取重新站起來的勇氣。"
+  },
+  {
+    "id": "ot_20_s1",
+    "story_id": "ot_20",
+    "title_zh": "路得決定忠心陪伴拿俄米",
+    "keywords_en": [
+      "ruth and naomi walking road",
+      "ruth hugging naomi"
+    ],
+    "sequence": 1,
+    "bible_reference": "路得記 1:14–19",
+    "key_verse": "路得記 1:16「你往哪裡去，我也往哪裡去……你的神就是我的神。」",
+    "teaching_points": [
+      "忠心",
+      "孝順",
+      "愛心"
+    ],
+    "life_application": "在家人孤單或辛苦的時候不離不棄，用行動陪伴和照顧他們。"
+  },
+  {
+    "id": "ot_20_s2",
+    "story_id": "ot_20",
+    "title_zh": "路得在田裡殷勤拾取麥穗",
+    "keywords_en": [
+      "ruth gleaning wheat field",
+      "ruth barley harvest bible"
+    ],
+    "sequence": 2,
+    "bible_reference": "路得記 2:1–7",
+    "key_verse": "箴言 12:24「殷勤人的手必掌權。」",
+    "teaching_points": [
+      "殷勤",
+      "謙卑",
+      "忍耐"
+    ],
+    "life_application": "不怕工作辛苦，像路得一樣踏實努力，神看見我們每一份用心。"
+  },
+  {
+    "id": "ot_20_s3",
+    "story_id": "ot_20",
+    "title_zh": "波阿斯仁慈照顧路得",
+    "keywords_en": [
+      "ruth and boaz wheat field",
+      "boaz kind to ruth"
+    ],
+    "sequence": 3,
+    "bible_reference": "路得記 2:8–16",
+    "key_verse": "路得記 2:12「願耶和華照你所行的賞賜你！你來投靠耶和華以色列神的翅膀下。」",
+    "teaching_points": [
+      "仁慈",
+      "恩典",
+      "保護"
+    ],
+    "life_application": "像波阿斯一樣慷慨善待身邊需要幫助的人，成為別人的祝福。"
+  },
+  {
+    "id": "ot_20_s4",
+    "story_id": "ot_20",
+    "title_zh": "路得與波阿斯建立蒙福家庭",
+    "keywords_en": [
+      "ruth boaz baby obed",
+      "naomi holding baby ruth"
+    ],
+    "sequence": 4,
+    "bible_reference": "路得記 4:13–17",
+    "key_verse": "詩篇 37:4「又要以耶和華為樂，他就將你心裡所求的賜給你。」",
+    "teaching_points": [
+      "恩典",
+      "祝福",
+      "感恩"
+    ],
+    "life_application": "神記念忠心與孝順的人，並賜下超乎所求所想的幸福與恩典。"
+  },
+  {
+    "id": "ot_21_s1",
+    "story_id": "ot_21",
+    "title_zh": "小撒母耳在聖殿服事神",
+    "keywords_en": [
+      "young samuel serving temple",
+      "boy samuel priest eli"
+    ],
+    "sequence": 1,
+    "bible_reference": "撒母耳記上 3:1–3",
+    "key_verse": "提摩太前書 4:12「不可叫人小看你年輕，總要在言語、行為、愛心、信心、清潔上，都作信徒的榜樣。」",
+    "teaching_points": [
+      "服事神",
+      "忠心",
+      "小年紀大用處"
+    ],
+    "life_application": "年紀小也能服事神，從幫忙收椅子、遞聖經等小事開始就很棒。"
+  },
+  {
+    "id": "ot_21_s2",
+    "story_id": "ot_21",
+    "title_zh": "夜間聽見神呼喚名字",
+    "keywords_en": [
+      "boy samuel hearing voice night",
+      "samuel waking up bed temple"
+    ],
+    "sequence": 2,
+    "bible_reference": "撒母耳記上 3:4–8",
+    "key_verse": "約翰福音 10:27「我的羊聽我的聲音，我也認識他們，他們也跟著我。」",
+    "teaching_points": [
+      "敏銳",
+      "聆聽神",
+      "順服"
+    ],
+    "life_application": "練習安靜下來認識神的聲音，隨時預備好回應神的呼喚。"
+  },
+  {
+    "id": "ot_21_s3",
+    "story_id": "ot_21",
+    "title_zh": "以利教導撒母耳回應神",
+    "keywords_en": [
+      "eli teaching young samuel",
+      "boy samuel talking to eli"
+    ],
+    "sequence": 3,
+    "bible_reference": "撒母耳記上 3:8–9",
+    "key_verse": "箴言 1:8「我兒，要聽你父親的訓誨，不可離棄你母親的法則。」",
+    "teaching_points": [
+      "謙卑受教",
+      "尊重長輩",
+      "學習"
+    ],
+    "life_application": "不明白的時候虛心請教老師和爸媽，學習屬靈長輩的好榜樣。"
+  },
+  {
+    "id": "ot_21_s4",
+    "story_id": "ot_21",
+    "title_zh": "請說，僕人敬聽",
+    "keywords_en": [
+      "samuel praying speak lord",
+      "boy samuel listening god"
+    ],
+    "sequence": 4,
+    "bible_reference": "撒母耳記上 3:10–21",
+    "key_verse": "撒母耳記上 3:10「耶和華啊，請說，僕人敬聽！」",
+    "teaching_points": [
+      "順服",
+      "禱告",
+      "忠心"
+    ],
+    "life_application": "每天禱告時不只一直講自己的願望，也說：「主啊，請說，我願意聽！」"
+  },
+  {
+    "id": "ot_22_s1",
+    "story_id": "ot_22",
+    "title_zh": "歌利亞挑戰以色列人",
+    "keywords_en": [
+      "goliath giant challenging israelites",
+      "goliath armor spear bible"
+    ],
+    "sequence": 1,
+    "bible_reference": "撒母耳記上 17:4–11",
+    "key_verse": "詩篇 27:1「耶和華是我的亮光，是我的拯救，我還怕誰呢？」",
+    "teaching_points": [
+      "勇敢",
+      "不懼怕",
+      "敬畏神"
+    ],
+    "life_application": "遇到看似很強大、讓人害怕的困難時，不要被嚇倒，記得神比一切都大。"
+  },
+  {
+    "id": "ot_22_s2",
+    "story_id": "ot_22",
+    "title_zh": "大衛決定迎戰",
+    "keywords_en": [
+      "young david king saul",
+      "david picking five smooth stones"
+    ],
+    "sequence": 2,
+    "bible_reference": "撒母耳記上 17:32–40",
+    "key_verse": "撒母耳記上 17:37「耶和華救我脫離獅子和熊的爪，也必救我脫離這非利士人的手。」",
+    "teaching_points": [
+      "勇敢",
+      "信心",
+      "數算恩典"
+    ],
+    "life_application": "回想神過去保護我們的經歷，就能更有信心面對今天的挑戰。"
+  },
+  {
+    "id": "ot_22_s3",
+    "story_id": "ot_22",
+    "title_zh": "大衛使用甩石機弦",
+    "keywords_en": [
+      "david using sling stone",
+      "david facing goliath sling"
+    ],
+    "sequence": 3,
+    "bible_reference": "撒母耳記上 17:45–49",
+    "key_verse": "撒母耳記上 17:45「我來攻擊你，是靠著萬軍之耶和華的名。」",
+    "teaching_points": [
+      "倚靠神",
+      "勇敢",
+      "善用恩賜"
+    ],
+    "life_application": "用神給我們的專長和工具，奉主的名勇敢迎戰困難。"
+  },
+  {
+    "id": "ot_22_s4",
+    "story_id": "ot_22",
+    "title_zh": "歌利亞倒下",
+    "keywords_en": [
+      "goliath falling down stone",
+      "goliath defeated ground"
+    ],
+    "sequence": 4,
+    "bible_reference": "撒母耳記上 17:49–50",
+    "key_verse": "撒母耳記上 17:47「因為爭戰的勝敗全在乎耶和華。」",
+    "teaching_points": [
+      "得勝",
+      "神的大能",
+      "信心"
+    ],
+    "life_application": "在人看來不可能的事，只要倚靠神就能迎刃而解。"
+  },
+  {
+    "id": "ot_22_s5",
+    "story_id": "ot_22",
+    "title_zh": "大衛得勝",
+    "keywords_en": [
+      "david victory israelites cheering",
+      "young david triumphant"
+    ],
+    "sequence": 5,
+    "bible_reference": "撒母耳記上 17:51–54",
+    "key_verse": "詩篇 118:14「耶和華是我的力量，是我的詩歌，他也成了我的拯救。」",
+    "teaching_points": [
+      "讚美",
+      "謙卑",
+      "見證神"
+    ],
+    "life_application": "得勝以後把榮耀歸給神，並鼓勵身邊害怕的朋友一起相信神。"
+  },
+  {
+    "id": "ot_23_s1",
+    "story_id": "ot_23",
+    "title_zh": "神在夢中問所羅門想要什麼",
+    "keywords_en": [
+      "king solomon dream praying",
+      "solomon asking god for wisdom"
+    ],
+    "sequence": 1,
+    "bible_reference": "列王紀上 3:5–9",
+    "key_verse": "雅各書 1:5「你們中間若有缺少智慧的，應當求那厚賜與眾人、也不斥責人的神。」",
+    "teaching_points": [
+      "求智慧",
+      "謙卑",
+      "禱告"
+    ],
+    "life_application": "遇到難題不知道怎麼做時，先向神禱告求智慧，而不是只求玩具或獎勵。"
+  },
+  {
+    "id": "ot_23_s2",
+    "story_id": "ot_23",
+    "title_zh": "神喜悅並賜下極大智慧",
+    "keywords_en": [
+      "king solomon throne crown",
+      "wise king solomon bible"
+    ],
+    "sequence": 2,
+    "bible_reference": "列王紀上 3:10–15",
+    "key_verse": "箴言 9:10「敬畏耶和華是智慧的開端。」",
+    "teaching_points": [
+      "智慧",
+      "恩典",
+      "敬畏神"
+    ],
+    "life_application": "把討神喜悅放在第一位，神就會格外賜給我們滿滿的恩典與聰明。"
+  },
+  {
+    "id": "ot_23_s3",
+    "story_id": "ot_23",
+    "title_zh": "兩位母親來到王前爭奪嬰孩",
+    "keywords_en": [
+      "judgment of solomon two mothers",
+      "solomon two women baby"
+    ],
+    "sequence": 3,
+    "bible_reference": "列王紀上 3:16–25",
+    "key_verse": "箴言 2:6「因為耶和華賜人智慧，知識和聰明都由他口而出。」",
+    "teaching_points": [
+      "公正",
+      "觀察力",
+      "智慧"
+    ],
+    "life_application": "面對爭吵時不急著下定論，學習冷靜思考並求神給我們公平的眼光。"
+  },
+  {
+    "id": "ot_23_s4",
+    "story_id": "ot_23",
+    "title_zh": "辨出親生母親眾人敬服",
+    "keywords_en": [
+      "mother holding baby solomon",
+      "wisdom of solomon court"
+    ],
+    "sequence": 4,
+    "bible_reference": "列王紀上 3:26–28",
+    "key_verse": "哥林多前書 13:5「愛是不求自己的益處。」",
+    "teaching_points": [
+      "真愛",
+      "保護弱小",
+      "智慧"
+    ],
+    "life_application": "真正的愛是願意為對方著想、不讓對方受傷害，學習用愛解決問題。"
+  },
+  {
+    "id": "ot_24_s1",
+    "story_id": "ot_24",
+    "title_zh": "以利亞在迦密山召集眾人",
+    "keywords_en": [
+      "elijah mount carmel crowd",
+      "elijah speaking to israelites"
+    ],
+    "sequence": 1,
+    "bible_reference": "列王紀上 18:19–24",
+    "key_verse": "約書亞記 24:15「至於我和我家，我們必定事奉耶和華。」",
+    "teaching_points": [
+      "立場堅定",
+      "勇敢",
+      "忠心"
+    ],
+    "life_application": "清楚知道我們只敬拜獨一真神，不隨波逐流。"
+  },
+  {
+    "id": "ot_24_s2",
+    "story_id": "ot_24",
+    "title_zh": "巴力先知呼喊卻毫無回應",
+    "keywords_en": [
+      "prophets of baal altar",
+      "mount carmel baal prophets"
+    ],
+    "sequence": 2,
+    "bible_reference": "列王紀上 18:25–29",
+    "key_verse": "詩篇 115:3「然而我們的神在天上，都隨自己的意旨行事。」",
+    "teaching_points": [
+      "分辨真假",
+      "忍耐",
+      "信靠真神"
+    ],
+    "life_application": "只有創造天地的真神能真正聽見並回應我們的禱告。"
+  },
+  {
+    "id": "ot_24_s3",
+    "story_id": "ot_24",
+    "title_zh": "以利亞築壇澆水並向神禱告",
+    "keywords_en": [
+      "elijah pouring water altar",
+      "elijah praying altar mountain"
+    ],
+    "sequence": 3,
+    "bible_reference": "列王紀上 18:30–37",
+    "key_verse": "雅各書 5:16「義人祈禱所發的力量是大有功效的。」",
+    "teaching_points": [
+      "禱告",
+      "信心",
+      "勇敢"
+    ],
+    "life_application": "即使只有自己一個人站出來，也可以大膽向全能的神祈禱。"
+  },
+  {
+    "id": "ot_24_s4",
+    "story_id": "ot_24",
+    "title_zh": "天上降火眾人承認耶和華是真神",
+    "keywords_en": [
+      "fire from heaven elijah altar",
+      "elijah mount carmel fire"
+    ],
+    "sequence": 4,
+    "bible_reference": "列王紀上 18:38–40",
+    "key_verse": "列王紀上 18:39「耶和華是神！耶和華是神！」",
+    "teaching_points": [
+      "敬拜",
+      "神的大能",
+      "見證"
+    ],
+    "life_application": "看見神奇妙的作為時，開口稱讚並承認耶和華是唯一的真神。"
+  },
+  {
+    "id": "ot_25_s1",
+    "story_id": "ot_25",
+    "title_zh": "但以理堅持每天開窗禱告三次",
+    "keywords_en": [
+      "daniel praying by window",
+      "daniel kneeling prayer jerusalem"
+    ],
+    "sequence": 1,
+    "bible_reference": "但以理書 6:6–10",
+    "key_verse": "帖撒羅尼迦前書 5:17「不住地禱告。」",
+    "teaching_points": [
+      "忠心",
+      "禱告",
+      "勇敢"
+    ],
+    "life_application": "不管環境怎麼改變或別人怎麼看，每天固定向神禱告不間斷。"
+  },
+  {
+    "id": "ot_25_s2",
+    "story_id": "ot_25",
+    "title_zh": "但以理被投入獅子坑",
+    "keywords_en": [
+      "daniel thrown into lions den",
+      "king darius sad daniel"
+    ],
+    "sequence": 2,
+    "bible_reference": "但以理書 6:16–18",
+    "key_verse": "詩篇 56:3「我懼怕的時候要倚靠你。」",
+    "teaching_points": [
+      "勇敢",
+      "忍耐",
+      "交託"
+    ],
+    "life_application": "因為做對的事而被誤會或欺負時，不報復、不妥協，專心交託給神。"
+  },
+  {
+    "id": "ot_25_s3",
+    "story_id": "ot_25",
+    "title_zh": "天使封住獅子的口保護但以理",
+    "keywords_en": [
+      "daniel in the lions den angel",
+      "daniel peaceful with lions"
+    ],
+    "sequence": 3,
+    "bible_reference": "但以理書 6:19–22",
+    "key_verse": "詩篇 34:7「耶和華的使者在敬畏他的人四圍安營，搭救他們。」",
+    "teaching_points": [
+      "保護",
+      "平安",
+      "神蹟"
+    ],
+    "life_application": "相信神會差派天使看顧敬畏他的人，在黑夜裡也能有平安。"
+  },
+  {
+    "id": "ot_25_s4",
+    "story_id": "ot_25",
+    "title_zh": "國王歡喜救出但以理並讚美神",
+    "keywords_en": [
+      "daniel lifted out of lions den",
+      "king darius praising god daniel"
+    ],
+    "sequence": 4,
+    "bible_reference": "但以理書 6:23–28",
+    "key_verse": "但以理書 6:26「他是永遠長存的活神，他的國永不敗壞。」",
+    "teaching_points": [
+      "見證神",
+      "榮耀神",
+      "恩典"
+    ],
+    "life_application": "我們的忠心與好見證，能讓身邊還不認識神的人也看見神的奇妙。"
+  },
+  {
+    "id": "nt_26_s1",
+    "story_id": "nt_26",
+    "title_zh": "天使加百列奉差遣來到拿撒勒",
+    "keywords_en": [
+      "angel gabriel nazareth",
+      "angel appearing to mary"
+    ],
+    "sequence": 1,
+    "bible_reference": "路加福音 1:26–28",
+    "key_verse": "路加福音 1:28「蒙大恩的女子，我問你安，主和你同在了！」",
+    "teaching_points": [
+      "恩典",
+      "神的揀選",
+      "平安"
+    ],
+    "life_application": "神看見每一個謙卑愛他的人，並樂意把恩典賜給我們。"
+  },
+  {
+    "id": "nt_26_s2",
+    "story_id": "nt_26",
+    "title_zh": "天使預告聖嬰耶穌即將降生",
+    "keywords_en": [
+      "annunciation gabriel speaking mary",
+      "mary surprised angel"
+    ],
+    "sequence": 2,
+    "bible_reference": "路加福音 1:29–33",
+    "key_verse": "馬太福音 1:21「你要給他起名叫耶穌，因他要將自己的百姓從罪惡裡救出來。」",
+    "teaching_points": [
+      "救恩",
+      "盼望",
+      "恩典"
+    ],
+    "life_application": "耶穌的名字代表拯救，他來到世界是為了把我們從罪惡中救出來。"
+  },
+  {
+    "id": "nt_26_s3",
+    "story_id": "nt_26",
+    "title_zh": "天使宣告在神沒有難成的事",
+    "keywords_en": [
+      "annunciation light dove mary",
+      "angel comforting mary"
+    ],
+    "sequence": 3,
+    "bible_reference": "路加福音 1:34–37",
+    "key_verse": "路加福音 1:37「因為出於神的話，沒有一句不帶能力的。」",
+    "teaching_points": [
+      "信心",
+      "神的大能",
+      "盼望"
+    ],
+    "life_application": "在我們覺得不可能的事上，相信神的話充滿能力，沒有難成的事。"
+  },
+  {
+    "id": "nt_26_s4",
+    "story_id": "nt_26",
+    "title_zh": "馬利亞謙卑順服神的計畫",
+    "keywords_en": [
+      "mary praying humble annunciation",
+      "mary praising god"
+    ],
+    "sequence": 4,
+    "bible_reference": "路加福音 1:38",
+    "key_verse": "路加福音 1:38「我是主的使女，情願照你的話成就在我身上。」",
+    "teaching_points": [
+      "順服",
+      "謙卑",
+      "勇敢"
+    ],
+    "life_application": "像馬利亞一樣，願意對神的帶領說：「主啊，我願意！」"
+  },
+  {
+    "id": "nt_27_s1",
+    "story_id": "nt_27",
+    "title_zh": "約瑟與馬利亞前往伯利恆",
+    "keywords_en": [
+      "mary joseph donkey bethlehem",
+      "journey to bethlehem"
+    ],
+    "sequence": 1,
+    "bible_reference": "路加福音 2:1–5",
+    "key_verse": "彌迦書 5:2「伯利恆以法他啊……將來必有一位從你那裡出來，在以色列中為我作掌權的。」",
+    "teaching_points": [
+      "忍耐",
+      "信實",
+      "神的計畫"
+    ],
+    "life_application": "長途旅行雖然辛苦，但神正一步步成就他最美好的應許。"
+  },
+  {
+    "id": "nt_27_s2",
+    "story_id": "nt_27",
+    "title_zh": "耶穌誕生在馬槽裡",
+    "keywords_en": [
+      "baby jesus in manger",
+      "nativity mary joseph stable"
+    ],
+    "sequence": 2,
+    "bible_reference": "路加福音 2:6–7",
+    "key_verse": "路加福音 2:7「就生了頭胎的兒子，用布包起來，放在馬槽裡。」",
+    "teaching_points": [
+      "謙卑",
+      "恩典",
+      "耶穌的愛"
+    ],
+    "life_application": "萬王之王耶穌甘願降生在簡陋的馬槽裡，學習像他一樣謙卑不計較享受。"
+  },
+  {
+    "id": "nt_27_s3",
+    "story_id": "nt_27",
+    "title_zh": "天使向野地牧羊人報佳音",
+    "keywords_en": [
+      "angels appearing to shepherds night",
+      "shepherds sheep star sky"
+    ],
+    "sequence": 3,
+    "bible_reference": "路加福音 2:8–14",
+    "key_verse": "路加福音 2:10「不要懼怕！我報給你們大喜的信息，是關乎萬民的。」",
+    "teaching_points": [
+      "喜樂",
+      "平安",
+      "好消息"
+    ],
+    "life_application": "聖誕節最棒的禮物不是玩具，而是耶穌來到我們當中的好消息。"
+  },
+  {
+    "id": "nt_27_s4",
+    "story_id": "nt_27",
+    "title_zh": "牧羊人趕來敬拜聖嬰",
+    "keywords_en": [
+      "shepherds visiting baby jesus manger",
+      "nativity shepherds worship"
+    ],
+    "sequence": 4,
+    "bible_reference": "路加福音 2:15–20",
+    "key_verse": "路加福音 2:14「在至高之處榮耀歸與神！在地上平安歸與他所喜悅的人！」",
+    "teaching_points": [
+      "敬拜",
+      "分享好消息",
+      "感恩"
+    ],
+    "life_application": "像牧羊人一樣滿心歡喜敬拜耶穌，並把耶穌降生的喜樂告訴朋友。"
+  },
+  {
+    "id": "nt_28_s1",
+    "story_id": "nt_28",
+    "title_zh": "東方博士看見伯利恆之星",
+    "keywords_en": [
+      "wise men looking at bright star",
+      "magi star night sky"
+    ],
+    "sequence": 1,
+    "bible_reference": "馬太福音 2:1–2",
+    "key_verse": "耶利米書 29:13「你們尋求我，若專心尋求我，就必尋見。」",
+    "teaching_points": [
+      "渴慕尋求",
+      "留心觀察",
+      "信心"
+    ],
+    "life_application": "帶著好奇和專注的心認識耶穌，就會發現神一路都在引導我們。"
+  },
+  {
+    "id": "nt_28_s2",
+    "story_id": "nt_28",
+    "title_zh": "騎駱駝跟隨星辰前行",
+    "keywords_en": [
+      "three wise men camels desert star",
+      "magi journey following star"
+    ],
+    "sequence": 2,
+    "bible_reference": "馬太福音 2:9",
+    "key_verse": "詩篇 119:105「你的話是我腳前的燈，是我路上的光。」",
+    "teaching_points": [
+      "忍耐",
+      "堅持",
+      "跟隨引導"
+    ],
+    "life_application": "不怕路途遙遠，像博士跟隨明星一樣，堅持跟隨聖經的指引。"
+  },
+  {
+    "id": "nt_28_s3",
+    "story_id": "nt_28",
+    "title_zh": "找到小耶穌並俯伏敬拜",
+    "keywords_en": [
+      "wise men worshipping baby jesus",
+      "adoration of the magi"
+    ],
+    "sequence": 3,
+    "bible_reference": "馬太福音 2:10–11",
+    "key_verse": "馬太福音 2:10「他們看見那星，就大大地歡喜。」",
+    "teaching_points": [
+      "敬拜",
+      "謙卑",
+      "喜樂"
+    ],
+    "life_application": "遇見耶穌是生命中最大的喜樂，懷著敬畏與喜悅的心敬拜他。"
+  },
+  {
+    "id": "nt_28_s4",
+    "story_id": "nt_28",
+    "title_zh": "獻上黃金、乳香與沒藥",
+    "keywords_en": [
+      "wise men gifts gold frankincense myrrh",
+      "magi offering treasures jesus"
+    ],
+    "sequence": 4,
+    "bible_reference": "馬太福音 2:11–12",
+    "key_verse": "哥林多後書 9:7「因為捐得樂意的人是神所喜愛的。」",
+    "teaching_points": [
+      "奉獻",
+      "感恩",
+      "把最好的獻給神"
+    ],
+    "life_application": "我們可以把最寶貴的真心、時間與才幹當作禮物獻給耶穌。"
+  },
+  {
+    "id": "nt_29_s1",
+    "story_id": "nt_29",
+    "title_zh": "施洗約翰在約旦河傳道施洗",
+    "keywords_en": [
+      "john the baptist jordan river",
+      "john preaching river crowd"
+    ],
+    "sequence": 1,
+    "bible_reference": "馬太福音 3:1–12",
+    "key_verse": "馬太福音 3:2「天國近了，你們應當悔改！」",
+    "teaching_points": [
+      "悔改",
+      "謙卑",
+      "預備心"
+    ],
+    "life_application": "做錯事願意回頭改過，就是為耶穌預備乾淨心靈最好的方式。"
+  },
+  {
+    "id": "nt_29_s2",
+    "story_id": "nt_29",
+    "title_zh": "耶穌來到約旦河受洗",
+    "keywords_en": [
+      "baptism of jesus jordan river",
+      "john baptizing jesus water"
+    ],
+    "sequence": 2,
+    "bible_reference": "馬太福音 3:13–15",
+    "key_verse": "馬太福音 3:15「我們理當這樣盡諸般的義。」",
+    "teaching_points": [
+      "謙卑",
+      "順服",
+      "好榜樣"
+    ],
+    "life_application": "無罪的耶穌仍然謙卑受洗，教導我們遵守神的心意、作好榜樣。"
+  },
+  {
+    "id": "nt_29_s3",
+    "story_id": "nt_29",
+    "title_zh": "聖靈彷彿鴿子降在耶穌身上",
+    "keywords_en": [
+      "white dove descending baptism jesus",
+      "sky opening dove light jesus"
+    ],
+    "sequence": 3,
+    "bible_reference": "馬太福音 3:16",
+    "key_verse": "約翰福音 14:16「我要求父，父就另外賜給你們一位保惠師，叫他永遠與你們同在。」",
+    "teaching_points": [
+      "聖靈同在",
+      "平安",
+      "恩典"
+    ],
+    "life_application": "聖靈像溫柔的鴿子一樣降臨，陪伴並幫助我們過討神喜悅的生活。"
+  },
+  {
+    "id": "nt_29_s4",
+    "story_id": "nt_29",
+    "title_zh": "天父宣告這是我的愛子",
+    "keywords_en": [
+      "jesus baptized light from heaven",
+      "baptism of jesus dove"
+    ],
+    "sequence": 4,
+    "bible_reference": "馬太福音 3:17",
+    "key_verse": "馬太福音 3:17「這是我的愛子，我所喜悅的。」",
+    "teaching_points": [
+      "天父的愛",
+      "肯定",
+      "恩典"
+    ],
+    "life_application": "在耶穌裡我們也是天父所愛的孩子，記得天父深深喜悅你。"
+  },
+  {
+    "id": "nt_30_s1",
+    "story_id": "nt_30",
+    "title_zh": "漁夫在加利利海邊撒網補網",
+    "keywords_en": [
+      "fishermen boats sea of galilee",
+      "peter fishing nets boat"
+    ],
+    "sequence": 1,
+    "bible_reference": "馬太福音 4:18",
+    "key_verse": "歌羅西書 3:23「無論做什麼，都要從心裡做，像是給主做的。」",
+    "teaching_points": [
+      "殷勤",
+      "平凡中的忠心",
+      "預備"
+    ],
+    "life_application": "在日常讀書與生活中盡心盡力，神常在平凡時刻呼召我們。"
+  },
+  {
+    "id": "nt_30_s2",
+    "story_id": "nt_30",
+    "title_zh": "耶穌呼召他們跟從自己",
+    "keywords_en": [
+      "jesus calling fishermen shore",
+      "jesus talking to peter andrew"
+    ],
+    "sequence": 2,
+    "bible_reference": "馬太福音 4:19",
+    "key_verse": "馬太福音 4:19「耶穌對他們說：來跟從我，我要叫你們得人如得魚一樣。」",
+    "teaching_points": [
+      "跟從耶穌",
+      "使命",
+      "分享福音"
+    ],
+    "life_application": "耶穌邀請每個人跟隨他，並把他的愛分享給身邊還沒認識他的朋友。"
+  },
+  {
+    "id": "nt_30_s3",
+    "story_id": "nt_30",
+    "title_zh": "滿網的魚神蹟（路加福音記載）",
+    "keywords_en": [
+      "miraculous catch of fish boat",
+      "disciples full fishing net"
+    ],
+    "sequence": 3,
+    "bible_reference": "路加福音 5:4–7",
+    "key_verse": "路加福音 5:5「但依從你的話，我就下網。」",
+    "teaching_points": [
+      "順服",
+      "忍耐",
+      "神蹟"
+    ],
+    "life_application": "即使之前努力都沒收穫，仍然願意再試一次聽從耶穌的話，就看見祝福。"
+  },
+  {
+    "id": "nt_30_s4",
+    "story_id": "nt_30",
+    "title_zh": "門徒撇下漁網跟從耶穌",
+    "keywords_en": [
+      "disciples leaving nets following jesus",
+      "fishers of men jesus"
+    ],
+    "sequence": 4,
+    "bible_reference": "馬太福音 4:20–22",
+    "key_verse": "馬太福音 4:20「他們就立刻捨了網，跟從了他。」",
+    "teaching_points": [
+      "立刻順服",
+      "勇敢",
+      "放下"
+    ],
+    "life_application": "當耶穌呼召我們行善或服事時，不拖延，立刻歡喜回應。"
+  },
+  {
+    "id": "nt_31_s1",
+    "story_id": "nt_31",
+    "title_zh": "耶穌與母親參加迦拿婚宴",
+    "keywords_en": [
+      "wedding feast at cana",
+      "jesus mary wedding banquet"
+    ],
+    "sequence": 1,
+    "bible_reference": "約翰福音 2:1–3",
+    "key_verse": "羅馬書 12:15「與喜樂的人要同樂。」",
+    "teaching_points": [
+      "喜樂",
+      "參與生活",
+      "關懷"
+    ],
+    "life_application": "耶穌關心我們生活中的大小事，也喜歡和我們一起分享快樂。"
+  },
+  {
+    "id": "nt_31_s2",
+    "story_id": "nt_31",
+    "title_zh": "僕人遵命將六口石缸倒滿水",
+    "keywords_en": [
+      "servants pouring water stone jars",
+      "six stone water jars cana"
+    ],
+    "sequence": 2,
+    "bible_reference": "約翰福音 2:6–7",
+    "key_verse": "約翰福音 2:5「他告訴你們什麼，你們就做什麼。」",
+    "teaching_points": [
+      "順服",
+      "盡力配合",
+      "信心"
+    ],
+    "life_application": "像僕人把水缸裝得滿滿一樣，照耶穌的吩咐認真做到位。"
+  },
+  {
+    "id": "nt_31_s3",
+    "story_id": "nt_31",
+    "title_zh": "水奇妙地變成上好美酒",
+    "keywords_en": [
+      "jesus turns water into wine",
+      "pouring wine jar wedding cana"
+    ],
+    "sequence": 3,
+    "bible_reference": "約翰福音 2:8–9",
+    "key_verse": "哥林多後書 5:17「若有人在基督裡，他就是新造的人。」",
+    "teaching_points": [
+      "神蹟",
+      "恩典",
+      "更新改變"
+    ],
+    "life_application": "耶穌能把平淡的水變成最棒的美酒，也能把我們的生命變得更美好。"
+  },
+  {
+    "id": "nt_31_s4",
+    "story_id": "nt_31",
+    "title_zh": "眾人驚喜門徒更加信靠耶穌",
+    "keywords_en": [
+      "wedding guests amazed cana",
+      "first miracle jesus disciples"
+    ],
+    "sequence": 4,
+    "bible_reference": "約翰福音 2:10–11",
+    "key_verse": "約翰福音 2:11「顯出他的榮耀來，他的門徒就信他了。」",
+    "teaching_points": [
+      "信心",
+      "讚美",
+      "見證"
+    ],
+    "life_application": "看見耶穌的恩典與神蹟，讓我們的信心一天比一天更堅定。"
+  },
+  {
+    "id": "nt_32_s1",
+    "story_id": "nt_32",
+    "title_zh": "屋裡擠滿聽耶穌講道的人",
+    "keywords_en": [
+      "jesus teaching crowded house",
+      "four friends carrying paralyzed man"
+    ],
+    "sequence": 1,
+    "bible_reference": "馬可福音 2:1–3",
+    "key_verse": "加拉太書 6:2「你們各人的重擔要互相擔當，如此，就完全了基督的律法。」",
+    "teaching_points": [
+      "友愛",
+      "幫助弱小",
+      "同心"
+    ],
+    "life_application": "真正的好朋友會在同學受傷或需要幫助時，一起想辦法帶他到耶穌面前。"
+  },
+  {
+    "id": "nt_32_s2",
+    "story_id": "nt_32",
+    "title_zh": "四個朋友拆屋頂把癱子垂下去",
+    "keywords_en": [
+      "lowering paralyzed man through roof",
+      "friends roof ropes mat jesus"
+    ],
+    "sequence": 2,
+    "bible_reference": "馬可福音 2:4",
+    "key_verse": "馬可福音 2:5「耶穌見他們的信心。」",
+    "teaching_points": [
+      "勇敢",
+      "不放棄",
+      "創意與堅持"
+    ],
+    "life_application": "遇到困難堵住去路時不輕易放棄，同心堅持就能找到出路。"
+  },
+  {
+    "id": "nt_32_s3",
+    "story_id": "nt_32",
+    "title_zh": "耶穌看見信心赦罪並醫治他",
+    "keywords_en": [
+      "jesus healing paralyzed man",
+      "jesus speaking to paralytic"
+    ],
+    "sequence": 3,
+    "bible_reference": "馬可福音 2:5–11",
+    "key_verse": "詩篇 103:3「他赦免你的一切罪孽，醫治你的一切疾病。」",
+    "teaching_points": [
+      "恩典",
+      "饒恕",
+      "醫治"
+    ],
+    "life_application": "耶穌不只醫治身體的病痛，更用恩典赦免我們的罪、醫治我們的心。"
+  },
+  {
+    "id": "nt_32_s4",
+    "story_id": "nt_32",
+    "title_zh": "癱子拿起褥子歡喜站起行走",
+    "keywords_en": [
+      "healed man carrying mat walking",
+      "crowd praising god miracle"
+    ],
+    "sequence": 4,
+    "bible_reference": "馬可福音 2:12",
+    "key_verse": "詩篇 103:2「我的心哪，你要稱頌耶和華！不可忘記他的一切恩惠！」",
+    "teaching_points": [
+      "感恩",
+      "見證",
+      "喜樂"
+    ],
+    "life_application": "得著耶穌的幫助和醫治後，開心地向大家見證神的恩典。"
+  },
+  {
+    "id": "nt_33_s1",
+    "story_id": "nt_33",
+    "title_zh": "耶穌與門徒上船",
+    "keywords_en": [
+      "jesus and disciples getting into boat",
+      "wooden fishing boat galilee"
+    ],
+    "sequence": 1,
+    "bible_reference": "馬可福音 4:35–36",
+    "key_verse": "馬可福音 4:35「我們渡到那邊去吧。」",
+    "teaching_points": [
+      "同行",
+      "順服",
+      "平安"
+    ],
+    "life_application": "有耶穌在我們的船上同行，就可以安心展開每一天的旅程。"
+  },
+  {
+    "id": "nt_33_s2",
+    "story_id": "nt_33",
+    "title_zh": "風浪突然來襲",
+    "keywords_en": [
+      "storm waves boat sea of galilee",
+      "big storm dark clouds boat"
+    ],
+    "sequence": 2,
+    "bible_reference": "馬可福音 4:37",
+    "key_verse": "約翰福音 16:33「在世上你們有苦難，但你們可以放心，我已經勝了世界。」",
+    "teaching_points": [
+      "面對困難",
+      "信靠",
+      "不驚慌"
+    ],
+    "life_application": "生活有時會突然遇到像暴風雨一樣的難關，但別忘了耶穌就在身邊。"
+  },
+  {
+    "id": "nt_33_s3",
+    "story_id": "nt_33",
+    "title_zh": "門徒感到害怕",
+    "keywords_en": [
+      "scared disciples waking sleeping jesus",
+      "disciples afraid storm boat"
+    ],
+    "sequence": 3,
+    "bible_reference": "馬可福音 4:38",
+    "key_verse": "詩篇 56:3「我懼怕的時候要倚靠你。」",
+    "teaching_points": [
+      "禱告呼求",
+      "誠實面對害怕",
+      "信靠"
+    ],
+    "life_application": "害怕的時候不用硬撐，可以立刻向耶穌禱告呼求他的幫助。"
+  },
+  {
+    "id": "nt_33_s4",
+    "story_id": "nt_33",
+    "title_zh": "耶穌平靜風浪",
+    "keywords_en": [
+      "jesus calms the storm hands raised",
+      "peace be still jesus boat"
+    ],
+    "sequence": 4,
+    "bible_reference": "馬可福音 4:39",
+    "key_verse": "馬可福音 4:39「耶穌醒了，斥責風，向海說：住了吧！靜了吧！風就止住，大大地平靜了。」",
+    "teaching_points": [
+      "平安",
+      "神的大能",
+      "恩典"
+    ],
+    "life_application": "耶穌一句話就能平靜大風浪，也能讓我們緊張焦慮的心安靜下來。"
+  },
+  {
+    "id": "nt_33_s5",
+    "story_id": "nt_33",
+    "title_zh": "門徒驚訝",
+    "keywords_en": [
+      "calm sea amazed disciples boat",
+      "jesus disciples peaceful lake"
+    ],
+    "sequence": 5,
+    "bible_reference": "馬可福音 4:40–41",
+    "key_verse": "馬可福音 4:41「這到底是誰，連風和海也聽從他了？」",
+    "teaching_points": [
+      "敬畏耶穌",
+      "信心成長",
+      "讚美"
+    ],
+    "life_application": "經歷過風浪中的平安後，更加認識耶穌是掌管萬有的全能主。"
+  },
+  {
+    "id": "nt_34_s1",
+    "story_id": "nt_34",
+    "title_zh": "門徒夜裡划船遇見逆風",
+    "keywords_en": [
+      "disciples rowing boat night wind",
+      "boat rough sea night"
+    ],
+    "sequence": 1,
+    "bible_reference": "馬太福音 14:22–24",
+    "key_verse": "加拉太書 6:9「我們行善，不可喪志；若不灰心，到了時候就要收成。」",
+    "teaching_points": [
+      "忍耐",
+      "堅持",
+      "同心"
+    ],
+    "life_application": "逆風划船雖然很累，但堅持下去不要放棄，耶穌一直看見我們的努力。"
+  },
+  {
+    "id": "nt_34_s2",
+    "story_id": "nt_34",
+    "title_zh": "耶穌在水面上走向門徒",
+    "keywords_en": [
+      "jesus walking on water night",
+      "jesus walks on sea of galilee"
+    ],
+    "sequence": 2,
+    "bible_reference": "馬太福音 14:25–27",
+    "key_verse": "馬太福音 14:27「你們放心！是我，不要怕！」",
+    "teaching_points": [
+      "勇敢",
+      "平安",
+      "耶穌的同在"
+    ],
+    "life_application": "在黑夜或孤單感到害怕時，聽見耶穌溫柔的安慰：「是我，不要怕！」"
+  },
+  {
+    "id": "nt_34_s3",
+    "story_id": "nt_34",
+    "title_zh": "彼得下船走向耶穌卻因害怕下沉",
+    "keywords_en": [
+      "peter walking on water sinking",
+      "peter stepping out of boat"
+    ],
+    "sequence": 3,
+    "bible_reference": "馬太福音 14:28–30",
+    "key_verse": "希伯來書 12:2「仰望為我們信心創始成終的耶穌。」",
+    "teaching_points": [
+      "勇敢",
+      "專注耶穌",
+      "信心"
+    ],
+    "life_application": "跨出勇敢的一步時，把眼睛定睛在耶穌身上，就不會被周圍的風浪嚇倒。"
+  },
+  {
+    "id": "nt_34_s4",
+    "story_id": "nt_34",
+    "title_zh": "耶穌伸手拉住彼得一同上船",
+    "keywords_en": [
+      "jesus reaching hand saving peter",
+      "jesus helps peter water"
+    ],
+    "sequence": 4,
+    "bible_reference": "馬太福音 14:31–33",
+    "key_verse": "詩篇 138:7「你必伸手抵擋我仇敵的怒氣，你的右手也必救我。」",
+    "teaching_points": [
+      "恩典",
+      "即時拯救",
+      "禱告"
+    ],
+    "life_application": "快要撐不住或失敗時，大聲喊「主啊，救我！」，耶穌立刻伸手拉起我們。"
+  },
+  {
+    "id": "nt_35_s1",
+    "story_id": "nt_35",
+    "title_zh": "五千多人聚集聽耶穌講道",
+    "keywords_en": [
+      "jesus teaching large crowd hillside",
+      "crowd listening to jesus grass"
+    ],
+    "sequence": 1,
+    "bible_reference": "約翰福音 6:1–7",
+    "key_verse": "馬太福音 9:36「他看見許多的人，就憐憫他們。」",
+    "teaching_points": [
+      "憐憫",
+      "渴慕真理",
+      "關懷"
+    ],
+    "life_application": "耶穌看見每個人的需要，我們也要學習用溫柔的眼睛關心身邊的人。"
+  },
+  {
+    "id": "nt_35_s2",
+    "story_id": "nt_35",
+    "title_zh": "小男孩獻上五個餅和兩條魚",
+    "keywords_en": [
+      "boy offering five loaves two fish",
+      "basket five loaves two fish"
+    ],
+    "sequence": 2,
+    "bible_reference": "約翰福音 6:8–9",
+    "key_verse": "箴言 11:25「好施捨的，必得豐裕；滋潤人的，必得滋潤。」",
+    "teaching_points": [
+      "分享",
+      "慷慨",
+      "小奉獻大祝福"
+    ],
+    "life_application": "就算自己只有小小的五餅二魚，願意拿出來分享交給耶穌，就能祝福很多人。"
+  },
+  {
+    "id": "nt_35_s3",
+    "story_id": "nt_35",
+    "title_zh": "耶穌祝謝並分食物給眾人",
+    "keywords_en": [
+      "jesus blessing bread fish crowd",
+      "feeding the 5000 miracle"
+    ],
+    "sequence": 3,
+    "bible_reference": "約翰福音 6:10–11",
+    "key_verse": "帖撒羅尼迦前書 5:18「凡事謝恩，因為這是神在基督耶穌裡向你們所定的旨意。」",
+    "teaching_points": [
+      "感恩",
+      "神蹟",
+      "恩典"
+    ],
+    "life_application": "耶穌先祝謝才分餅，教導我們在飯前和日常生活中常常心存感謝。"
+  },
+  {
+    "id": "nt_35_s4",
+    "story_id": "nt_35",
+    "title_zh": "眾人吃飽還收拾滿十二個籃子",
+    "keywords_en": [
+      "twelve baskets leftover bread",
+      "disciples collecting baskets bread"
+    ],
+    "sequence": 4,
+    "bible_reference": "約翰福音 6:12–14",
+    "key_verse": "以弗所書 3:20「神能照著運行在我們心裡的大力充充足足地成就一切，超過我們所求所想的。」",
+    "teaching_points": [
+      "豐盛恩典",
+      "珍惜食物",
+      "不浪費"
+    ],
+    "life_application": "耶穌的恩典滿滿有餘，同時收拾剩下的零碎也教導我們珍惜食物不浪費。"
+  },
+  {
+    "id": "nt_36_s1",
+    "story_id": "nt_36",
+    "title_zh": "旅人遇盜受傷倒在路邊",
+    "keywords_en": [
+      "injured traveler road jericho",
+      "man robbed road bible"
+    ],
+    "sequence": 1,
+    "bible_reference": "路加福音 10:30",
+    "key_verse": "箴言 3:27「你手若有行善的力量，不可推辭，就當向那應得的人施行。」",
+    "teaching_points": [
+      "同理心",
+      "看見需要",
+      "關懷"
+    ],
+    "life_application": "留心觀察身邊受傷、被排擠或難過的同學，不視而不見。"
+  },
+  {
+    "id": "nt_36_s2",
+    "story_id": "nt_36",
+    "title_zh": "祭司與利未人繞道離開",
+    "keywords_en": [
+      "priest levite passing by road",
+      "good samaritan men walking past"
+    ],
+    "sequence": 2,
+    "bible_reference": "路加福音 10:31–32",
+    "key_verse": "雅各書 2:17「這樣，信心若沒有行為就是死的。」",
+    "teaching_points": [
+      "付諸行動",
+      "不冷漠",
+      "愛心"
+    ],
+    "life_application": "光懂聖經故事不夠，更要在別人需要幫忙時真正停下腳步伸出援手。"
+  },
+  {
+    "id": "nt_36_s3",
+    "story_id": "nt_36",
+    "title_zh": "好撒馬利亞人停下來包紮傷口",
+    "keywords_en": [
+      "good samaritan bandaging injured man",
+      "samaritan helping wounded man"
+    ],
+    "sequence": 3,
+    "bible_reference": "路加福音 10:33–34",
+    "key_verse": "路加福音 10:27「你要盡心、盡性、盡力、盡意愛主你的神，又要愛鄰舍如同自己。」",
+    "teaching_points": [
+      "憐憫",
+      "愛人如己",
+      "勇敢行善"
+    ],
+    "life_application": "不看對方的背景或是不是好朋友，只要需要幫助就是我們的鄰舍。"
+  },
+  {
+    "id": "nt_36_s4",
+    "story_id": "nt_36",
+    "title_zh": "扶上驢子送到客店悉心照顧",
+    "keywords_en": [
+      "good samaritan donkey inn",
+      "samaritan caring at inn"
+    ],
+    "sequence": 4,
+    "bible_reference": "路加福音 10:34–37",
+    "key_verse": "路加福音 10:37「耶穌說：你去照樣行吧。」",
+    "teaching_points": [
+      "慷慨",
+      "堅持關懷",
+      "實踐愛"
+    ],
+    "life_application": "幫助別人不只是做一半，而是真心照顧到底，把耶穌的愛活出來。"
+  },
+  {
+    "id": "nt_37_s1",
+    "story_id": "nt_37",
+    "title_zh": "小兒子帶著家產遠走他鄉",
+    "keywords_en": [
+      "prodigal son leaving home father",
+      "young man leaving with money"
+    ],
+    "sequence": 1,
+    "bible_reference": "路加福音 15:11–13",
+    "key_verse": "箴言 1:8「我兒，要聽你父親的訓誨。」",
+    "teaching_points": [
+      "珍惜家人",
+      "不任性",
+      "感恩"
+    ],
+    "life_application": "珍惜父母辛苦為我們預備的家與愛，不任性傷害愛我們的人。"
+  },
+  {
+    "id": "nt_37_s2",
+    "story_id": "nt_37",
+    "title_zh": "花光家產淪落去放豬",
+    "keywords_en": [
+      "prodigal son feeding pigs",
+      "sad son with pigs bible"
+    ],
+    "sequence": 2,
+    "bible_reference": "路加福音 15:14–16",
+    "key_verse": "路加福音 15:17「他醒悟過來。」",
+    "teaching_points": [
+      "醒悟",
+      "誠實面對錯誤",
+      "謙卑"
+    ],
+    "life_application": "做錯決定吃到苦頭時，勇敢面對自己的錯誤，回頭永遠不嫌晚。"
+  },
+  {
+    "id": "nt_37_s3",
+    "story_id": "nt_37",
+    "title_zh": "醒悟後踏上回家的路",
+    "keywords_en": [
+      "prodigal son walking home",
+      "son returning home road"
+    ],
+    "sequence": 3,
+    "bible_reference": "路加福音 15:17–20",
+    "key_verse": "約翰一書 1:9「我們若認自己的罪，神是信實的，是公義的，必要赦免我們的罪。」",
+    "teaching_points": [
+      "悔改",
+      "勇敢認錯",
+      "回轉"
+    ],
+    "life_application": "知道錯了就鼓起勇氣回家向爸媽和天父認錯，誠實說對不起。"
+  },
+  {
+    "id": "nt_37_s4",
+    "story_id": "nt_37",
+    "title_zh": "父親跑去擁抱並設宴慶祝",
+    "keywords_en": [
+      "father hugging prodigal son",
+      "return of the prodigal son feast"
+    ],
+    "sequence": 4,
+    "bible_reference": "路加福音 15:20–24",
+    "key_verse": "路加福音 15:20「相離還遠，他父親看見，就動了慈心，跑去抱著他的頸項，連連與他親嘴。」",
+    "teaching_points": [
+      "恩典",
+      "無條件的愛",
+      "饒恕"
+    ],
+    "life_application": "天父就像這位慈愛的爸爸，永遠張開雙臂用滿滿的恩典與饒恕迎接我們回家。"
+  },
+  {
+    "id": "nt_38_s1",
+    "story_id": "nt_38",
+    "title_zh": "牧羊人數點羊群發現少了一隻",
+    "keywords_en": [
+      "shepherd counting sheep flock",
+      "ninety nine sheep field"
+    ],
+    "sequence": 1,
+    "bible_reference": "路加福音 15:4",
+    "key_verse": "馬太福音 18:14「你們在天上的父也是這樣，不願意這小子裡失喪一個。」",
+    "teaching_points": [
+      "寶貴價值",
+      "細心看顧",
+      "神的愛"
+    ],
+    "life_application": "在天父眼中，每一個小朋友都無比寶貴，一個都不能少。"
+  },
+  {
+    "id": "nt_38_s2",
+    "story_id": "nt_38",
+    "title_zh": "翻山越嶺尋找迷失的小羊",
+    "keywords_en": [
+      "shepherd searching lost sheep hills",
+      "lost lamb thorns mountains"
+    ],
+    "sequence": 2,
+    "bible_reference": "路加福音 15:4",
+    "key_verse": "路加福音 19:10「人子來，為要尋找、拯救失喪的人。」",
+    "teaching_points": [
+      "堅持尋找",
+      "忍耐",
+      "愛心"
+    ],
+    "life_application": "耶穌為了找回我們不怕山高路險，顯出他永不放棄的愛。"
+  },
+  {
+    "id": "nt_38_s3",
+    "story_id": "nt_38",
+    "title_zh": "找到小羊歡喜扛在肩上",
+    "keywords_en": [
+      "good shepherd carrying lost sheep shoulders",
+      "jesus carrying lamb"
+    ],
+    "sequence": 3,
+    "bible_reference": "路加福音 15:5",
+    "key_verse": "詩篇 23:1「耶和華是我的牧者，我必不致缺乏。」",
+    "teaching_points": [
+      "恩典",
+      "保護",
+      "安慰"
+    ],
+    "life_application": "被耶穌溫柔扛在肩上是最安全的地方，受傷或迷路時快回到他懷裡。"
+  },
+  {
+    "id": "nt_38_s4",
+    "story_id": "nt_38",
+    "title_zh": "回家與鄰舍朋友一同歡喜",
+    "keywords_en": [
+      "shepherd celebrating found sheep",
+      "lost sheep found joy"
+    ],
+    "sequence": 4,
+    "bible_reference": "路加福音 15:6–7",
+    "key_verse": "路加福音 15:7「一個罪人悔改，在天上也要這樣為他歡喜。」",
+    "teaching_points": [
+      "喜樂",
+      "接納",
+      "慶祝"
+    ],
+    "life_application": "當同學改過變好或新朋友認識耶穌時，我們要由衷替他拍手歡喜。"
+  },
+  {
+    "id": "nt_39_s1",
+    "story_id": "nt_39",
+    "title_zh": "撒該個子矮小看不見耶穌",
+    "keywords_en": [
+      "zacchaeus crowd jericho",
+      "short man crowd jesus"
+    ],
+    "sequence": 1,
+    "bible_reference": "路加福音 19:1–3",
+    "key_verse": "撒母耳記上 16:7「耶和華不像人看人：人是看外貌，耶和華是看內心。」",
+    "teaching_points": [
+      "渴慕耶穌",
+      "不自卑",
+      "堅持"
+    ],
+    "life_application": "就算覺得自己個子小或常被別人不喜歡，仍然可以主動親近耶穌。"
+  },
+  {
+    "id": "nt_39_s2",
+    "story_id": "nt_39",
+    "title_zh": "撒該爬上桑樹觀看耶穌",
+    "keywords_en": [
+      "zacchaeus in sycamore tree",
+      "man climbing tree bible"
+    ],
+    "sequence": 2,
+    "bible_reference": "路加福音 19:4",
+    "key_verse": "詩篇 42:1「神啊，我的心切慕你，如鹿切慕溪水。」",
+    "teaching_points": [
+      "積極尋求",
+      "突破困難",
+      "熱情"
+    ],
+    "life_application": "為了更認識耶穌願意動腦筋、付出行動，像撒該爬上桑樹一樣熱切。"
+  },
+  {
+    "id": "nt_39_s3",
+    "story_id": "nt_39",
+    "title_zh": "耶穌抬頭呼喚撒該下來",
+    "keywords_en": [
+      "jesus looking up at zacchaeus tree",
+      "jesus calling zacchaeus"
+    ],
+    "sequence": 3,
+    "bible_reference": "路加福音 19:5–6",
+    "key_verse": "路加福音 19:5「撒該，快下來！今天我必住在你家裡。」",
+    "teaching_points": [
+      "恩典",
+      "接納",
+      "被神認識"
+    ],
+    "life_application": "耶穌叫得出每個人的名字，他主動用恩典接納願意親近他的人。"
+  },
+  {
+    "id": "nt_39_s4",
+    "story_id": "nt_39",
+    "title_zh": "耶穌到撒該家作客撒該悔改",
+    "keywords_en": [
+      "jesus eating at zacchaeus house",
+      "zacchaeus joyful giving poor"
+    ],
+    "sequence": 4,
+    "bible_reference": "路加福音 19:7–10",
+    "key_verse": "路加福音 19:8「我若訛詐了誰，就還他四倍。」",
+    "teaching_points": [
+      "悔改",
+      "誠實賠償",
+      "生命改變"
+    ],
+    "life_application": "真正的認錯會帶來行動的改變：把拿錯的還回去，並樂意幫助窮人。"
+  },
+  {
+    "id": "nt_40_s1",
+    "story_id": "nt_40",
+    "title_zh": "家長帶著孩子來找耶穌",
+    "keywords_en": [
+      "parents bringing children to jesus",
+      "children walking toward jesus"
+    ],
+    "sequence": 1,
+    "bible_reference": "馬可福音 10:13",
+    "key_verse": "詩篇 127:3「兒女是耶和華所賜的產業。」",
+    "teaching_points": [
+      "親近耶穌",
+      "家庭祝福",
+      "感恩"
+    ],
+    "life_application": "感謝帶我們認識耶穌的爸爸媽媽和老師，常把好朋友也帶到耶穌面前。"
+  },
+  {
+    "id": "nt_40_s2",
+    "story_id": "nt_40",
+    "title_zh": "門徒原本想攔阻孩子",
+    "keywords_en": [
+      "disciples stopping children jesus",
+      "jesus telling disciples let children come"
+    ],
+    "sequence": 2,
+    "bible_reference": "馬可福音 10:13–14",
+    "key_verse": "馬太福音 18:5「凡為我的名接待一個像這小孩子的，就是接待我。」",
+    "teaching_points": [
+      "尊重弱小",
+      "接納",
+      "友善"
+    ],
+    "life_application": "不要看輕年紀比自己小的弟弟妹妹，要溫柔友善地歡迎他們。"
+  },
+  {
+    "id": "nt_40_s3",
+    "story_id": "nt_40",
+    "title_zh": "耶穌歡迎小孩子到他身邊",
+    "keywords_en": [
+      "let the little children come to me",
+      "jesus welcoming smiling children"
+    ],
+    "sequence": 3,
+    "bible_reference": "馬可福音 10:14–15",
+    "key_verse": "馬可福音 10:14「讓小孩子到我這裡來，不要禁止他們，因為在神國的，正是這樣的人。」",
+    "teaching_points": [
+      "單純信心",
+      "謙卑",
+      "受神歡迎"
+    ],
+    "life_application": "耶穌最喜歡小朋友單純、誠實又相信他的心。"
+  },
+  {
+    "id": "nt_40_s4",
+    "story_id": "nt_40",
+    "title_zh": "耶穌抱起孩子按手祝福",
+    "keywords_en": [
+      "jesus blessing hugging children",
+      "jesus loves the little children"
+    ],
+    "sequence": 4,
+    "bible_reference": "馬可福音 10:16",
+    "key_verse": "馬可福音 10:16「於是抱著小孩子，給他們按手，為他們祝福。」",
+    "teaching_points": [
+      "天父的愛",
+      "祝福",
+      "平安"
+    ],
+    "life_application": "耶穌親自抱起並祝福小朋友，我們也可以常常為身邊的人禱告祝福。"
+  },
+  {
+    "id": "nt_41_s1",
+    "story_id": "nt_41",
+    "title_zh": "拉撒路生病去世姊妹哀傷",
+    "keywords_en": [
+      "mary martha weeping jesus",
+      "jesus comforting martha mary"
+    ],
+    "sequence": 1,
+    "bible_reference": "約翰福音 11:17–33",
+    "key_verse": "羅馬書 12:15「與哀哭的人要同哭。」",
+    "teaching_points": [
+      "同理心",
+      "安慰",
+      "交託"
+    ],
+    "life_application": "朋友難過生病時，陪伴在他身邊並把傷心事誠實告訴耶穌。"
+  },
+  {
+    "id": "nt_41_s2",
+    "story_id": "nt_41",
+    "title_zh": "耶穌來到墳墓前流淚並吩咐移開石頭",
+    "keywords_en": [
+      "jesus wept tomb stone",
+      "rolling stone away lazarus tomb"
+    ],
+    "sequence": 2,
+    "bible_reference": "約翰福音 11:34–39",
+    "key_verse": "約翰福音 11:35「耶穌哭了。」",
+    "teaching_points": [
+      "耶穌的愛",
+      "體恤",
+      "順服"
+    ],
+    "life_application": "耶穌完全懂得我們的眼淚與傷心，並邀請我們憑信心把心中的大石頭移開。"
+  },
+  {
+    "id": "nt_41_s3",
+    "story_id": "nt_41",
+    "title_zh": "耶穌大聲呼喚拉撒路出來",
+    "keywords_en": [
+      "lazarus come out tomb",
+      "jesus calling lazarus"
+    ],
+    "sequence": 3,
+    "bible_reference": "約翰福音 11:41–43",
+    "key_verse": "約翰福音 11:25「耶穌對她說：復活在我，生命也在我。」",
+    "teaching_points": [
+      "盼望",
+      "生命的主",
+      "信心"
+    ],
+    "life_application": "耶穌是賜生命的主，在看似絕望的時刻他仍能帶來全新的希望。"
+  },
+  {
+    "id": "nt_41_s4",
+    "story_id": "nt_41",
+    "title_zh": "拉撒路活過來走出墳墓",
+    "keywords_en": [
+      "raising of lazarus walking out",
+      "lazarus alive reunited sisters"
+    ],
+    "sequence": 4,
+    "bible_reference": "約翰福音 11:44",
+    "key_verse": "約翰福音 11:40「你若信，就必看見神的榮耀。」",
+    "teaching_points": [
+      "神蹟",
+      "感恩",
+      "見證"
+    ],
+    "life_application": "憑信心仰望耶穌，就會看見神在我們生命中彰顯榮耀與恩典。"
+  },
+  {
+    "id": "nt_42_s1",
+    "story_id": "nt_42",
+    "title_zh": "門徒牽來一匹小驢駒",
+    "keywords_en": [
+      "disciples bringing donkey colt",
+      "jesus donkey mount of olives"
+    ],
+    "sequence": 1,
+    "bible_reference": "馬太福音 21:1–7",
+    "key_verse": "路加福音 19:31「主要用他。」",
+    "teaching_points": [
+      "順服",
+      "樂意被使用",
+      "忠心"
+    ],
+    "life_application": "像那匹小驢駒一樣，願意把自己交給耶穌使用，就能參與神奇妙的計畫。"
+  },
+  {
+    "id": "nt_42_s2",
+    "story_id": "nt_42",
+    "title_zh": "耶穌騎著小驢進入耶路撒冷",
+    "keywords_en": [
+      "jesus riding donkey jerusalem",
+      "triumphal entry jesus donkey"
+    ],
+    "sequence": 2,
+    "bible_reference": "馬太福音 21:7–8",
+    "key_verse": "撒迦利亞書 9:9「看哪，你的王來到你這裡！他是公義的，並且施行拯救，謙謙和和地騎著驢。」",
+    "teaching_points": [
+      "謙卑",
+      "和平之君",
+      "溫柔"
+    ],
+    "life_application": "耶穌不是高傲的國王，而是溫柔謙卑的和平之君，學習像他一樣待人溫和。"
+  },
+  {
+    "id": "nt_42_s3",
+    "story_id": "nt_42",
+    "title_zh": "群眾鋪衣服與棕樹枝歡迎",
+    "keywords_en": [
+      "palm sunday crowd palm branches",
+      "coats palm branches road jesus"
+    ],
+    "sequence": 3,
+    "bible_reference": "馬太福音 21:8",
+    "key_verse": "詩篇 100:4「當稱謝進入他的門，當讚美進入他的院。」",
+    "teaching_points": [
+      "歡迎耶穌",
+      "奉獻",
+      "敬拜"
+    ],
+    "life_application": "打開心門熱烈歡迎耶穌作我們生命的小國王。"
+  },
+  {
+    "id": "nt_42_s4",
+    "story_id": "nt_42",
+    "title_zh": "眾人歡呼高喊和散那",
+    "keywords_en": [
+      "hosanna children waving palm branches",
+      "jerusalem crowd praising jesus"
+    ],
+    "sequence": 4,
+    "bible_reference": "馬太福音 21:9–11",
+    "key_verse": "馬太福音 21:9「和散那歸於大衛的子孫！奉主名來的是應當稱頌的！」",
+    "teaching_points": [
+      "讚美",
+      "喜樂",
+      "敬拜"
+    ],
+    "life_application": "小朋友也可以大聲唱詩讚美耶穌，因為耶穌最喜悅孩子的讚美聲。"
+  },
+  {
+    "id": "nt_43_s1",
+    "story_id": "nt_43",
+    "title_zh": "預備樓上的逾越節晚餐房間",
+    "keywords_en": [
+      "upper room table last supper",
+      "disciples preparing passover meal"
+    ],
+    "sequence": 1,
+    "bible_reference": "路加福音 22:7–13",
+    "key_verse": "哥林多前書 14:40「凡事都要規規矩矩地按著次序行。」",
+    "teaching_points": [
+      "服事",
+      "預備",
+      "同心"
+    ],
+    "life_application": "聚會或活動前樂意幫忙預備場地，就是愛主愛人的好表現。"
+  },
+  {
+    "id": "nt_43_s2",
+    "story_id": "nt_43",
+    "title_zh": "耶穌謙卑為門徒洗腳",
+    "keywords_en": [
+      "jesus washing disciples feet",
+      "basin towel jesus peter"
+    ],
+    "sequence": 2,
+    "bible_reference": "約翰福音 13:3–17",
+    "key_verse": "約翰福音 13:14「我是你們的主，你們的夫子，尚且洗你們的腳，你們也當彼此洗腳。」",
+    "teaching_points": [
+      "謙卑服事",
+      "愛心",
+      "不計較"
+    ],
+    "life_application": "像耶穌彎腰替門徒洗腳一樣，在班上主動做沒人想做的服務工作。"
+  },
+  {
+    "id": "nt_43_s3",
+    "story_id": "nt_43",
+    "title_zh": "耶穌與十二門徒同席吃晚餐",
+    "keywords_en": [
+      "the last supper twelve disciples",
+      "jesus dining with disciples"
+    ],
+    "sequence": 3,
+    "bible_reference": "路加福音 22:14–18",
+    "key_verse": "約翰福音 13:34「我賜給你們一條新命令，乃是叫你們彼此相愛。」",
+    "teaching_points": [
+      "彼此相愛",
+      "團契",
+      "珍惜"
+    ],
+    "life_application": "像耶穌愛我們一樣，真誠地去愛身邊每一位同學與家人。"
+  },
+  {
+    "id": "nt_43_s4",
+    "story_id": "nt_43",
+    "title_zh": "耶穌擘餅舉杯設立聖餐",
+    "keywords_en": [
+      "jesus breaking bread cup last supper",
+      "bread and wine communion bible"
+    ],
+    "sequence": 4,
+    "bible_reference": "路加福音 22:19–20",
+    "key_verse": "路加福音 22:19「你們也應當如此行，為的是記念我。」",
+    "teaching_points": [
+      "恩典",
+      "記念耶穌",
+      "感恩"
+    ],
+    "life_application": "每次看見聖餐就想起耶穌為我們捨命的愛，心中充滿感恩。"
+  },
+  {
+    "id": "nt_44_s1",
+    "story_id": "nt_44",
+    "title_zh": "耶穌背著十字架走向各各他",
+    "keywords_en": [
+      "jesus carrying the cross",
+      "simon of cyrene helping cross"
+    ],
+    "sequence": 1,
+    "bible_reference": "路加福音 23:26–27",
+    "key_verse": "約翰福音 15:13「人為朋友捨命，人的愛心沒有比這個大的。」",
+    "teaching_points": [
+      "捨己的愛",
+      "勇敢",
+      "順服"
+    ],
+    "life_application": "耶穌為了救我們勇敢走上十架道路，讓我們深刻體會他有多愛我們。"
+  },
+  {
+    "id": "nt_44_s2",
+    "story_id": "nt_44",
+    "title_zh": "耶穌被釘在十字架上禱告赦免",
+    "keywords_en": [
+      "three crosses on hill calvary",
+      "crucifixion sunset hill"
+    ],
+    "sequence": 2,
+    "bible_reference": "路加福音 23:33–34",
+    "key_verse": "路加福音 23:34「父啊！赦免他們；因為他們所做的，他們不曉得。」",
+    "teaching_points": [
+      "饒恕",
+      "忍耐",
+      "恩典"
+    ],
+    "life_application": "耶穌在最痛苦時仍為傷害他的人禱告，教導我們學習原諒別人。"
+  },
+  {
+    "id": "nt_44_s3",
+    "story_id": "nt_44",
+    "title_zh": "遍地黑暗耶穌交託靈魂",
+    "keywords_en": [
+      "crosses dark sky good friday",
+      "empty cross hill silhouette"
+    ],
+    "sequence": 3,
+    "bible_reference": "路加福音 23:44–46",
+    "key_verse": "羅馬書 5:8「惟有基督在我們還作罪人的時候為我們死，神的愛就在此向我們顯明了。」",
+    "teaching_points": [
+      "救恩",
+      "恩典",
+      "神的愛"
+    ],
+    "life_application": "十字架是神愛我們最大的證明，我們可以因耶穌白白領受赦免與恩典。"
+  },
+  {
+    "id": "nt_44_s4",
+    "story_id": "nt_44",
+    "title_zh": "約瑟將耶穌安葬在石墓中",
+    "keywords_en": [
+      "burial of jesus stone tomb",
+      "garden tomb closed stone"
+    ],
+    "sequence": 4,
+    "bible_reference": "路加福音 23:50–56",
+    "key_verse": "詩篇 30:5「一宿雖然有哭泣，早晨便必歡呼。」",
+    "teaching_points": [
+      "盼望",
+      "安靜等候",
+      "忠心"
+    ],
+    "life_application": "在看似黑暗難過的時刻不要絕望，因為復活的清晨很快就要來到。"
+  },
+  {
+    "id": "nt_45_s1",
+    "story_id": "nt_45",
+    "title_zh": "清晨婦女帶著香料來到墳墓",
+    "keywords_en": [
+      "women walking to tomb sunrise",
+      "easter morning garden tomb"
+    ],
+    "sequence": 1,
+    "bible_reference": "路加福音 24:1",
+    "key_verse": "馬可福音 16:1「買了香膏要去膏耶穌的身體。」",
+    "teaching_points": [
+      "愛主",
+      "忠心",
+      "清早親近神"
+    ],
+    "life_application": "像清早帶著香膏來到墳墓的婦女一樣，用真誠的心愛耶穌。"
+  },
+  {
+    "id": "nt_45_s2",
+    "story_id": "nt_45",
+    "title_zh": "發現大石頭滾開墳墓空了",
+    "keywords_en": [
+      "empty tomb rolled away stone",
+      "open stone tomb light"
+    ],
+    "sequence": 2,
+    "bible_reference": "路加福音 24:2–3",
+    "key_verse": "馬太福音 28:6「他不在這裡，照他所說的，已經復活了。」",
+    "teaching_points": [
+      "復活大能",
+      "盼望",
+      "得勝"
+    ],
+    "life_application": "空墳墓證明耶穌勝過了死亡，帶給我們永遠活著的盼望！"
+  },
+  {
+    "id": "nt_45_s3",
+    "story_id": "nt_45",
+    "title_zh": "天使宣告耶穌已經復活",
+    "keywords_en": [
+      "angels at empty tomb women",
+      "he is risen angel tomb"
+    ],
+    "sequence": 3,
+    "bible_reference": "路加福音 24:4–8",
+    "key_verse": "路加福音 24:5–6「為什麼在死人中找活人呢？他不在這裡，已經復活了。」",
+    "teaching_points": [
+      "喜樂",
+      "信實",
+      "好消息"
+    ],
+    "life_application": "耶穌說話算話，他應許的事一件也不會落空。"
+  },
+  {
+    "id": "nt_45_s4",
+    "story_id": "nt_45",
+    "title_zh": "復活的耶穌向馬利亞與門徒顯現",
+    "keywords_en": [
+      "risen jesus mary magdalene garden",
+      "resurrection of jesus joy"
+    ],
+    "sequence": 4,
+    "bible_reference": "馬太福音 28:8–10",
+    "key_verse": "約翰福音 20:19「願你們平安！」",
+    "teaching_points": [
+      "平安",
+      "恩典",
+      "傳揚好消息"
+    ],
+    "life_application": "復活的耶穌天天與我們同在，把這份平安與喜樂分享給身邊的人。"
+  },
+  {
+    "id": "nt_46_s1",
+    "story_id": "nt_46",
+    "title_zh": "兩位憂傷的門徒走在往以馬忤斯路上",
+    "keywords_en": [
+      "two disciples walking road emmaus",
+      "sad disciples dusty road"
+    ],
+    "sequence": 1,
+    "bible_reference": "路加福音 24:13–14",
+    "key_verse": "詩篇 34:18「耶和華靠近傷心的人，拯救靈性痛悔的人。」",
+    "teaching_points": [
+      "安慰",
+      "誠實傾訴",
+      "盼望"
+    ],
+    "life_application": "心裡難過失望的時候，記得耶穌正悄悄走在我們身邊陪伴我們。"
+  },
+  {
+    "id": "nt_46_s2",
+    "story_id": "nt_46",
+    "title_zh": "復活的耶穌同行並講解聖經",
+    "keywords_en": [
+      "jesus walking with two disciples emmaus",
+      "road to emmaus jesus talking"
+    ],
+    "sequence": 2,
+    "bible_reference": "路加福音 24:15–27",
+    "key_verse": "路加福音 24:32「在路上，他和我們說話，給我們講解聖經的時候，我們的心豈不是火熱的嗎？」",
+    "teaching_points": [
+      "愛讀聖經",
+      "認識耶穌",
+      "心裡火熱"
+    ],
+    "life_application": "多讀聖經能幫助我們更明白耶穌的愛，讓心裡重新充滿力量和熱情。"
+  },
+  {
+    "id": "nt_46_s3",
+    "story_id": "nt_46",
+    "title_zh": "晚間一同吃飯擘餅時認出耶穌",
+    "keywords_en": [
+      "supper at emmaus breaking bread",
+      "disciples recognizing jesus table"
+    ],
+    "sequence": 3,
+    "bible_reference": "路加福音 24:28–32",
+    "key_verse": "啟示錄 3:20「看哪，我站在門外叩門，若有聽見我聲音就開門的，我要進到他那裡去。」",
+    "teaching_points": [
+      "接待",
+      "恩典",
+      "認出主"
+    ],
+    "life_application": "熱情款待別人並邀請耶穌進入我們的家與生活，就能經歷他的同在。"
+  },
+  {
+    "id": "nt_46_s4",
+    "story_id": "nt_46",
+    "title_zh": "門徒立刻趕回耶路撒冷報喜訊",
+    "keywords_en": [
+      "disciples running back jerusalem joy",
+      "emmaus disciples telling others"
+    ],
+    "sequence": 4,
+    "bible_reference": "路加福音 24:33–35",
+    "key_verse": "使徒行傳 4:20「我們所看見所聽見的，不能不說。」",
+    "teaching_points": [
+      "分享見證",
+      "喜樂",
+      "熱情"
+    ],
+    "life_application": "經歷耶穌的真實與美好後，忍不住想立刻把好消息告訴好朋友！"
+  },
+  {
+    "id": "nt_47_s1",
+    "story_id": "nt_47",
+    "title_zh": "耶穌在橄欖山囑咐門徒傳福音",
+    "keywords_en": [
+      "jesus talking disciples mount of olives",
+      "great commission jesus disciples"
+    ],
+    "sequence": 1,
+    "bible_reference": "使徒行傳 1:4–8",
+    "key_verse": "馬太福音 28:19–20「所以，你們要去，使萬民作我的門徒……我就常與你們同在，直到世界的末了。」",
+    "teaching_points": [
+      "大使命",
+      "分享福音",
+      "勇敢"
+    ],
+    "life_application": "耶穌託付我們把愛和福音傳給身邊的每一個人，並應許永遠陪伴我們。"
+  },
+  {
+    "id": "nt_47_s2",
+    "story_id": "nt_47",
+    "title_zh": "耶穌祝福門徒並駕雲升天",
+    "keywords_en": [
+      "ascension of jesus clouds",
+      "jesus rising into sky clouds"
+    ],
+    "sequence": 2,
+    "bible_reference": "使徒行傳 1:9",
+    "key_verse": "使徒行傳 1:8「但聖靈降臨在你們身上，你們就必得著能力。」",
+    "teaching_points": [
+      "聖靈能力",
+      "祝福",
+      "盼望"
+    ],
+    "life_application": "不是靠自己單打獨鬥，而是靠著耶穌賜下的聖靈力量來愛人與見證主。"
+  },
+  {
+    "id": "nt_47_s3",
+    "story_id": "nt_47",
+    "title_zh": "門徒定睛望天兩位天使顯現",
+    "keywords_en": [
+      "disciples looking up sky angels",
+      "two angels white robes ascension"
+    ],
+    "sequence": 3,
+    "bible_reference": "使徒行傳 1:10–11",
+    "key_verse": "使徒行傳 1:11「這離開你們被接升天的耶穌，你們見他怎樣往天上去，他還要怎樣來。」",
+    "teaching_points": [
+      "盼望",
+      "警醒預備",
+      "信實"
+    ],
+    "life_application": "帶著盼望期待耶穌再來，每天認真過討主喜悅的生活。"
+  },
+  {
+    "id": "nt_47_s4",
+    "story_id": "nt_47",
+    "title_zh": "門徒歡喜回到耶路撒冷同心禱告",
+    "keywords_en": [
+      "disciples praying together upper room",
+      "early disciples joyful prayer"
+    ],
+    "sequence": 4,
+    "bible_reference": "使徒行傳 1:12–14",
+    "key_verse": "使徒行傳 1:14「這些人……都同心合意地恆切禱告。」",
+    "teaching_points": [
+      "同心禱告",
+      "忍耐等候",
+      "喜樂"
+    ],
+    "life_application": "和教會的小朋友、老師一起同心禱告，是最有力量的一件事。"
+  },
+  {
+    "id": "nt_48_s1",
+    "story_id": "nt_48",
+    "title_zh": "門徒在五旬節聚集同心禱告",
+    "keywords_en": [
+      "disciples praying pentecost room",
+      "upper room prayer acts"
+    ],
+    "sequence": 1,
+    "bible_reference": "使徒行傳 2:1",
+    "key_verse": "馬太福音 18:20「因為無論在哪裡，有兩三個人奉我的名聚會，那裡就有我在他們中間。」",
+    "teaching_points": [
+      "同心合一",
+      "禱告",
+      "等候神"
+    ],
+    "life_application": "和弟兄姊妹同心聚集禱告時，神特別樂意在我們當中動工。"
+  },
+  {
+    "id": "nt_48_s2",
+    "story_id": "nt_48",
+    "title_zh": "大風吹過與如火焰般的舌頭降下",
+    "keywords_en": [
+      "pentecost tongues of fire heads",
+      "holy spirit fire wind disciples"
+    ],
+    "sequence": 2,
+    "bible_reference": "使徒行傳 2:2–4",
+    "key_verse": "提摩太後書 1:7「因為神賜給我們，不是膽怯的心，乃是剛強、仁愛、謹守的心。」",
+    "teaching_points": [
+      "聖靈充滿",
+      "勇敢",
+      "恩典"
+    ],
+    "life_application": "聖靈賜給我們剛強與仁愛的心，幫助我們不再害羞膽怯。"
+  },
+  {
+    "id": "nt_48_s3",
+    "story_id": "nt_48",
+    "title_zh": "門徒用各國語言傳講神的大作為",
+    "keywords_en": [
+      "disciples speaking languages crowd",
+      "pentecost diverse crowd jerusalem"
+    ],
+    "sequence": 3,
+    "bible_reference": "使徒行傳 2:5–13",
+    "key_verse": "馬可福音 16:15「你們往普天下去，傳福音給萬民聽。」",
+    "teaching_points": [
+      "跨越隔閡",
+      "傳福音",
+      "讚美"
+    ],
+    "life_application": "神的愛是給全世界每個國家的，學習用別人聽得懂的方式分享耶穌的愛。"
+  },
+  {
+    "id": "nt_48_s4",
+    "story_id": "nt_48",
+    "title_zh": "彼得站起來講道三千人信主",
+    "keywords_en": [
+      "peter preaching crowd pentecost",
+      "early church baptism acts"
+    ],
+    "sequence": 4,
+    "bible_reference": "使徒行傳 2:14–41",
+    "key_verse": "使徒行傳 2:21「到那時候，凡求告主名的，就必得救。」",
+    "teaching_points": [
+      "勇敢見證",
+      "恩典",
+      "教會大家庭"
+    ],
+    "life_application": "勇敢為耶穌作見證，神能透過我們的話語讓許多朋友認識他。"
+  },
+  {
+    "id": "nt_49_s1",
+    "story_id": "nt_49",
+    "title_zh": "掃羅走在前往大馬士革的路上",
+    "keywords_en": [
+      "saul traveling road to damascus",
+      "saul soldiers desert road"
+    ],
+    "sequence": 1,
+    "bible_reference": "使徒行傳 9:1–2",
+    "key_verse": "箴言 14:12「有一條路，人以為正，至終成為死亡之路。」",
+    "teaching_points": [
+      "謙卑自省",
+      "分辨對錯",
+      "不傷害人"
+    ],
+    "life_application": "有時候我們自以為對卻可能傷害了別人，需要常常求神光照我們的心。"
+  },
+  {
+    "id": "nt_49_s2",
+    "story_id": "nt_49",
+    "title_zh": "天上大光照耀掃羅仆倒在地",
+    "keywords_en": [
+      "conversion of paul bright light sky",
+      "saul blinded light road damascus"
+    ],
+    "sequence": 2,
+    "bible_reference": "使徒行傳 9:3–7",
+    "key_verse": "哥林多後書 5:17「若有人在基督裡，他就是新造的人，舊事已過，都變成新的了。」",
+    "teaching_points": [
+      "恩典",
+      "生命翻轉",
+      "悔改"
+    ],
+    "life_application": "不管過去犯過多少錯，遇見耶穌的恩典就能重新開始、徹底改變！"
+  },
+  {
+    "id": "nt_49_s3",
+    "story_id": "nt_49",
+    "title_zh": "亞拿尼亞為掃羅按手禱告重見光明",
+    "keywords_en": [
+      "ananias praying healing saul paul",
+      "paul regaining sight acts"
+    ],
+    "sequence": 3,
+    "bible_reference": "使徒行傳 9:10–18",
+    "key_verse": "馬太福音 5:44「要愛你們的仇敵，為那逼迫你們的禱告。」",
+    "teaching_points": [
+      "勇敢",
+      "順服",
+      "饒恕接納"
+    ],
+    "life_application": "像亞拿尼亞一樣勇敢順服神，去關心並接納曾經讓人害怕的人。"
+  },
+  {
+    "id": "nt_49_s4",
+    "story_id": "nt_49",
+    "title_zh": "保羅受洗並勇敢傳揚耶穌",
+    "keywords_en": [
+      "paul preaching gospel synagogue",
+      "apostle paul teaching acts"
+    ],
+    "sequence": 4,
+    "bible_reference": "使徒行傳 9:18–20",
+    "key_verse": "羅馬書 1:16「我不以福音為恥；這福音本是神的大能，要救一切相信的。」",
+    "teaching_points": [
+      "勇敢見證",
+      "忠心",
+      "分享愛"
+    ],
+    "life_application": "親身經歷耶穌的改變後，大方勇敢地向同學分享耶穌有多好。"
+  },
+  {
+    "id": "nt_50_s1",
+    "story_id": "nt_50",
+    "title_zh": "保羅與西拉被關進監牢上了木狗",
+    "keywords_en": [
+      "paul and silas chained prison",
+      "paul silas dark jail cell"
+    ],
+    "sequence": 1,
+    "bible_reference": "使徒行傳 16:22–24",
+    "key_verse": "彼得前書 3:14「你們就是為義受苦，也是有福的。」",
+    "teaching_points": [
+      "忍耐",
+      "受委屈不怨恨",
+      "忠心"
+    ],
+    "life_application": "做對的事卻被誤會委屈時，不亂發脾氣，相信神都看在眼裡。"
+  },
+  {
+    "id": "nt_50_s2",
+    "story_id": "nt_50",
+    "title_zh": "半夜在監獄裡禱告唱詩讚美神",
+    "keywords_en": [
+      "paul and silas singing praying prison",
+      "prisoners listening paul silas"
+    ],
+    "sequence": 2,
+    "bible_reference": "使徒行傳 16:25",
+    "key_verse": "腓立比書 4:4「你們要靠主常常喜樂。我再說，你們要喜樂。」",
+    "teaching_points": [
+      "在困難中讚美",
+      "忍耐",
+      "禱告"
+    ],
+    "life_application": "心情不好或遇到難題時，試著開口唱一首讚美神的詩歌，力量就會回來！"
+  },
+  {
+    "id": "nt_50_s3",
+    "story_id": "nt_50",
+    "title_zh": "大地震來襲監門大開鎖鍊鬆落",
+    "keywords_en": [
+      "earthquake prison doors open chains",
+      "paul silas broken chains"
+    ],
+    "sequence": 3,
+    "bible_reference": "使徒行傳 16:26",
+    "key_verse": "羅馬書 8:31「神若幫助我們，誰能敵擋我們呢？」",
+    "teaching_points": [
+      "神蹟",
+      "愛護他人",
+      "誠實"
+    ],
+    "life_application": "神行神蹟打開監門，保羅卻為了保護禁卒沒有逃跑，顯出無私的愛。"
+  },
+  {
+    "id": "nt_50_s4",
+    "story_id": "nt_50",
+    "title_zh": "禁卒全家信主歡喜受洗",
+    "keywords_en": [
+      "philippian jailer family baptized",
+      "jailer kneeling paul silas"
+    ],
+    "sequence": 4,
+    "bible_reference": "使徒行傳 16:27–34",
+    "key_verse": "使徒行傳 16:31「當信主耶穌，你和你一家都必得救。」",
+    "teaching_points": [
+      "恩典",
+      "全家蒙福",
+      "分享福音"
+    ],
+    "life_application": "我們在困境中展現的平安與愛心，能帶領身邊的人和全家都認識耶穌！"
+  }
+]

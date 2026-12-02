@@ -1,0 +1,99 @@
+/* Bible Story Finder — 溫馨極簡繁體中文介面樣式 */
+
+QMainWindow, QDialog {
+    background-color: #FAF8F5;
+    color: #2C2A29;
+    font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
+    font-size: 14px;
+}
+
+QFrame#TopNavBar {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E6E0D8;
+}
+
+QPushButton {
+    background-color: #3B6E8C;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #2F5A73;
+}
+
+QPushButton:disabled {
+    background-color: #C7C2BA;
+    color: #F4F2EE;
+}
+
+QPushButton[secondary="true"] {
+    background-color: #EFECE6;
+    color: #2C2A29;
+}
+
+QPushButton[secondary="true"]:hover {
+    background-color: #E2DDD4;
+}
+
+QPushButton[chip="true"] {
+    background-color: #EEF5F9;
+    color: #2C5770;
+    border: 1px solid #C8DDE9;
+    border-radius: 14px;
+    padding: 5px 12px;
+    font-weight: 500;
+}
+
+QPushButton[chip="true"]:hover {
+    background-color: #D9EAF4;
+}
+
+QLineEdit, QComboBox, QTextEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #D8D1C7;
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+
+QLineEdit:focus, QComboBox:focus, QTextEdit:focus {
+    border: 1.5px solid #3B6E8C;
+}
+
+QFrame#Card {
+    background-color: #FFFFFF;
+    border: 1px solid #E6E0D8;
+    border-radius: 12px;
+}
+
+QLabel#TitleLabel {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1F3B4D;
+}
+
+QLabel#SubtitleLabel {
+    font-size: 13px;
+    color: #6B655E;
+}
+
+QLabel#BadgeVerified {
+    background-color: #E6F4EA;
+    color: #1E6B3A;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QLabel#BadgeUnverified {
+    background-color: #FFF4E5;
+    color: #9A5B13;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 12px;
+    font-weight: 600;
+}

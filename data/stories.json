@@ -1,0 +1,1233 @@
+[
+  {
+    "id": "ot_01",
+    "testament": "OT",
+    "title_zh": "神創造天地",
+    "title_en": "Creation of the World",
+    "aliases": [
+      "創世記",
+      "上帝造世界",
+      "七天創造",
+      "創造世界",
+      "神造萬物",
+      "起初神創造天地"
+    ],
+    "bible_reference": "創世記 1:1–2:3",
+    "summary": "起初神用話語在六日內創造光、天空、陸地、植物、日月星辰、海空生物、陸地動物與人類，第七日安息並賜福萬物。",
+    "keywords_en": [
+      "creation of the world bible",
+      "god creates earth",
+      "seven days of creation",
+      "genesis creation",
+      "creation animals nature",
+      "Genesis 1",
+      "God creation"
+    ],
+    "category": "創造與起源",
+    "is_active": true
+  },
+  {
+    "id": "ot_02",
+    "testament": "OT",
+    "title_zh": "亞當與夏娃",
+    "title_en": "Adam and Eve",
+    "aliases": [
+      "伊甸園",
+      "吃禁果",
+      "亞當夏娃",
+      "分別善惡樹",
+      "蛇引誘夏娃",
+      "人類墮落"
+    ],
+    "bible_reference": "創世記 2:4–3:24",
+    "summary": "神把亞當與夏娃安置在美麗的伊甸園，但他們聽信蛇的誘惑吃了禁果，因此必須離開伊甸園，神仍為他們預備皮衣遮蓋。",
+    "keywords_en": [
+      "adam and eve",
+      "garden of eden",
+      "forbidden fruit bible",
+      "adam eve serpent",
+      "tree of knowledge",
+      "Genesis 3",
+      "Adam Eve"
+    ],
+    "category": "創造與起源",
+    "is_active": true
+  },
+  {
+    "id": "ot_03",
+    "testament": "OT",
+    "title_zh": "該隱與亞伯",
+    "title_en": "Cain and Abel",
+    "aliases": [
+      "亞伯獻祭",
+      "該隱殺亞伯",
+      "兩兄弟獻祭",
+      "嫉妒的哥哥"
+    ],
+    "bible_reference": "創世記 4:1–16",
+    "summary": "亞當與夏娃的兩個兒子該隱與亞伯向神獻祭，神喜悅亞伯存誠心獻上的祭物，該隱因嫉妒生氣而傷害了弟弟。",
+    "keywords_en": [
+      "cain and abel",
+      "abel offering sheep",
+      "cain abel bible",
+      "two brothers sacrifice bible",
+      "Genesis 4",
+      "Cain Abel"
+    ],
+    "category": "創造與起源",
+    "is_active": true
+  },
+  {
+    "id": "ot_04",
+    "testament": "OT",
+    "title_zh": "挪亞方舟",
+    "title_en": "Noah's Ark",
+    "aliases": [
+      "諾亞方舟",
+      "大洪水",
+      "挪亞造方舟",
+      "動物上方舟",
+      "彩虹之約",
+      "彩虹的約定"
+    ],
+    "bible_reference": "創世記 6:9–9:17",
+    "summary": "神吩咐義人挪亞建造大方舟，帶領一家與各種動物躲避大洪水；洪水退去後，神在雲中立起彩虹作為永不毀滅大地的約定。",
+    "keywords_en": [
+      "noah's ark",
+      "noah ark animals",
+      "great flood bible",
+      "rainbow covenant noah",
+      "noah building ark",
+      "Genesis 6",
+      "Genesis 7",
+      "Noah"
+    ],
+    "category": "信心與順服",
+    "is_active": true
+  },
+  {
+    "id": "ot_05",
+    "testament": "OT",
+    "title_zh": "巴別塔",
+    "title_en": "Tower of Babel",
+    "aliases": [
+      "變亂口音",
+      "建造高塔",
+      "通天塔",
+      "不同語言的由來"
+    ],
+    "bible_reference": "創世記 11:1–9",
+    "summary": "人們驕傲地想造一座通天高塔來傳揚自己的名，神變亂他們的語言，使人們分散居住在全地。",
+    "keywords_en": [
+      "tower of babel",
+      "babel tower bible",
+      "building tower genesis",
+      "confusion of languages bible",
+      "Genesis 11",
+      "Babel"
+    ],
+    "category": "創造與起源",
+    "is_active": true
+  },
+  {
+    "id": "ot_06",
+    "testament": "OT",
+    "title_zh": "亞伯拉罕蒙召",
+    "title_en": "The Call of Abraham",
+    "aliases": [
+      "亞伯蘭蒙召",
+      "離開本地本族",
+      "數算星星",
+      "信心之父",
+      "神的應許"
+    ],
+    "bible_reference": "創世記 12:1–9; 15:1–6",
+    "summary": "神呼召亞伯拉罕離開家鄉前往應許之地，並應許他的後裔將像天上的星星一樣多，亞伯拉罕憑信心順服出發。",
+    "keywords_en": [
+      "call of abraham",
+      "abraham journey",
+      "abraham counting stars",
+      "abraham promised land",
+      "abraham desert caravan",
+      "Genesis 12",
+      "Abraham Sarah"
+    ],
+    "category": "信心與順服",
+    "is_active": true
+  },
+  {
+    "id": "ot_07",
+    "testament": "OT",
+    "title_zh": "亞伯拉罕獻以撒",
+    "title_en": "Abraham and Isaac",
+    "aliases": [
+      "獻以撒",
+      "摩利亞山",
+      "耶和華以勒",
+      "神必預備",
+      "兩角扣在稠密小樹中的公羊"
+    ],
+    "bible_reference": "創世記 22:1–19",
+    "summary": "神試驗亞伯拉罕的信心，亞伯拉罕順服帶以撒上摩利亞山；天使及時阻止，神預備了一隻公羊代替以撒獻祭。",
+    "keywords_en": [
+      "abraham and isaac",
+      "sacrifice of isaac",
+      "mount moriah ram",
+      "angel stops abraham",
+      "jehovah jireh",
+      "Genesis 22",
+      "Abraham Isaac"
+    ],
+    "category": "信心與順服",
+    "is_active": true
+  },
+  {
+    "id": "ot_08",
+    "testament": "OT",
+    "title_zh": "雅各與以掃",
+    "title_en": "Jacob and Esau",
+    "aliases": [
+      "紅豆湯",
+      "賣長子名分",
+      "雅各的天梯",
+      "兄弟和好",
+      "騙取祝福"
+    ],
+    "bible_reference": "創世記 25:19–33:20",
+    "summary": "雙胞胎兄弟雅各與以掃因長子名分與祝福反目，雅各逃亡途中夢見通天梯子與神相遇，多年後兄弟重逢彼此擁抱和好。",
+    "keywords_en": [
+      "jacob and esau",
+      "jacob's ladder",
+      "esau red stew",
+      "jacob esau reconciliation",
+      "jacob blessing",
+      "Genesis 25",
+      "Genesis 28",
+      "Jacob Esau"
+    ],
+    "category": "愛與饒恕",
+    "is_active": true
+  },
+  {
+    "id": "ot_09",
+    "testament": "OT",
+    "title_zh": "約瑟與彩衣",
+    "title_en": "Joseph and the Coat of Many Colors",
+    "aliases": [
+      "彩衣約瑟",
+      "約瑟的夢",
+      "約瑟被賣到埃及",
+      "哥哥嫉妒約瑟"
+    ],
+    "bible_reference": "創世記 37:1–36",
+    "summary": "雅各非常疼愛約瑟並送他一件彩衣，約瑟又夢見特別的異夢，引起哥哥們嫉妒，將他賣給前往埃及的商人。",
+    "keywords_en": [
+      "joseph coat of many colors",
+      "joseph and his brothers",
+      "joseph dreams bible",
+      "joseph sold into slavery",
+      "Genesis 37",
+      "Joseph Jacob"
+    ],
+    "category": "信心與順服",
+    "is_active": true
+  },
+  {
+    "id": "ot_10",
+    "testament": "OT",
+    "title_zh": "約瑟成為埃及宰相",
+    "title_en": "Joseph Becomes Ruler of Egypt",
+    "aliases": [
+      "約瑟解夢",
+      "法老的夢",
+      "七年豐年七年荒年",
+      "約瑟與哥哥相認",
+      "約瑟饒恕哥哥"
+    ],
+    "bible_reference": "創世記 41:1–57; 45:1–15",
+    "summary": "約瑟靠神賜的智慧為法老解夢，預告七年豐年與七年饑荒，因而受封為埃及宰相，最終拯救全地並饒恕哥哥們。",
+    "keywords_en": [
+      "joseph ruler of egypt",
+      "joseph pharaoh dream",
+      "joseph forgives brothers",
+      "joseph egypt grain",
+      "Genesis 41",
+      "Joseph Pharaoh"
+    ],
+    "category": "智慧與忠心",
+    "is_active": true
+  },
+  {
+    "id": "ot_11",
+    "testament": "OT",
+    "title_zh": "摩西出生",
+    "title_en": "Birth of Moses",
+    "aliases": [
+      "蒲草箱中的摩西",
+      "小摩西",
+      "尼羅河上的嬰孩",
+      "法老女兒救摩西",
+      "米利暗看守摩西"
+    ],
+    "bible_reference": "出埃及記 2:1–10",
+    "summary": "為躲避法老殺害男嬰的命令，摩西的母親將他放在塗抹瀝青的蒲草箱裡放入尼羅河，被法老的女兒發現並收養。",
+    "keywords_en": [
+      "baby moses",
+      "moses in basket",
+      "finding of moses",
+      "moses nile river",
+      "pharaoh's daughter moses",
+      "Exodus 2",
+      "Moses Miriam"
+    ],
+    "category": "拯救與神蹟",
+    "is_active": true
+  },
+  {
+    "id": "ot_12",
+    "testament": "OT",
+    "title_zh": "摩西與燃燒的荊棘",
+    "title_en": "Moses and the Burning Bush",
+    "aliases": [
+      "燒著的荊棘",
+      "火燒荊棘",
+      "摩西蒙召",
+      "脫下鞋來",
+      "我是自有永有的"
+    ],
+    "bible_reference": "出埃及記 3:1–4:17",
+    "summary": "摩西在曠野牧羊時看見火燒荊棘卻沒有燒毀的異象，神從荊棘中呼召他回埃及帶領以色列百姓脫離奴役。",
+    "keywords_en": [
+      "moses burning bush",
+      "burning bush exodus",
+      "moses shepherd desert",
+      "god calls moses",
+      "Exodus 3",
+      "Moses"
+    ],
+    "category": "信心與順服",
+    "is_active": true
+  },
+  {
+    "id": "ot_13",
+    "testament": "OT",
+    "title_zh": "十災",
+    "title_en": "The Ten Plagues of Egypt",
+    "aliases": [
+      "埃及十災",
+      "逾越節",
+      "法老心硬",
+      "青蛙蝗蟲災",
+      "容我的百姓去"
+    ],
+    "bible_reference": "出埃及記 7:14–12:36",
+    "summary": "法老一再拒絕讓以色列人離開，神降下十個大災彰顯大能，並在逾越節夜保護門框塗血的以色列家庭平安離開埃及。",
+    "keywords_en": [
+      "ten plagues of egypt",
+      "moses pharaoh let my people go",
+      "passover exodus",
+      "plagues of egypt bible",
+      "Exodus 7",
+      "Exodus 12",
+      "Moses Pharaoh"
+    ],
+    "category": "拯救與神蹟",
+    "is_active": true
+  },
+  {
+    "id": "ot_14",
+    "testament": "OT",
+    "title_zh": "過紅海",
+    "title_en": "Crossing the Red Sea",
+    "aliases": [
+      "摩西過紅海",
+      "摩西分紅海",
+      "紅海分開",
+      "以色列人出埃及",
+      "雲柱火柱"
+    ],
+    "bible_reference": "出埃及記 14:1–31",
+    "summary": "面對前有紅海、後有埃及追兵的危機，摩西遵照神吩咐向海伸杖，神使紅海水分開成為乾地，帶領以色列人平安走過。",
+    "keywords_en": [
+      "crossing the red sea",
+      "moses parting red sea",
+      "parting of the red sea",
+      "exodus red sea",
+      "Exodus 14",
+      "Moses Red Sea"
+    ],
+    "category": "拯救與神蹟",
+    "is_active": true
+  },
+  {
+    "id": "ot_15",
+    "testament": "OT",
+    "title_zh": "嗎哪與鵪鶉",
+    "title_en": "Manna and Quail",
+    "aliases": [
+      "天降嗎哪",
+      "曠野的食物",
+      "嗎哪",
+      "神在曠野供應食物"
+    ],
+    "bible_reference": "出埃及記 16:1–35",
+    "summary": "以色列人在曠野缺乏食物，神每天早晨從天降下如白霜般甘甜的嗎哪，傍晚飛來鵪鶉，教導百姓天天倚靠神的供應。",
+    "keywords_en": [
+      "manna from heaven",
+      "manna and quail",
+      "israelites gathering manna",
+      "exodus wilderness food",
+      "Exodus 16",
+      "Moses manna"
+    ],
+    "category": "拯救與神蹟",
+    "is_active": true
+  },
+  {
+    "id": "ot_16",
+    "testament": "OT",
+    "title_zh": "十誡",
+    "title_en": "The Ten Commandments",
+    "aliases": [
+      "西奈山領受十誡",
+      "摩西十誡",
+      "兩塊石版",
+      "神的律法"
+    ],
+    "bible_reference": "出埃及記 19:1–20:21",
+    "summary": "以色列人來到西奈山下，神在雷轟閃電中顯現，並將寫有十條誡命的兩塊石版交給摩西，教導百姓如何愛神與愛人。",
+    "keywords_en": [
+      "ten commandments",
+      "moses tablets",
+      "mount sinai moses",
+      "two stone tablets bible",
+      "Exodus 20",
+      "Moses Sinai"
+    ],
+    "category": "信心與順服",
+    "is_active": true
+  },
+  {
+    "id": "ot_17",
+    "testament": "OT",
+    "title_zh": "耶利哥城倒塌",
+    "title_en": "The Fall of Jericho",
+    "aliases": [
+      "繞耶利哥城",
+      "吹角喊叫城牆倒塌",
+      "約書亞攻耶利哥",
+      "耶利哥城牆倒了"
+    ],
+    "bible_reference": "約書亞記 6:1–27",
+    "summary": "約書亞與以色列人完全順服神的指示，連續繞行耶利哥城七日，第七天繞城七次並吹角大聲呼喊，堅固城牆瞬間倒塌。",
+    "keywords_en": [
+      "fall of jericho",
+      "walls of jericho",
+      "joshua jericho trumpets",
+      "battle of jericho bible",
+      "Joshua 6",
+      "Joshua Jericho"
+    ],
+    "category": "勇氣與得勝",
+    "is_active": true
+  },
+  {
+    "id": "ot_18",
+    "testament": "OT",
+    "title_zh": "基甸的三百勇士",
+    "title_en": "Gideon and the 300 Men",
+    "aliases": [
+      "基甸打仗",
+      "吹角打破空瓶舉火把",
+      "羊毛的記號",
+      "三百人勝過米甸人"
+    ],
+    "bible_reference": "士師記 7:1–25",
+    "summary": "神只留下三百位勇士與基甸同去，他們手拿角、空瓶與火把，在夜裡齊聲吹角打破瓶子，靠神的大能擊退龐大的敵軍。",
+    "keywords_en": [
+      "gideon 300 men",
+      "gideon torches trumpets",
+      "gideon bible",
+      "gideon battle midianites",
+      "Judges 7",
+      "Gideon"
+    ],
+    "category": "勇氣與得勝",
+    "is_active": true
+  },
+  {
+    "id": "ot_19",
+    "testament": "OT",
+    "title_zh": "參孫",
+    "title_en": "Samson",
+    "aliases": [
+      "大力士參孫",
+      "參孫與大利拉",
+      "參孫打獅子",
+      "長頭髮的力氣"
+    ],
+    "bible_reference": "士師記 13:1–16:31",
+    "summary": "參孫自出生起歸神作拿細耳人，神賜給他無比力氣拯救以色列人；雖然他曾因不警醒失去力量，但最後仍禱告倚靠神。",
+    "keywords_en": [
+      "samson bible",
+      "samson and lion",
+      "samson and delilah",
+      "samson pillars temple",
+      "Judges 16",
+      "Samson Delilah"
+    ],
+    "category": "勇氣與得勝",
+    "is_active": true
+  },
+  {
+    "id": "ot_20",
+    "testament": "OT",
+    "title_zh": "路得與拿俄米",
+    "title_en": "Ruth and Naomi",
+    "aliases": [
+      "路得撿麥穗",
+      "孝順的路得",
+      "波阿斯與路得",
+      "你的神就是我的神"
+    ],
+    "bible_reference": "路得記 1:1–4:22",
+    "summary": "路得忠心陪伴年老的婆婆拿俄米回到伯利恆，在田裡殷勤拾取麥穗維生，神賜福她遇見仁慈的波阿斯並建立蒙福家庭。",
+    "keywords_en": [
+      "ruth and naomi",
+      "ruth gleaning wheat",
+      "ruth and boaz",
+      "book of ruth bible",
+      "Ruth 1",
+      "Ruth 2",
+      "Ruth Naomi Boaz"
+    ],
+    "category": "愛與饒恕",
+    "is_active": true
+  },
+  {
+    "id": "ot_21",
+    "testament": "OT",
+    "title_zh": "撒母耳蒙召",
+    "title_en": "The Call of Samuel",
+    "aliases": [
+      "小撒母耳",
+      "請說僕人敬聽",
+      "神呼喚撒母耳",
+      "哈拿禱告得子"
+    ],
+    "bible_reference": "撒母耳記上 3:1–21",
+    "summary": "年幼的撒母耳在聖殿服事祭司以利，夜間多次聽見神呼喚他的名字，在以利指導下回應：「耶和華啊，請說，僕人敬聽！」",
+    "keywords_en": [
+      "boy samuel",
+      "call of samuel",
+      "samuel hearing god",
+      "young samuel temple",
+      "1 Samuel 3",
+      "Samuel Eli"
+    ],
+    "category": "信心與順服",
+    "is_active": true
+  },
+  {
+    "id": "ot_22",
+    "testament": "OT",
+    "title_zh": "大衛與歌利亞",
+    "title_en": "David and Goliath",
+    "aliases": [
+      "大衛打巨人",
+      "少年大衛",
+      "甩石機弦",
+      "五顆光滑石子",
+      "小大衛勝過巨人"
+    ],
+    "bible_reference": "撒母耳記上 17:1–54",
+    "summary": "牧羊少年大衛不懼身材高大的巨人歌利亞，倚靠萬軍之耶和華的名，只用甩石機弦與一顆光滑小石子就擊倒了巨人。",
+    "keywords_en": [
+      "david and goliath",
+      "david sling stone",
+      "goliath giant bible",
+      "young david shepherd",
+      "1 Samuel 17",
+      "David Goliath"
+    ],
+    "category": "勇氣與得勝",
+    "is_active": true
+  },
+  {
+    "id": "ot_23",
+    "testament": "OT",
+    "title_zh": "所羅門的智慧",
+    "title_en": "The Wisdom of Solomon",
+    "aliases": [
+      "所羅門王",
+      "求智慧的國王",
+      "所羅門斷案",
+      "兩個母親爭孩子"
+    ],
+    "bible_reference": "列王紀上 3:5–28",
+    "summary": "所羅門王在夢中不求財富與長壽，只向神求分辨善惡的智慧；後來他巧妙審理兩位母親爭奪嬰兒的案件，眾人都敬服神的智慧。",
+    "keywords_en": [
+      "wisdom of solomon",
+      "king solomon judgment",
+      "king solomon throne",
+      "solomon two mothers baby",
+      "1 Kings 3",
+      "King Solomon"
+    ],
+    "category": "智慧與忠心",
+    "is_active": true
+  },
+  {
+    "id": "ot_24",
+    "testament": "OT",
+    "title_zh": "以利亞與巴力先知",
+    "title_en": "Elijah and the Prophets of Baal",
+    "aliases": [
+      "迦密山對決",
+      "天上降火",
+      "以利亞築壇禱告",
+      "真神降火燒祭物"
+    ],
+    "bible_reference": "列王紀上 18:19–40",
+    "summary": "先知以利亞在迦密山上向眾人證明誰是真神，他把祭壇澆滿水後向耶和華禱告，神立刻從天降火燒盡祭物與水。",
+    "keywords_en": [
+      "elijah mount carmel",
+      "elijah prophets of baal",
+      "fire from heaven elijah",
+      "elijah altar prayer",
+      "1 Kings 18",
+      "Elijah"
+    ],
+    "category": "拯救與神蹟",
+    "is_active": true
+  },
+  {
+    "id": "ot_25",
+    "testament": "OT",
+    "title_zh": "但以理在獅子坑",
+    "title_en": "Daniel in the Lions' Den",
+    "aliases": [
+      "但以理與獅子",
+      "獅子坑",
+      "每天禱告三次",
+      "天使封住獅子的口"
+    ],
+    "bible_reference": "但以理書 6:1–28",
+    "summary": "但以理即使面對禁止禱告的王令，仍忠心一天三次開窗向神禱告；被丟進獅子坑後，神差派天使封住獅子的口使他毫髮無傷。",
+    "keywords_en": [
+      "daniel in the lions den",
+      "daniel lions bible",
+      "angel protects daniel",
+      "daniel praying window",
+      "Daniel 6",
+      "Daniel lions"
+    ],
+    "category": "智慧與忠心",
+    "is_active": true
+  },
+  {
+    "id": "nt_26",
+    "testament": "NT",
+    "title_zh": "天使預告耶穌降生",
+    "title_en": "The Annunciation",
+    "aliases": [
+      "天使加百列報喜",
+      "馬利亞蒙福",
+      "報喜訊",
+      "天使向馬利亞顯現"
+    ],
+    "bible_reference": "路加福音 1:26–38",
+    "summary": "神差派天使加百列來到拿撒勒向馬利亞報喜，預告她將生下神的兒子耶穌，馬利亞謙卑順服神的計畫。",
+    "keywords_en": [
+      "annunciation mary angel",
+      "angel gabriel mary",
+      "gabriel announces jesus",
+      "mary angel bible",
+      "Luke 1",
+      "Mary Gabriel"
+    ],
+    "category": "耶穌降生與童年",
+    "is_active": true
+  },
+  {
+    "id": "nt_27",
+    "testament": "NT",
+    "title_zh": "耶穌降生",
+    "title_en": "Birth of Jesus",
+    "aliases": [
+      "聖誕節故事",
+      "馬槽裡的嬰孩",
+      "伯利恆之夜",
+      "牧羊人拜訪耶穌",
+      "天使報佳音"
+    ],
+    "bible_reference": "路加福音 2:1–20",
+    "summary": "約瑟與馬利亞回到伯利恆，因客店沒有地方，耶穌誕生在馬槽裡；天使向野地牧羊人報大喜的信息，牧羊人趕來敬拜聖嬰。",
+    "keywords_en": [
+      "nativity of jesus",
+      "birth of jesus manger",
+      "shepherds angels bethlehem",
+      "baby jesus manger",
+      "Luke 2",
+      "Mary Joseph Jesus"
+    ],
+    "category": "耶穌降生與童年",
+    "is_active": true
+  },
+  {
+    "id": "nt_28",
+    "testament": "NT",
+    "title_zh": "博士朝拜耶穌",
+    "title_en": "Visit of the Wise Men",
+    "aliases": [
+      "東方博士",
+      "三博士",
+      "跟隨伯利恆之星",
+      "黃金乳香沒藥"
+    ],
+    "bible_reference": "馬太福音 2:1–12",
+    "summary": "來自東方的博士看見明亮的星辰，長途跋涉來到伯利恆尋找新生的王，俯伏敬拜小耶穌並獻上黃金、乳香與沒藥。",
+    "keywords_en": [
+      "wise men star bethlehem",
+      "three wise men magi",
+      "adoration of the magi",
+      "wise men gifts jesus",
+      "Matthew 2",
+      "Magi Jesus"
+    ],
+    "category": "耶穌降生與童年",
+    "is_active": true
+  },
+  {
+    "id": "nt_29",
+    "testament": "NT",
+    "title_zh": "耶穌受洗",
+    "title_en": "Baptism of Jesus",
+    "aliases": [
+      "約翰為耶穌施洗",
+      "約旦河受洗",
+      "聖靈如鴿子降下",
+      "這是我的愛子"
+    ],
+    "bible_reference": "馬太福音 3:13–17",
+    "summary": "耶穌來到約旦河請施洗約翰為他施洗；受洗上來時天開了，聖靈彷彿鴿子降在耶穌身上，天上有聲音宣告這是神的愛子。",
+    "keywords_en": [
+      "baptism of jesus",
+      "john baptizing jesus",
+      "jordan river dove jesus",
+      "holy spirit dove baptism",
+      "Matthew 3",
+      "Jesus John the Baptist"
+    ],
+    "category": "耶穌降生與童年",
+    "is_active": true
+  },
+  {
+    "id": "nt_30",
+    "testament": "NT",
+    "title_zh": "耶穌呼召門徒",
+    "title_en": "Jesus Calls the Disciples",
+    "aliases": [
+      "得人如得魚",
+      "彼得跟從耶穌",
+      "十二門徒",
+      "加利利海邊的漁夫"
+    ],
+    "bible_reference": "馬太福音 4:18–22; 路加福音 5:1–11",
+    "summary": "耶穌在加利利海邊呼召捕魚的西門彼得、安得烈、雅各與約翰，應許要使他們「得人如得魚」，他們立刻撇下漁網跟從耶穌。",
+    "keywords_en": [
+      "jesus calls disciples",
+      "fishers of men jesus",
+      "jesus fishermen sea of galilee",
+      "peter follows jesus",
+      "Matthew 4",
+      "Jesus Peter disciples"
+    ],
+    "category": "信心與順服",
+    "is_active": true
+  },
+  {
+    "id": "nt_31",
+    "testament": "NT",
+    "title_zh": "耶穌在迦拿變水為酒",
+    "title_en": "Wedding at Cana",
+    "aliases": [
+      "變水為酒",
+      "迦拿婚宴",
+      "第一個神蹟",
+      "六口石缸"
+    ],
+    "bible_reference": "約翰福音 2:1–11",
+    "summary": "耶穌參加迦拿的婚宴時酒用盡了，耶穌吩咐僕人把六口石缸倒滿水，水奇妙地變成上好的美酒，這是耶穌所行的第一個神蹟。",
+    "keywords_en": [
+      "wedding at cana",
+      "jesus turns water into wine",
+      "six stone jars cana",
+      "first miracle of jesus",
+      "John 2",
+      "Jesus Mary Cana"
+    ],
+    "category": "耶穌的神蹟",
+    "is_active": true
+  },
+  {
+    "id": "nt_32",
+    "testament": "NT",
+    "title_zh": "耶穌醫治癱子",
+    "title_en": "Jesus Heals the Paralytic",
+    "aliases": [
+      "拆屋頂",
+      "四個朋友抬癱子",
+      "從屋頂垂下來",
+      "拿起來你的褥子回家吧"
+    ],
+    "bible_reference": "馬可福音 2:1–12",
+    "summary": "四位朋友因屋內人太多進不去，便拆開屋頂把癱瘓的朋友從上方垂到耶穌面前；耶穌看見他們的信心，赦免他的罪並醫治他行走。",
+    "keywords_en": [
+      "jesus heals paralytic",
+      "friends lower man through roof",
+      "healing the paralyzed man bible",
+      "pick up your mat jesus",
+      "Mark 2",
+      "Jesus paralytic"
+    ],
+    "category": "耶穌的神蹟",
+    "is_active": true
+  },
+  {
+    "id": "nt_33",
+    "testament": "NT",
+    "title_zh": "耶穌平靜風浪",
+    "title_en": "Jesus Calms the Storm",
+    "aliases": [
+      "平靜風和海",
+      "船上的大風暴",
+      "住了吧靜了吧",
+      "門徒在船上害怕"
+    ],
+    "bible_reference": "馬可福音 4:35–41",
+    "summary": "耶穌與門徒乘船渡海時遇見狂風巨浪，門徒驚慌叫醒熟睡的耶穌，耶穌斥責風和海說「住了吧！靜了吧！」，海面立刻大大平靜。",
+    "keywords_en": [
+      "jesus calms the storm",
+      "storm on sea of galilee",
+      "jesus sleeping in boat",
+      "peace be still jesus",
+      "Mark 4",
+      "Jesus disciples storm"
+    ],
+    "category": "耶穌的神蹟",
+    "is_active": true
+  },
+  {
+    "id": "nt_34",
+    "testament": "NT",
+    "title_zh": "耶穌在水面上行走",
+    "title_en": "Jesus Walks on Water",
+    "aliases": [
+      "走在水面上",
+      "彼得在水上行走",
+      "海上行走",
+      "耶穌拉起彼得"
+    ],
+    "bible_reference": "馬太福音 14:22–33",
+    "summary": "夜裡門徒的船在風浪中搖晃，耶穌從水面上走向他們；彼得也鼓起勇氣跨出船走在海面上，當他害怕下沉時耶穌立刻伸手拉住他。",
+    "keywords_en": [
+      "jesus walks on water",
+      "peter walking on water",
+      "jesus saves peter water",
+      "sea of galilee night boat",
+      "Matthew 14",
+      "Jesus Peter water"
+    ],
+    "category": "耶穌的神蹟",
+    "is_active": true
+  },
+  {
+    "id": "nt_35",
+    "testament": "NT",
+    "title_zh": "五餅二魚",
+    "title_en": "Feeding the Five Thousand",
+    "aliases": [
+      "耶穌變出食物",
+      "餵飽五千人",
+      "五個餅兩條魚",
+      "耶穌分餅",
+      "小男孩獻上五餅二魚",
+      "十二個籃子"
+    ],
+    "bible_reference": "約翰福音 6:1–14",
+    "summary": "有五千多人聽耶穌講道到傍晚肚子餓了，一位小男孩獻出五個大麥餅與兩條小魚，耶穌祝謝分給眾人，大家吃飽後還剩下十二個籃子。",
+    "keywords_en": [
+      "feeding the 5000",
+      "loaves and fishes",
+      "five loaves two fish",
+      "jesus feeding crowd",
+      "boy bread fish jesus",
+      "John 6",
+      "Jesus bread fish"
+    ],
+    "category": "耶穌的神蹟",
+    "is_active": true
+  },
+  {
+    "id": "nt_36",
+    "testament": "NT",
+    "title_zh": "好撒馬利亞人",
+    "title_en": "The Good Samaritan",
+    "aliases": [
+      "誰是我的鄰舍",
+      "幫助受傷的人",
+      "愛鄰舍的比喻",
+      "撒瑪利亞人"
+    ],
+    "bible_reference": "路加福音 10:25–37",
+    "summary": "一個人被強盜打傷倒在路邊，祭司和利未人都繞道離開，唯有好心的撒馬利亞人停下來替他包紮傷口、照顧他，示範真正的愛鄰舍。",
+    "keywords_en": [
+      "good samaritan",
+      "parable of the good samaritan",
+      "samaritan helping injured man",
+      "love your neighbor bible",
+      "Luke 10",
+      "Samaritan"
+    ],
+    "category": "耶穌的比喻",
+    "is_active": true
+  },
+  {
+    "id": "nt_37",
+    "testament": "NT",
+    "title_zh": "浪子回頭",
+    "title_en": "The Prodigal Son",
+    "aliases": [
+      "慈父與浪子",
+      "小兒子回家",
+      "放豬的兒子",
+      "爸爸擁抱回家兒子"
+    ],
+    "bible_reference": "路加福音 15:11–32",
+    "summary": "小兒子拿走家產揮霍一空、淪落到替人放豬，醒悟後決定回家認錯；父親遠遠看見就跑去擁抱親吻他，歡喜擺設筵席迎接兒子回家。",
+    "keywords_en": [
+      "prodigal son",
+      "return of the prodigal son",
+      "father hugs prodigal son",
+      "parable prodigal son",
+      "Luke 15",
+      "Prodigal Son father"
+    ],
+    "category": "耶穌的比喻",
+    "is_active": true
+  },
+  {
+    "id": "nt_38",
+    "testament": "NT",
+    "title_zh": "失羊的比喻",
+    "title_en": "Parable of the Lost Sheep",
+    "aliases": [
+      "迷失的小羊",
+      "好牧人尋羊",
+      "一百隻羊丟了一隻",
+      "尋找迷羊"
+    ],
+    "bible_reference": "路加福音 15:1–7",
+    "summary": "一位牧羊人有一百隻羊，走失了其中一隻，他暫時安頓好九十九隻，翻山越嶺把迷失的小羊找回來扛在肩上歡喜慶祝。",
+    "keywords_en": [
+      "lost sheep parable",
+      "good shepherd lost sheep",
+      "shepherd carrying sheep",
+      "jesus good shepherd",
+      "Luke 15",
+      "Good Shepherd sheep"
+    ],
+    "category": "耶穌的比喻",
+    "is_active": true
+  },
+  {
+    "id": "nt_39",
+    "testament": "NT",
+    "title_zh": "撒該",
+    "title_en": "Zacchaeus",
+    "aliases": [
+      "爬桑樹的撒該",
+      "矮個子稅吏",
+      "耶穌到撒該家",
+      "撒該悔改"
+    ],
+    "bible_reference": "路加福音 19:1–10",
+    "summary": "個子矮小的稅吏長撒該為了看見耶穌爬上桑樹，耶穌抬頭親切呼喚他下來並去他家作客，撒該深受感動決心賠償並幫助窮人。",
+    "keywords_en": [
+      "zacchaeus sycamore tree",
+      "jesus and zacchaeus",
+      "zacchaeus climbing tree",
+      "tax collector bible",
+      "Luke 19",
+      "Jesus Zacchaeus"
+    ],
+    "category": "愛與饒恕",
+    "is_active": true
+  },
+  {
+    "id": "nt_40",
+    "testament": "NT",
+    "title_zh": "耶穌祝福小孩",
+    "title_en": "Jesus Blesses the Children",
+    "aliases": [
+      "讓小孩子到我這裡來",
+      "耶穌愛小孩",
+      "耶穌抱著小朋友",
+      "像小孩子一樣"
+    ],
+    "bible_reference": "馬可福音 10:13–16",
+    "summary": "家長帶孩子來請耶穌祝福，門徒原本想阻擋，但耶穌說「讓小孩子到我這裡來，不要禁止他們」，並溫柔地抱起孩子為他們按手祝福。",
+    "keywords_en": [
+      "jesus blesses the children",
+      "jesus loves children",
+      "let the little children come to me",
+      "jesus hugging children",
+      "Mark 10",
+      "Jesus children"
+    ],
+    "category": "愛與饒恕",
+    "is_active": true
+  },
+  {
+    "id": "nt_41",
+    "testament": "NT",
+    "title_zh": "拉撒路復活",
+    "title_en": "Raising of Lazarus",
+    "aliases": [
+      "耶穌叫拉撒路復活",
+      "拉撒路出來",
+      "馬大與馬利亞",
+      "耶穌哭了"
+    ],
+    "bible_reference": "約翰福音 11:1–44",
+    "summary": "耶穌的好友拉撒路已去世四天，耶穌與馬大、馬利亞一同哀傷流淚，接著在墳墓前大聲呼喚「拉撒路出來！」，拉撒路奇妙地活了過來。",
+    "keywords_en": [
+      "raising of lazarus",
+      "lazarus come out",
+      "jesus raises lazarus",
+      "lazarus tomb bible",
+      "John 11",
+      "Jesus Lazarus"
+    ],
+    "category": "耶穌的神蹟",
+    "is_active": true
+  },
+  {
+    "id": "nt_42",
+    "testament": "NT",
+    "title_zh": "耶穌騎驢進耶路撒冷",
+    "title_en": "Triumphal Entry into Jerusalem",
+    "aliases": [
+      "棕枝主日",
+      "和散那",
+      "騎小驢進城",
+      "眾人揮舞棕樹枝"
+    ],
+    "bible_reference": "馬太福音 21:1–11",
+    "summary": "耶穌騎著謙和的小驢駒進入耶路撒冷，群眾把衣服與棕樹枝鋪在路上，歡呼高喊「和散那！奉主名來的是應當稱頌的！」",
+    "keywords_en": [
+      "triumphal entry jerusalem",
+      "palm sunday jesus donkey",
+      "jesus riding donkey",
+      "hosanna palm branches",
+      "Matthew 21",
+      "Jesus Jerusalem donkey"
+    ],
+    "category": "受難與復活",
+    "is_active": true
+  },
+  {
+    "id": "nt_43",
+    "testament": "NT",
+    "title_zh": "最後的晚餐",
+    "title_en": "The Last Supper",
+    "aliases": [
+      "耶穌與門徒共進晚餐",
+      "逾越節晚餐",
+      "聖餐由來",
+      "耶穌為門徒洗腳"
+    ],
+    "bible_reference": "路加福音 22:7–23; 約翰福音 13:1–17",
+    "summary": "逾越節夜晚，耶穌謙卑地為門徒洗腳，並與十二門徒共進最後的晚餐，擘餅舉杯設立聖餐，提醒門徒彼此相愛並記念他。",
+    "keywords_en": [
+      "the last supper",
+      "jesus and twelve disciples dinner",
+      "jesus washing disciples feet",
+      "bread and cup last supper",
+      "Luke 22",
+      "Jesus disciples supper"
+    ],
+    "category": "受難與復活",
+    "is_active": true
+  },
+  {
+    "id": "nt_44",
+    "testament": "NT",
+    "title_zh": "耶穌被釘十字架",
+    "title_en": "The Crucifixion of Jesus",
+    "aliases": [
+      "受難日",
+      "各各他山",
+      "十字架的愛",
+      "耶穌為我們捨命"
+    ],
+    "bible_reference": "路加福音 23:26–49",
+    "summary": "耶穌背著十字架走上各各他山，為擔當世人的罪被釘在十字架上，他仍禱告求天父赦免傷害他的人，顯明最偉大的愛。",
+    "keywords_en": [
+      "crucifixion of jesus",
+      "three crosses calvary",
+      "empty cross hill",
+      "good friday bible",
+      "Luke 23",
+      "Jesus cross Calvary"
+    ],
+    "category": "受難與復活",
+    "is_active": true
+  },
+  {
+    "id": "nt_45",
+    "testament": "NT",
+    "title_zh": "耶穌復活",
+    "title_en": "The Resurrection of Jesus",
+    "aliases": [
+      "復活節故事",
+      "空墳墓",
+      "石頭滾開了",
+      "耶穌活了",
+      "天使宣告耶穌復活"
+    ],
+    "bible_reference": "路加福音 24:1–12; 馬太福音 28:1–10",
+    "summary": "第三天清晨婦女來到墳墓，發現大石頭已經滾開、墳墓是空的；天使宣告耶穌已經從死裡復活，帶給全世界永活的盼望。",
+    "keywords_en": [
+      "resurrection of jesus",
+      "empty tomb easter",
+      "rolled away stone tomb",
+      "angels at empty tomb",
+      "Luke 24",
+      "Matthew 28",
+      "Jesus resurrection"
+    ],
+    "category": "受難與復活",
+    "is_active": true
+  },
+  {
+    "id": "nt_46",
+    "testament": "NT",
+    "title_zh": "以馬忤斯的門徒",
+    "title_en": "The Road to Emmaus",
+    "aliases": [
+      "以馬忤斯路上",
+      "擘餅認出耶穌",
+      "兩個門徒遇見復活耶穌"
+    ],
+    "bible_reference": "路加福音 24:13–35",
+    "summary": "兩位憂傷的門徒走在往以馬忤斯的路上，復活的耶穌同行並為他們講解聖經，直到晚間一起吃飯耶穌擘餅時，他們才驚喜認出主。",
+    "keywords_en": [
+      "road to emmaus",
+      "supper at emmaus",
+      "jesus walking with two disciples",
+      "breaking bread emmaus",
+      "Luke 24",
+      "Jesus Emmaus"
+    ],
+    "category": "受難與復活",
+    "is_active": true
+  },
+  {
+    "id": "nt_47",
+    "testament": "NT",
+    "title_zh": "耶穌升天",
+    "title_en": "The Ascension of Jesus",
+    "aliases": [
+      "橄欖山升天",
+      "大使命",
+      "駕雲升天",
+      "耶穌回到天父那裡"
+    ],
+    "bible_reference": "使徒行傳 1:1–11",
+    "summary": "復活四十天後，耶穌囑咐門徒要將福音傳到地極並應許聖靈同在，隨後在門徒注視中被雲彩接升上天，天使應許他必再來。",
+    "keywords_en": [
+      "ascension of jesus",
+      "jesus ascending into clouds",
+      "disciples looking up sky",
+      "mount of olives ascension",
+      "Acts 1",
+      "Jesus ascension"
+    ],
+    "category": "早期教會",
+    "is_active": true
+  },
+  {
+    "id": "nt_48",
+    "testament": "NT",
+    "title_zh": "五旬節聖靈降臨",
+    "title_en": "Day of Pentecost",
+    "aliases": [
+      "聖靈降臨節",
+      "如火焰般的舌頭",
+      "彼得講道三千人信主",
+      "教會誕生"
+    ],
+    "bible_reference": "使徒行傳 2:1–41",
+    "summary": "五旬節當天門徒聚集禱告，天上響起大風聲音，有如火焰般的舌頭落在眾人頭上，門徒被聖靈充滿，勇敢用各國語言傳揚福音。",
+    "keywords_en": [
+      "pentecost holy spirit",
+      "tongues of fire disciples",
+      "day of pentecost bible",
+      "peter preaching pentecost",
+      "Acts 2",
+      "Pentecost apostles"
+    ],
+    "category": "早期教會",
+    "is_active": true
+  },
+  {
+    "id": "nt_49",
+    "testament": "NT",
+    "title_zh": "保羅在大馬士革遇見主",
+    "title_en": "Conversion of Paul",
+    "aliases": [
+      "掃羅歸主",
+      "大馬士革路上的大光",
+      "保羅信主",
+      "亞拿尼亞醫治掃羅"
+    ],
+    "bible_reference": "使徒行傳 9:1–20",
+    "summary": "原本逼迫基督徒的掃羅在前往大馬士革的路上被天上的大光照耀，聽見復活耶穌的呼喚，生命徹底翻轉，成為傳揚福音的使徒保羅。",
+    "keywords_en": [
+      "conversion of paul",
+      "road to damascus light",
+      "saul blinded light",
+      "paul apostle damascus",
+      "Acts 9",
+      "Paul Saul Damascus"
+    ],
+    "category": "早期教會",
+    "is_active": true
+  },
+  {
+    "id": "nt_50",
+    "testament": "NT",
+    "title_zh": "保羅與西拉在監獄中唱詩",
+    "title_en": "Paul and Silas in Prison",
+    "aliases": [
+      "監獄裡唱詩讚美",
+      "腓立比禁卒信主",
+      "地震監門大開",
+      "半夜禱告唱詩"
+    ],
+    "bible_reference": "使徒行傳 16:16–34",
+    "summary": "保羅與西拉在腓立比無故下監，半夜仍在牢裡禱告唱詩讚美神；忽然發生大地震、監門全開，看守監獄的禁卒全家因此信主受洗。",
+    "keywords_en": [
+      "paul and silas in prison",
+      "paul silas singing prison",
+      "earthquake prison doors open",
+      "philippian jailer bible",
+      "Acts 16",
+      "Paul Silas prison"
+    ],
+    "category": "早期教會",
+    "is_active": true
+  }
+]
