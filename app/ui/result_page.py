@@ -34,6 +34,7 @@ from app.ui.workers import BatchDownloadWorker, ImageSearchWorker, ThumbnailWork
 
 class ResultPage(QWidget):
     back_to_story_requested = Signal()
+    add_to_lesson_requested = Signal(object, object)  # ImageResult, Optional[story_id]
 
     def __init__(
         self,
@@ -245,7 +246,16 @@ class ResultPage(QWidget):
             preview_btn.setProperty("secondary", True)
             preview_btn.clicked.connect(lambda _checked=False, image=img: self._open_preview(image))
             actions.addWidget(preview_btn)
+
+        add_lesson_btn = QPushButton("＋加入教案")
+        add_lesson_btn.setProperty("secondary", True)
+        add_lesson_btn.clicked.connect(
+            lambda _checked=False, image=img: self.add_to_lesson_requested.emit(
+                image, self._current_story.id if self._current_story else None
+            )
+        )
         layout.addLayout(actions)
+        layout.addWidget(add_lesson_btn)
         return card
 
     def _on_thumb_loaded(self, image_id: str, local_path_str: str) -> None:

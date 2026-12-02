@@ -1,0 +1,2348 @@
+[
+  {
+    "id": "act_worship_01",
+    "title_zh": "創造讚美拍拍手（律動詩歌）",
+    "activity_type": "worship",
+    "story_ids": [
+      "ot_01",
+      "ot_04",
+      "ot_15",
+      "nt_35",
+      "*"
+    ],
+    "themes": [
+      "創造",
+      "感恩",
+      "讚美",
+      "奇妙創造"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 20,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "孩子可與老師或旁邊同學面對面擊掌互動。",
+    "materials": [
+      {
+        "name": "兒童讚美詩歌音檔與喇叭",
+        "quantity": "1 組",
+        "advance_prep": false
+      },
+      {
+        "name": "節奏響板或沙鈴（可選）",
+        "quantity": "每人 1 個",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "老師帶孩子圍成半圓，先示範「太陽畫大圈、小鳥拍翅膀、愛心放胸口」三個簡單動作。",
+      "播放輕快兒主詩歌，帶著 3–4 歲跟著拍手搖擺、5–6 歲完整做動作。",
+      "詩歌結束後一起舉起雙手說：「謝謝天父創造這麼棒的世界！」"
+    ],
+    "safety_notes": "孩子之間保持一臂距離，避免甩手時互相碰撞；沙鈴不可放入口中。"
+  },
+  {
+    "id": "act_worship_02",
+    "title_zh": "勇敢小精兵踏步敬拜",
+    "activity_type": "worship",
+    "story_ids": [
+      "ot_14",
+      "ot_17",
+      "ot_18",
+      "ot_22",
+      "ot_25",
+      "nt_33",
+      "nt_34",
+      "*"
+    ],
+    "themes": [
+      "勇敢",
+      "信心",
+      "得勝",
+      "倚靠神"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 20,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "全體一起原地踏步，不需家長配對。",
+    "materials": [
+      {
+        "name": "輕快敬拜詩歌音檔",
+        "quantity": "1 首",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "請孩子站起來原地踏步，雙手握拳展現「神與我同在」的勇敢姿勢。",
+      "跟著音樂節奏大聲唱出讚美詩歌，遇見副歌時雙手向上舉高。",
+      "最後用簡短禱告安定心神，準備進入聖經故事時間。"
+    ],
+    "safety_notes": "確認教室地板不滑，避免奔跑衝撞桌角。"
+  },
+  {
+    "id": "act_worship_03",
+    "title_zh": "耶穌愛我溫柔搖擺敬拜",
+    "activity_type": "worship",
+    "story_ids": [
+      "nt_26",
+      "nt_27",
+      "nt_37",
+      "nt_38",
+      "nt_40",
+      "nt_43",
+      "nt_45",
+      "*"
+    ],
+    "themes": [
+      "恩典",
+      "神的愛",
+      "平安",
+      "饒恕",
+      "愛人如己"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 20,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "孩子可雙手抱抱自己，感受耶穌溫暖的擁抱。",
+    "materials": [
+      {
+        "name": "溫柔抒情兒主詩歌音檔",
+        "quantity": "1 首",
+        "advance_prep": false
+      },
+      {
+        "name": "彩色雪紡絲巾（可選）",
+        "quantity": "每人 1 條",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "發給每位孩子一條絲巾（或徒手），跟著柔和旋律左右輕輕揮舞。",
+      "唱到「耶穌愛我」時，引導孩子雙手抱住自己或對身邊朋友微笑揮手。",
+      "結束時請大家安靜坐下，雙手放膝蓋準備聽故事。"
+    ],
+    "safety_notes": "絲巾僅供手握揮舞，提醒幼兒不可套在脖子上。"
+  },
+  {
+    "id": "act_worship_04",
+    "title_zh": "歡呼和散那搖棕枝敬拜",
+    "activity_type": "worship",
+    "story_ids": [
+      "nt_42",
+      "nt_45",
+      "nt_48",
+      "nt_50",
+      "*"
+    ],
+    "themes": [
+      "敬拜",
+      "喜樂",
+      "讚美",
+      "盼望"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 20,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "每位孩子手持自己的紙葉子一起歡呼。",
+    "materials": [
+      {
+        "name": "綠色紙剪成的大型棕樹葉（或綠色色紙）",
+        "quantity": "每人 1 張",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "發給孩子綠色紙葉，練習一起喊「和散那！讚美耶穌！」",
+      "跟著詩歌節奏高舉搖擺，唱完後將紙葉鋪在教室中央迎接故事時間。"
+    ],
+    "safety_notes": "使用圓角軟紙，不可使用竹籤或尖銳硬梗。"
+  },
+  {
+    "id": "act_move_01",
+    "title_zh": "勇敢投球遊戲（小石子打倒困難）",
+    "activity_type": "movement",
+    "story_ids": [
+      "ot_22",
+      "ot_17",
+      "ot_18"
+    ],
+    "themes": [
+      "勇敢",
+      "信心",
+      "倚靠神",
+      "得勝"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "孩子輪流排隊投擲，全班一起拍手加油。",
+    "materials": [
+      {
+        "name": "海綿軟球或揉成團的報紙球",
+        "quantity": "5 顆",
+        "advance_prep": false
+      },
+      {
+        "name": "紙箱或塑膠收納桶（目標桶）",
+        "quantity": "1 個",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "在地上貼出兩條起投線：近線給 3–4 歲、遠線給 5–6 歲。",
+      "告訴孩子：大衛倚靠神只用了小石子就得勝，我們遇到害怕的事也可以靠神勇敢面對。",
+      "孩子輪流喊出一句「神與我同在！」後，把軟球投進目標桶裡，全班拍手歡呼。"
+    ],
+    "safety_notes": "嚴禁使用硬球或真石頭，投擲方向不得朝向其他小朋友。"
+  },
+  {
+    "id": "act_move_02",
+    "title_zh": "動物兩兩進方舟",
+    "activity_type": "movement",
+    "story_ids": [
+      "ot_04",
+      "ot_01"
+    ],
+    "themes": [
+      "順服",
+      "保護",
+      "創造",
+      "秩序"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 15,
+    "min_kids": 3,
+    "max_kids": 18,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "沒有家長陪同的孩子由老師協助兩兩配對模仿動物。",
+    "materials": [
+      {
+        "name": "地上膠帶（貼出大方舟框框）",
+        "quantity": "1 捲",
+        "advance_prep": true
+      },
+      {
+        "name": "動物圖卡（大象、小鳥、獅子、兔子等）",
+        "quantity": "6–8 張",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "用膠帶在教室地板貼出一個大方舟範圍。",
+      "老師舉起動物圖卡，請孩子模仿該動物的叫聲與走路方式（3–4 歲自由模仿，5–6 歲兩兩牽手前進）。",
+      "老師喊「下大雨囉！快進方舟！」，所有小動物一起躲進膠帶方舟裡抱緊自己，感謝神保護我們。"
+    ],
+    "safety_notes": "提醒小朋友慢慢走不奔跑，避免在方舟入口推擠跌倒。"
+  },
+  {
+    "id": "act_move_03",
+    "title_zh": "走過分開的紅海隧道",
+    "activity_type": "movement",
+    "story_ids": [
+      "ot_14",
+      "ot_13",
+      "ot_15"
+    ],
+    "themes": [
+      "拯救",
+      "神蹟",
+      "勇敢",
+      "信靠"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 4,
+    "max_kids": 18,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "老師與大班孩子拉起藍色長布，所有孩子輪流走過乾地。",
+    "materials": [
+      {
+        "name": "藍色大型垃圾袋剪開或藍色長布條",
+        "quantity": "2 條",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "兩位老師（或老師與助教）在兩側舉起藍色布條像高高的海浪。",
+      "老師舉起手杖說「看神行大事！」，布條向兩邊打開變成一條乾地通道。",
+      "請孩子一個接一個開心地走過「紅海乾地」，走到對岸一起拍手說「謝謝神保護我們！」"
+    ],
+    "safety_notes": "布條不可蓋住幼兒口鼻，走動時保持單行排隊不推擠。"
+  },
+  {
+    "id": "act_move_04",
+    "title_zh": "繞城七圈安靜大挑戰",
+    "activity_type": "movement",
+    "story_ids": [
+      "ot_17",
+      "ot_06"
+    ],
+    "themes": [
+      "順服",
+      "忍耐",
+      "同心",
+      "勇敢"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 3,
+    "max_kids": 16,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "全班排成火車跟著老師一起繞行。",
+    "materials": [
+      {
+        "name": "軟積木或紙杯（堆成耶利哥城牆）",
+        "quantity": "15–20 個",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "在教室中央用紙杯或軟積木疊起一座小小的「城牆」。",
+      "老師帶孩子練習「安靜順服」：躡手躡腳繞著城牆走，前幾圈都不能出聲音。",
+      "數到最後一圈時，大家一起把手捲成喇叭狀大喊「神最大！」，並請老師輕推讓紙杯城牆倒下歡呼。"
+    ],
+    "safety_notes": "僅限使用輕質紙杯或軟積木，禁止使用木頭硬積木以免砸傷腳趾。"
+  },
+  {
+    "id": "act_move_05",
+    "title_zh": "尋找迷失的小綿羊",
+    "activity_type": "movement",
+    "story_ids": [
+      "nt_38",
+      "nt_37",
+      "nt_39"
+    ],
+    "themes": [
+      "恩典",
+      "寶貴價值",
+      "神的愛",
+      "接納"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 16,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "每位孩子都是小牧羊人，一起在教室裡尋找小羊圖卡。",
+    "materials": [
+      {
+        "name": "小羊紙卡或小綿羊玩偶",
+        "quantity": "5–10 張／隻",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "課前將小羊紙卡藏在教室低處安全角落（椅子下、書櫃旁）。",
+      "請孩子當小牧羊人去把走失的小羊一隻一隻找回來交給老師。",
+      "全部找齊後一起歡呼，告訴孩子：「耶穌愛你就像好牧人，一個小朋友都不會忘記！」"
+    ],
+    "safety_notes": "小羊卡片不可藏在高處或電源插座附近，避免孩子攀爬。"
+  },
+  {
+    "id": "act_move_06",
+    "title_zh": "暴風雨來了！平靜風浪木頭人",
+    "activity_type": "movement",
+    "story_ids": [
+      "nt_33",
+      "nt_34",
+      "nt_50"
+    ],
+    "themes": [
+      "平安",
+      "信靠",
+      "神的大能",
+      "不懼怕"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 18,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "孩子在自己位置上就能完成搖擺與靜止動作。",
+    "materials": [
+      {
+        "name": "無需額外材料（可用雙手拍大腿模擬雨聲）",
+        "quantity": "0",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "請孩子假裝坐在小船裡，當老師說「刮大風了！」，大家左右大幅度搖擺並發出呼呼風聲。",
+      "當老師大聲說「住了吧！靜了吧！」，所有孩子立刻像木頭人一樣安靜不動、露出平安微笑。",
+      "重複 3–4 次，最後一起深呼吸禱告：「耶穌能平靜風浪，也能讓我心裡平安。」"
+    ],
+    "safety_notes": "坐姿進行最安全，避免孩子搖晃過大撞到旁邊同學。"
+  },
+  {
+    "id": "act_story_01",
+    "title_zh": "五餅二魚神奇分享籃",
+    "activity_type": "story_interaction",
+    "story_ids": [
+      "nt_35",
+      "ot_15",
+      "ot_20"
+    ],
+    "themes": [
+      "分享",
+      "感恩",
+      "恩典",
+      "慷慨"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 15,
+    "min_kids": 2,
+    "max_kids": 18,
+    "prep_minutes": 10,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "每位孩子輪流把紙餅和紙魚放進大籃子分享。",
+    "materials": [
+      {
+        "name": "厚紙板剪出的小圓餅 5 個、小魚 2 條",
+        "quantity": "1 組",
+        "advance_prep": true
+      },
+      {
+        "name": "小藤籃或紙盒",
+        "quantity": "1 個",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "講到小男孩獻出午餐時，請孩子輪流數一數「1、2、3、4、5 個餅，1、2 條魚」。",
+      "大家一起閉眼學耶穌謝飯禱告，再把籃子傳給下一位同學說「我願意跟你分享！」。",
+      "請 5–6 歲孩子說出一件這週願意和家人分享的小東西。"
+    ],
+    "safety_notes": "紙卡邊緣修圓，提醒 3 歲幼兒不要把紙餅放進嘴裡。"
+  },
+  {
+    "id": "act_story_02",
+    "title_zh": "聖經圖卡排排看（情節記憶遊戲）",
+    "activity_type": "story_interaction",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "信心",
+      "順服",
+      "智慧",
+      "認識聖經"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "老師將本程式下載的 3–4 張故事圖片印出，孩子輪流舉手貼上白板。",
+    "materials": [
+      {
+        "name": "本週故事 3–4 張印出圖卡（可用本軟體下載）",
+        "quantity": "1 組",
+        "advance_prep": true
+      },
+      {
+        "name": "磁鐵或無痕黏土",
+        "quantity": "4 個",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "講完故事後，把 3–4 張故事插畫打亂順序貼在白板上。",
+      "3–4 歲孩子指認圖裡的主角是誰；5–6 歲孩子協助把圖片依「先發生 → 後發生」排好順序。",
+      "排完後大家一起用 1 句話重述今天的故事核心信息。"
+    ],
+    "safety_notes": "磁鐵請由老師收放，避免幼兒誤吞小型磁鐵。"
+  },
+  {
+    "id": "act_story_03",
+    "title_zh": "傾聽神的聲音：猜猜誰叫我",
+    "activity_type": "story_interaction",
+    "story_ids": [
+      "ot_21",
+      "ot_12",
+      "nt_26",
+      "nt_49"
+    ],
+    "themes": [
+      "聆聽神",
+      "順服",
+      "禱告",
+      "忠心"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 3,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "全班圍圈玩猜聲音遊戲，不需家長陪同。",
+    "materials": [
+      {
+        "name": "無需額外材料",
+        "quantity": "0",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "一位志願小朋友轉背閉上眼睛，老師輕點另一位小朋友溫柔喊他的名字。",
+      "猜對是誰叫自己後，全班一起練習撒母耳的話：「主啊，請說，我願意聽！」",
+      "引導孩子知道：透過聽聖經故事和禱告，我們就能聽見天父的聲音。"
+    ],
+    "safety_notes": "僅限坐姿閉眼，不需蒙眼布，以免 3–4 歲幼兒感到害怕。"
+  },
+  {
+    "id": "act_story_04",
+    "title_zh": "獅子睡覺了！安靜禱告時間",
+    "activity_type": "story_interaction",
+    "story_ids": [
+      "ot_25",
+      "ot_19"
+    ],
+    "themes": [
+      "禱告",
+      "勇敢",
+      "保護",
+      "忠心"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 16,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "全班輪流扮演溫馴打瞌睡的小獅子與禱告的但以理。",
+    "materials": [
+      {
+        "name": "獅子手偶或圖卡（可選）",
+        "quantity": "1 個",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "請孩子先假裝獅子張嘴「吼——」，接著老師說「天使來封住獅子的口囉！」，大家立刻閉上嘴巴假裝打呼嚕睡覺。",
+      "老師帶孩子練習像但以理一樣雙手合十禱告，把心裡害怕的事告訴天父。"
+    ],
+    "safety_notes": "提醒扮演獅子時不可真的推抓或咬其他同學。"
+  },
+  {
+    "id": "act_story_05",
+    "title_zh": "好牧人與愛心袋（故事物品猜猜樂）",
+    "activity_type": "story_interaction",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "恩典",
+      "神的愛",
+      "信心",
+      "感恩"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "每位孩子輪流伸手進神秘袋摸一件物品。",
+    "materials": [
+      {
+        "name": "不透明布袋或紙袋",
+        "quantity": "1 個",
+        "advance_prep": false
+      },
+      {
+        "name": "與故事相關的安全生活小物 3 件（如小毛巾、小杯子、棉花球）",
+        "quantity": "3 件",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "把與本週故事有關的安全小物放進布袋中。",
+      "請小朋友伸手摸一摸猜猜是什麼，再拿出來連結到聖經故事裡的情節。",
+      "透過觸覺加深 3–4 歲幼兒對故事的具體印象。"
+    ],
+    "safety_notes": "袋內物品體積須大於 5 公分、無尖銳邊緣，避免誤吞或刮傷。"
+  },
+  {
+    "id": "act_book_01",
+    "title_zh": "故事繪本延伸共讀：當我害怕的時候",
+    "activity_type": "picture_book",
+    "story_ids": [
+      "ot_14",
+      "ot_22",
+      "ot_25",
+      "nt_33",
+      "nt_34",
+      "*"
+    ],
+    "themes": [
+      "勇敢",
+      "平安",
+      "不懼怕",
+      "信靠"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 15,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "孩子圍坐在地墊上聽老師說繪本，並舉手回應。",
+    "materials": [
+      {
+        "name": "教會品格繪本（勇敢／不怕黑主題，或以本軟體下載的繪本圖卡代替）",
+        "quantity": "1 本",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "老師慢速翻頁共讀繪本，指著人物表情問 3–4 歲：「他現在開心還是害怕？」",
+      "問 5–6 歲：「如果換成是你，你會怎麼向耶穌禱告？」",
+      "最後用本週記憶句做總結，邀請孩子點頭回應。"
+    ],
+    "safety_notes": "確認地墊平整，確保後排孩子也能清楚看見繪本畫面。"
+  },
+  {
+    "id": "act_book_02",
+    "title_zh": "品格繪本延伸共讀：分享與原諒的快樂",
+    "activity_type": "picture_book",
+    "story_ids": [
+      "ot_08",
+      "ot_10",
+      "nt_35",
+      "nt_36",
+      "nt_37",
+      "nt_39",
+      "*"
+    ],
+    "themes": [
+      "饒恕",
+      "分享",
+      "愛人如己",
+      "恩典",
+      "憐憫"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 15,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "全班圍坐共讀，不需家長在場。",
+    "materials": [
+      {
+        "name": "分享／原諒主題繪本（或本軟體下載的兒童故事插畫）",
+        "quantity": "1 本",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "透過繪本呈現「不願意分享／吵架」與「願意和好分享」的對比畫面。",
+      "請孩子幫繪本主角想一個「溫柔的解決辦法」。",
+      "連結回今天聖經故事裡的愛與饒恕。"
+    ],
+    "safety_notes": "無特殊安全風險，留意繪本翻頁時不劃傷幼童小手。"
+  },
+  {
+    "id": "act_role_01",
+    "title_zh": "小小好撒馬利亞人救護站",
+    "activity_type": "role_play",
+    "story_ids": [
+      "nt_36",
+      "nt_32",
+      "ot_20"
+    ],
+    "themes": [
+      "憐憫",
+      "愛人如己",
+      "友愛",
+      "幫助弱小"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 15,
+    "min_kids": 2,
+    "max_kids": 16,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "孩子可替絨毛玩偶貼 OK 繃、蓋小被子，無需家長陪同。",
+    "materials": [
+      {
+        "name": "絨毛小熊或布偶",
+        "quantity": "2–3 隻",
+        "advance_prep": false
+      },
+      {
+        "name": "紙膠帶或可愛 OK 繃貼紙、小手帕",
+        "quantity": "數張",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "告訴孩子：「小熊跌倒受傷了，誰願意像好撒馬利亞人一樣照顧牠？」",
+      "3–4 歲孩子幫小熊輕拍安慰、蓋手帕；5–6 歲孩子練習貼紙膠帶包紮並說一句關心的話。",
+      "結束時讚美每位孩子的愛心，鼓勵他們本週也主動關心受傷或難過的同學。"
+    ],
+    "safety_notes": "紙膠帶不可貼在小朋友口鼻或頭髮上，只貼在玩偶身上。"
+  },
+  {
+    "id": "act_role_02",
+    "title_zh": "伯利恆馬槽小劇場",
+    "activity_type": "role_play",
+    "story_ids": [
+      "nt_26",
+      "nt_27",
+      "nt_28"
+    ],
+    "themes": [
+      "耶穌的愛",
+      "謙卑",
+      "敬拜",
+      "喜樂"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 15,
+    "min_kids": 3,
+    "max_kids": 18,
+    "prep_minutes": 10,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "孩子自由挑選想當牧羊人、小綿羊、天使或博士。",
+    "materials": [
+      {
+        "name": "嬰兒布偶與小毛巾（代表馬槽聖嬰）",
+        "quantity": "1 組",
+        "advance_prep": false
+      },
+      {
+        "name": "黃色紙星星（代表伯利恆之星）",
+        "quantity": "1 個",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "請孩子自由選擇角色：天使拍翅膀、牧羊人來看小耶穌、博士跟隨紙星星獻上祝福。",
+      "老師旁白講述耶穌降生的溫暖夜晚，讓孩子做出對應動作。",
+      "最後全體一起向馬槽的小耶穌說：「耶穌生日快樂，謝謝你愛我們！」"
+    ],
+    "safety_notes": "不需使用複雜披風或綁繩服飾，避免絆倒或勒頸風險。"
+  },
+  {
+    "id": "act_role_03",
+    "title_zh": "撒該爬樹找耶穌（情境扮演）",
+    "activity_type": "role_play",
+    "story_ids": [
+      "nt_39",
+      "nt_30",
+      "nt_40"
+    ],
+    "themes": [
+      "悔改",
+      "恩典",
+      "接納",
+      "渴慕耶穌"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 3,
+    "max_kids": 16,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "老師扮演耶穌，孩子輪流假裝墊腳張望與歡喜迎接耶穌。",
+    "materials": [
+      {
+        "name": "穩固的矮踏墊或地上綠色紙圓（代表桑樹，不爬高）",
+        "quantity": "1 張",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "先請小朋友蹲低假裝矮矮的撒該，踮起腳尖左右張望「耶穌在哪裡？」",
+      "站上地上的綠色桑樹紙圓，老師溫柔喊出小朋友的名字說：「○○，下來吧，今天我要去你家作客！」",
+      "請 5–6 歲分享：如果耶穌來我家，我想怎麼對家人更好？"
+    ],
+    "safety_notes": "嚴禁讓幼兒真的爬上椅子或桌子，以地面綠色圓墊象徵大樹最安全。"
+  },
+  {
+    "id": "act_role_04",
+    "title_zh": "浪子回家大擁抱（親子／師生小劇）",
+    "activity_type": "role_play",
+    "story_ids": [
+      "nt_37",
+      "ot_08",
+      "ot_10"
+    ],
+    "themes": [
+      "饒恕",
+      "恩典",
+      "無條件的愛",
+      "悔改"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 16,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "無家長陪同的孩子可由老師張開雙手微笑擊掌或擁抱迎接。",
+    "materials": [
+      {
+        "name": "紙皇冠或彩帶（象徵父親的喜樂迎接）",
+        "quantity": "1 個",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "老師示範說「對不起，我錯了」與父親開心說「歡迎回家，我永遠愛你！」。",
+      "請孩子從教室一端慢慢走過來，練習勇敢說對不起並獲得熱烈掌聲與擁抱。",
+      "告訴孩子：天父永遠張開雙臂等我們回家，願意饒恕認錯的孩子。"
+    ],
+    "safety_notes": "尊重害羞孩子的身體界線，不想擁抱時可改以擊掌或比愛心代替。"
+  },
+  {
+    "id": "act_role_05",
+    "title_zh": "耶穌洗腳小幫手（謙卑服事練習）",
+    "activity_type": "role_play",
+    "story_ids": [
+      "nt_43",
+      "nt_40",
+      "ot_21"
+    ],
+    "themes": [
+      "謙卑服事",
+      "愛心",
+      "彼此相愛",
+      "順服"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 16,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "孩子用乾淨濕紙巾幫小玩偶擦手擦腳，或幫老師遞一張衛生紙。",
+    "materials": [
+      {
+        "name": "嬰兒用純水濕紙巾",
+        "quantity": "1 包",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "老師先用溫柔的方式幫一位小助手擦手，說明耶穌幫門徒洗腳就是最謙卑的愛。",
+      "請小朋友兩兩一組（或幫手邊玩偶）輕輕擦擦手並說「耶穌愛你，我也愛你！」。",
+      "鼓勵孩子回家主動幫忙收玩具、拿拖鞋，做愛心小幫手。"
+    ],
+    "safety_notes": "使用純水無香精濕紙巾，避免皮膚過敏；不需真的端水盆以防滑倒。"
+  },
+  {
+    "id": "act_craft_01",
+    "title_zh": "彩虹之約圓點貼紙畫",
+    "activity_type": "craft",
+    "story_ids": [
+      "ot_04",
+      "ot_01",
+      "ot_06"
+    ],
+    "themes": [
+      "信實",
+      "恩典",
+      "創造",
+      "感恩"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 15,
+    "min_kids": 2,
+    "max_kids": 16,
+    "prep_minutes": 15,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "使用免剪刀撕貼材料，3 歲幼兒也能在老師協助下獨立完成。",
+    "materials": [
+      {
+        "name": "印有方舟或白雲輪廓的圖畫紙",
+        "quantity": "每人 1 張",
+        "advance_prep": true
+      },
+      {
+        "name": "彩色大圓點貼紙（紅橙黃綠藍紫）",
+        "quantity": "數張",
+        "advance_prep": false
+      },
+      {
+        "name": "棉花球與安全膠水（可選）",
+        "quantity": "每人 2 顆",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "發給每位孩子圖畫紙與彩色圓點貼紙。",
+      "引導 3–4 歲自由把彩色圓點貼成彩虹弧線；5–6 歲可依彩虹順序排列並畫上喜歡的小動物。",
+      "在作品角落蓋上或寫下「神永遠守約愛我！」，讓孩子帶回家分享。"
+    ],
+    "safety_notes": "全程免用剪刀；提醒幼童圓點貼紙與棉花球不可塞入口鼻。"
+  },
+  {
+    "id": "act_craft_02",
+    "title_zh": "約瑟的彩衣撕貼畫",
+    "activity_type": "craft",
+    "story_ids": [
+      "ot_09",
+      "ot_10"
+    ],
+    "themes": [
+      "神的同在",
+      "饒恕",
+      "盼望",
+      "恩典"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 15,
+    "min_kids": 2,
+    "max_kids": 16,
+    "prep_minutes": 15,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "老師預先撕好彩色紙條，幼兒只需塗口紅膠貼在衣服輪廓上。",
+    "materials": [
+      {
+        "name": "衣服輪廓圖畫紙",
+        "quantity": "每人 1 張",
+        "advance_prep": true
+      },
+      {
+        "name": "彩色色紙條",
+        "quantity": "每組 1 份",
+        "advance_prep": true
+      },
+      {
+        "name": "無毒口紅膠",
+        "quantity": "每 2 人 1 支",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "讓孩子挑選喜歡的彩色紙條，用口紅膠貼滿約瑟的衣服。",
+      "提醒孩子：雖然約瑟遇見困難，神一直與他同在，他也學習原諒哥哥。"
+    ],
+    "safety_notes": "使用可水洗無毒口紅膠，免用剪刀；完成後協助幼兒洗手。"
+  },
+  {
+    "id": "act_craft_03",
+    "title_zh": "空墳墓復活節感恩卡",
+    "activity_type": "craft",
+    "story_ids": [
+      "nt_44",
+      "nt_45",
+      "nt_46",
+      "nt_47"
+    ],
+    "themes": [
+      "復活大能",
+      "盼望",
+      "恩典",
+      "喜樂"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 15,
+    "min_kids": 2,
+    "max_kids": 16,
+    "prep_minutes": 15,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "預先裁好灰色圓形紙「大石頭」，孩子貼上星星貼紙與太陽即可完成。",
+    "materials": [
+      {
+        "name": "對折色卡紙（已畫好山洞輪廓）",
+        "quantity": "每人 1 張",
+        "advance_prep": true
+      },
+      {
+        "name": "預裁灰色圓形紙（滾開的大石頭）",
+        "quantity": "每人 1 個",
+        "advance_prep": true
+      },
+      {
+        "name": "蠟筆、星星貼紙與口紅膠",
+        "quantity": "每組 1 份",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "請孩子把灰色圓紙貼在山洞旁，象徵「大石頭滾開了，耶穌復活了！」。",
+      "在卡紙上貼滿閃亮星星與太陽，畫出開心的笑臉。",
+      "帶回家跟爸媽說：「耶穌活著，天天陪著我們！」"
+    ],
+    "safety_notes": "所有紙型由老師課前裁切完成，幼兒不接觸尖銳剪刀或金屬扣。"
+  },
+  {
+    "id": "act_craft_04",
+    "title_zh": "耶穌是真光！彩色火把／小燈籠",
+    "activity_type": "craft",
+    "story_ids": [
+      "ot_12",
+      "ot_18",
+      "ot_24",
+      "nt_48",
+      "nt_49"
+    ],
+    "themes": [
+      "發光",
+      "聖靈充滿",
+      "勇敢",
+      "引導"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 15,
+    "min_kids": 2,
+    "max_kids": 16,
+    "prep_minutes": 15,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "使用衛生紙捲筒與紅色橘色皺紋紙，幼兒輕鬆塞入黏貼。",
+    "materials": [
+      {
+        "name": "紙杯或紙捲筒",
+        "quantity": "每人 1 個",
+        "advance_prep": true
+      },
+      {
+        "name": "紅、橘、黃色皺紋紙",
+        "quantity": "每組 1 份",
+        "advance_prep": true
+      },
+      {
+        "name": "貼紙與安全膠帶",
+        "quantity": "每組 1 份",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "讓孩子在紙捲筒外面貼上自己喜歡的貼紙裝飾。",
+      "把紅橘黃色皺紋紙揉鬆塞進捲筒頂端，變成安全又漂亮的「勇敢小火把」。",
+      "大家一起舉起小火把說：「我要為主發光！」"
+    ],
+    "safety_notes": "嚴禁使用真實蠟燭或打火機；紙捲筒邊緣保持平滑。"
+  },
+  {
+    "id": "act_craft_05",
+    "title_zh": "我的小手禱告花",
+    "activity_type": "craft",
+    "story_ids": [
+      "ot_07",
+      "ot_16",
+      "ot_23",
+      "nt_29",
+      "nt_31",
+      "nt_41",
+      "*"
+    ],
+    "themes": [
+      "禱告",
+      "感恩",
+      "愛神",
+      "順服"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 15,
+    "min_kids": 2,
+    "max_kids": 16,
+    "prep_minutes": 10,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "老師幫孩子描出手掌輪廓，孩子塗色與貼上愛心貼紙即可。",
+    "materials": [
+      {
+        "name": "白色圖畫紙",
+        "quantity": "每人 1 張",
+        "advance_prep": false
+      },
+      {
+        "name": "粗桿無毒蠟筆與愛心貼紙",
+        "quantity": "每組 1 盒",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "幫每位孩子把小手放在紙上描出可愛的手印輪廓。",
+      "讓孩子在五根手指上塗上喜歡顏色，代表「謝謝天父、愛爸媽、愛朋友、勇敢、乖乖聽話」。",
+      "一起舉起小手畫為家人獻上簡短禱告。"
+    ],
+    "safety_notes": "選用粗桿無毒防斷蠟筆，避免幼兒折斷誤食。"
+  },
+  {
+    "id": "act_parent_01",
+    "title_zh": "親子祝福擁抱圈",
+    "activity_type": "parent_child",
+    "story_ids": [
+      "nt_40",
+      "nt_27",
+      "nt_37",
+      "ot_11",
+      "*"
+    ],
+    "themes": [
+      "祝福",
+      "天父的愛",
+      "恩典",
+      "家庭祝福"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 20,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "建議",
+    "solo_child_alternative": "沒有家長在場的孩子由老師溫柔按手在肩上祝福並給予鼓勵貼紙。",
+    "materials": [
+      {
+        "name": "鼓勵小貼紙",
+        "quantity": "每人 1 張",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "邀請在場家長（或老師）輕輕把手放在孩子頭上或肩膀上。",
+      "跟著主領老師念出一句簡短祝福：「天父好愛你，你是獨一無二的寶貝！」",
+      "互相微笑擊掌或擁抱，把溫馨感受帶回家。"
+    ],
+    "safety_notes": "若孩子害羞或家長未出席，務必由老師自然陪伴，不讓孩子覺得孤單。"
+  },
+  {
+    "id": "act_parent_02",
+    "title_zh": "親子記憶句動作接龍",
+    "activity_type": "parent_child",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "認識聖經",
+      "信心",
+      "感恩",
+      "喜樂"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 20,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "孩子直接與全班同學及老師一起做動作接龍，完全不影響參與。",
+    "materials": [
+      {
+        "name": "寫有本週簡短記憶句的大字卡",
+        "quantity": "1 張",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "老師為本週簡短記憶句設計 3 個簡單動作（例如：指天、比愛心、比讚）。",
+      "先由老師帶小朋友做一次，再請小朋友當「小老師」教現場爸媽（或同學）一起做！",
+      "讓孩子獲得滿滿成就感，回家也樂意表演給家人看。"
+    ],
+    "safety_notes": "動作幅度保持輕柔，避免過度跳躍。"
+  },
+  {
+    "id": "act_disc_01",
+    "title_zh": "表情卡說說看：如果是你會怎麼辦？",
+    "activity_type": "discussion",
+    "story_ids": [
+      "ot_02",
+      "ot_03",
+      "ot_05",
+      "ot_08",
+      "ot_23",
+      "nt_36",
+      "nt_39",
+      "*"
+    ],
+    "themes": [
+      "情緒管理",
+      "誠實",
+      "智慧",
+      "愛人如己",
+      "忍耐"
+    ],
+    "age_groups": [
+      "5-6",
+      "3-4"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "全班圍坐舉牌或指認表情卡即可，不需家長陪同。",
+    "materials": [
+      {
+        "name": "開心、生氣、害怕、難過 4 張大表情卡",
+        "quantity": "1 組",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "舉出 1–2 個生活小情境（例如：玩具被搶走了、不小心打破杯子）。",
+      "請 3–4 歲指一指「現在會是什麼表情？」，請 5–6 歲說說看「怎麼做會讓耶穌開心？」。",
+      "給予每個發言的孩子口頭肯定，不以標準答案批評孩子。"
+    ],
+    "safety_notes": "營造安全接納的氣氛，若孩子不想發言可點頭或指卡片即可。"
+  },
+  {
+    "id": "act_disc_02",
+    "title_zh": "感恩蘋果樹：今天我想謝謝神什麼？",
+    "activity_type": "discussion",
+    "story_ids": [
+      "ot_01",
+      "ot_15",
+      "nt_31",
+      "nt_32",
+      "nt_35",
+      "nt_41",
+      "nt_50",
+      "*"
+    ],
+    "themes": [
+      "感恩",
+      "禱告",
+      "恩典",
+      "喜樂"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 18,
+    "prep_minutes": 10,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "孩子把蘋果便條紙貼到大樹海報上，無需家長陪同。",
+    "materials": [
+      {
+        "name": "全開大樹海報紙",
+        "quantity": "1 張",
+        "advance_prep": true
+      },
+      {
+        "name": "蘋果形狀或圓形便利貼",
+        "quantity": "每人 1 張",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "請每位孩子說出一件今天很開心的事（例如：好吃的早餐、好朋友、爸爸媽媽）。",
+      "老師幫忙把孩子的話簡短寫在便利貼上，由孩子親手貼到感恩大樹上。",
+      "全班一起看著滿滿的感恩樹，說一聲「謝謝天父！」結束討論。"
+    ],
+    "safety_notes": "海報貼在幼兒伸手可及的牆面高度，避免孩子踮腳爬椅。"
+  },
+  {
+    "id": "act_disc_03",
+    "title_zh": "小小傳福音卡片（畫給好朋友的祝福）",
+    "activity_type": "discussion",
+    "story_ids": [
+      "nt_30",
+      "nt_46",
+      "nt_47",
+      "nt_48",
+      "nt_49",
+      "nt_50"
+    ],
+    "themes": [
+      "分享福音",
+      "大使命",
+      "勇敢見證",
+      "愛心"
+    ],
+    "age_groups": [
+      "5-6",
+      "3-4"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 16,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "每位孩子用蠟筆在祝福卡畫上愛心或太陽送給想關心的人。",
+    "materials": [
+      {
+        "name": "空白名片大小祝福卡（印上「耶穌愛你」）",
+        "quantity": "每人 1 張",
+        "advance_prep": true
+      },
+      {
+        "name": "無毒粗蠟筆",
+        "quantity": "每組 1 盒",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "問問孩子：「你最想把『耶穌愛你』這個好消息送給誰？」（如阿公、阿嬤、同學）。",
+      "請孩子在卡片上畫上笑臉或愛心，帶回家親手送給對方。"
+    ],
+    "safety_notes": "使用圓角厚紙卡與無毒粗蠟筆。"
+  },
+  {
+    "id": "act_ot_01",
+    "title_zh": "感統大毛巾拉雪橇：約瑟運糧送愛心",
+    "activity_type": "movement",
+    "story_ids": [
+      "ot_10",
+      "ot_20",
+      "nt_28",
+      "nt_35",
+      "*"
+    ],
+    "themes": [
+      "智慧管理",
+      "分享",
+      "感恩",
+      "愛心",
+      "殷勤"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 16,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "孩子自己拉著放有 2–3 隻布偶或輕量積木的大毛巾運到「愛心倉庫」，提供本體覺輸入幫助安定。",
+    "materials": [
+      {
+        "name": "厚浴巾或大毛巾",
+        "quantity": "2 條",
+        "advance_prep": false
+      },
+      {
+        "name": "絨毛玩偶或軟積木（代表糧食／禮物）",
+        "quantity": "4–6 個",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "參考兒童職能治療本體覺「拉雪橇」活動：把玩偶或軟積木放在大毛巾上當作要分享的糧食或禮物。",
+      "請孩子雙手抓緊毛巾前緣，慢慢把「愛心糧食」拉到教室另一端的終點線。",
+      "到達終點後大喊「謝謝神供應我們！」，再換下一位小朋友接力。"
+    ],
+    "safety_notes": "地面需平坦無障礙物；毛巾上僅放輕量柔軟物品，避免過重拉傷或往後跌坐。"
+  },
+  {
+    "id": "act_ot_02",
+    "title_zh": "精細動作撈魚趣：得人如得魚",
+    "activity_type": "movement",
+    "story_ids": [
+      "nt_30",
+      "nt_35",
+      "ot_11"
+    ],
+    "themes": [
+      "跟從耶穌",
+      "分享福音",
+      "保護",
+      "順服"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "使用乾式彩色毛球或海綿小魚盆，孩子輪流用大湯匙或小濾網撈起放進籃子。",
+    "materials": [
+      {
+        "name": "大塑膠臉盆（乾式，不裝水更安全整潔）",
+        "quantity": "2 個",
+        "advance_prep": false
+      },
+      {
+        "name": "泡棉小魚或彩色大毛球",
+        "quantity": "20 個",
+        "advance_prep": true
+      },
+      {
+        "name": "塑膠大湯匙或兒童小紗網",
+        "quantity": "4 支",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "改編自職能治療「臉盆撈金魚」乾式版：在臉盆中放入泡棉小魚或彩色大毛球。",
+      "3–4 歲用小濾網撈起小魚；5–6 歲用塑膠大湯匙保持平衡運到分享籃裡。",
+      "一邊撈一邊連結故事：「耶穌邀請我們一起把愛分享給更多好朋友！」"
+    ],
+    "safety_notes": "毛球直徑須大於 4 公分避免誤吞；乾式玩法可避免教室濕滑跌倒。"
+  },
+  {
+    "id": "act_ot_03",
+    "title_zh": "小狗鑽山洞運寶物（前庭＋本體覺）",
+    "activity_type": "movement",
+    "story_ids": [
+      "ot_25",
+      "nt_45",
+      "ot_14",
+      "*"
+    ],
+    "themes": [
+      "勇敢",
+      "保護",
+      "盼望",
+      "信心"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "孩子輪流爬過安全軟隧道或矮桌山洞，把小豆袋送到終點。",
+    "materials": [
+      {
+        "name": "兒童布製爬行隧道（或 2 張穩固矮桌鋪軟墊）",
+        "quantity": "1 組",
+        "advance_prep": true
+      },
+      {
+        "name": "布製小豆袋或軟球",
+        "quantity": "6 個",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "參考復健感統「小狗鑽洞」活動：排好短距離爬行隧道或穩固矮桌通道。",
+      "請孩子手拿小豆袋，練習身體不碰到山洞，手腳並用爬到出口交給老師。",
+      "爬出來時全班一起歡呼「耶穌保護我，我不害怕！」"
+    ],
+    "safety_notes": "桌腳包邊且地面鋪巧拼地墊，每次限 1 位幼兒爬行，避免在隧道內碰撞。"
+  },
+  {
+    "id": "act_ot_04",
+    "title_zh": "動物走路大集合（本體覺雙側協調）",
+    "activity_type": "movement",
+    "story_ids": [
+      "ot_01",
+      "ot_04",
+      "ot_13",
+      "ot_25"
+    ],
+    "themes": [
+      "創造",
+      "保護",
+      "順服",
+      "喜樂"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 18,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "全班排成橫排一起模仿螃蟹橫走、青蛙蹲跳、小熊四足爬行。",
+    "materials": [
+      {
+        "name": "無需額外材料（可搭配動物圖卡）",
+        "quantity": "0",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "參考兒童復健「學動物走路」感統活動：老師輪流喊出 4 種動物動作（小熊爬、螃蟹橫走、小兔跳、大象踏步）。",
+      "讓高活動量孩子充分獲得關節本體覺輸入，自然幫助情緒穩定、接下來的故事更專心。",
+      "最後大家一起學小綿羊慢慢走回座位安靜坐好。"
+    ],
+    "safety_notes": "清空中央地墊，提醒孩子保持間距、青蛙跳幅度不宜過大。"
+  },
+  {
+    "id": "act_ot_05",
+    "title_zh": "抱球滾滾樂：滾開大石頭！",
+    "activity_type": "movement",
+    "story_ids": [
+      "nt_45",
+      "nt_41",
+      "ot_22",
+      "ot_17"
+    ],
+    "themes": [
+      "復活大能",
+      "盼望",
+      "勇敢",
+      "得勝"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 14,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "在厚軟墊上雙手推滾大充氣球，或側滾抱球運送到終點。",
+    "materials": [
+      {
+        "name": "充氣大沙灘球或軟瑜珈球",
+        "quantity": "2 顆",
+        "advance_prep": false
+      },
+      {
+        "name": "巧拼或體操軟墊",
+        "quantity": "1 區",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "參考復健感統「抱球翻滾／推球」：把大軟球想像成墳墓前的大石頭或生活裡的大困難。",
+      "3–4 歲雙手推著大球往前滾到終點；5–6 歲挑戰趴推或抱球在軟墊上側翻 2 圈。",
+      "滾完後一起拍手歡呼：「耶穌復活了！大石頭滾開了！」"
+    ],
+    "safety_notes": "僅限在軟墊上進行，移除周圍硬物；若孩子覺得頭暈立刻停下休息。"
+  },
+  {
+    "id": "act_ot_06",
+    "title_zh": "巧手夾夾樂：清晨撿嗎哪與麥穗",
+    "activity_type": "story_interaction",
+    "story_ids": [
+      "ot_15",
+      "ot_20",
+      "nt_35",
+      "nt_38"
+    ],
+    "themes": [
+      "感恩",
+      "殷勤",
+      "分享",
+      "天父的供應"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 16,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "3–4 歲用手抓或大夾子、5–6 歲用塑膠大夾子將棉花球分類放進紙杯。",
+    "materials": [
+      {
+        "name": "白色與黃色大棉花球（代表嗎哪／麥穗）",
+        "quantity": "30 顆",
+        "advance_prep": false
+      },
+      {
+        "name": "兒童安全塑膠食物夾",
+        "quantity": "4–6 支",
+        "advance_prep": false
+      },
+      {
+        "name": "紙杯",
+        "quantity": "每人 1 個",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "參考特教精細動作訓練：將棉花球撒在桌面或乾淨地墊上當作天降的嗎哪。",
+      "請孩子在 1 分鐘內用安全夾子（3 歲可直接用手指捏）把嗎哪裝進自己的紙杯裡。",
+      "數一數撿了幾顆，並一起說「謝謝天父每天賜給我們食物！」"
+    ],
+    "safety_notes": "棉花球僅供夾取遊戲，不可放入口鼻；使用塑膠鈍頭夾子避免夾傷手指。"
+  },
+  {
+    "id": "act_ot_07",
+    "title_zh": "吹出聖靈的風：吸管吹棉球過河",
+    "activity_type": "story_interaction",
+    "story_ids": [
+      "nt_48",
+      "ot_14",
+      "nt_33",
+      "ot_01"
+    ],
+    "themes": [
+      "聖靈充滿",
+      "平安",
+      "神蹟",
+      "勇敢"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 14,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "每位孩子使用獨立全新粗吸管，把桌上的輕棉球吹過終點線。",
+    "materials": [
+      {
+        "name": "全新衛生粗吸管（每人專屬不共用）",
+        "quantity": "每人 1 支",
+        "advance_prep": false
+      },
+      {
+        "name": "輕質彩色棉花球或乒乓球",
+        "quantity": "每人 1 顆",
+        "advance_prep": false
+      },
+      {
+        "name": "紙膠帶（在桌上貼起點與終點線）",
+        "quantity": "1 捲",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "參考口腔動作與氣息控制遊戲：告訴孩子風看不見卻有力量，就像聖靈一直陪著我們。",
+      "請孩子坐著用吸管輕輕吹氣，把棉花球從起點吹到終點線（不可以用手碰）。",
+      "完成後馬上把吸管收進垃圾袋，保持個人衛生。"
+    ],
+    "safety_notes": "吸管嚴格一人一支不共用，且禁止含著吸管站起走動，避免戳傷口腔。"
+  },
+  {
+    "id": "act_ot_08",
+    "title_zh": "頭頂豆袋走直線：定睛看耶穌",
+    "activity_type": "movement",
+    "story_ids": [
+      "nt_34",
+      "nt_46",
+      "ot_06",
+      "ot_14"
+    ],
+    "themes": [
+      "信心",
+      "專注耶穌",
+      "勇敢",
+      "同行"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 16,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "孩子沿著地上藍色膠帶直線慢慢走，眼睛直視終點老師手上的耶穌圖卡。",
+    "materials": [
+      {
+        "name": "藍色或黃色地板膠帶",
+        "quantity": "1 捲",
+        "advance_prep": false
+      },
+      {
+        "name": "布製軟豆袋或折疊小手帕",
+        "quantity": "4 個",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "在地上貼一條約 3 公尺的膠帶直線代表海面或信心道路，老師站在終點張開雙手微笑。",
+      "3–4 歲雙手平舉沿著直線走；5–6 歲頭頂小手帕或豆袋保持平衡走過來。",
+      "告訴孩子：只要眼睛看著終點的耶穌不慌張，就能走得又穩又勇敢！"
+    ],
+    "safety_notes": "使用純平面膠帶取代高架平衡木，完全無摔落風險。"
+  },
+  {
+    "id": "act_ot_09",
+    "title_zh": "大毛巾輕搖小船（前庭安撫體驗）",
+    "activity_type": "parent_child",
+    "story_ids": [
+      "nt_33",
+      "ot_04",
+      "ot_11"
+    ],
+    "themes": [
+      "平安",
+      "保護",
+      "信靠",
+      "神的愛"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 12,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "兩位老師抓著大絲巾或大浴巾兩端，讓大家把絨毛動物放進去輕輕搖晃並唱搖籃曲。",
+    "materials": [
+      {
+        "name": "大條厚浴巾或彩色大絲巾（降落傘布）",
+        "quantity": "1 條",
+        "advance_prep": false
+      },
+      {
+        "name": "小絨毛玩偶（給全班一起搖小船用）",
+        "quantity": "2–3 隻",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "改編自職能治療「棉被盪鞦韆」教室安全版：全班圍成一圈拉住大絲巾／大浴巾邊緣，中間放小動物玩偶當船上的朋友。",
+      "先快速上下抖動模擬暴風雨，接著老師喊「住了吧！靜了吧！」，大家立刻放慢輕輕搖 10 下並歸於平靜。",
+      "讓孩子從動到靜感受耶穌帶來的平安。"
+    ],
+    "safety_notes": "教室團體建議搖玩偶取代直接抱起搖晃幼童，避免碰撞與過度前庭刺激。"
+  },
+  {
+    "id": "act_ot_10",
+    "title_zh": "神造萬物彩色滴畫／海綿印畫（精細動作）",
+    "activity_type": "craft",
+    "story_ids": [
+      "ot_01",
+      "nt_31",
+      "ot_04"
+    ],
+    "themes": [
+      "創造",
+      "神蹟",
+      "恩典",
+      "更新改變"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 15,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 15,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "用安全圓海綿棒沾可水洗顏料點印，3 歲幼兒即可輕鬆完成。",
+    "materials": [
+      {
+        "name": "厚圖畫紙（印有水缸或地球輪廓）",
+        "quantity": "每人 1 張",
+        "advance_prep": true
+      },
+      {
+        "name": "可水洗安全顏料或大型彩色印台",
+        "quantity": "2–3 色",
+        "advance_prep": false
+      },
+      {
+        "name": "海綿點點棒或大棉花棒",
+        "quantity": "每人 2 支",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "參考特教精細動作握捏遊戲：讓孩子用海綿棒在圖畫紙上點出繽紛色彩。",
+      "連結《迦拿變水為酒》或《創造天地》：耶穌能把白白的水變成美好祝福，把世界點綴得五彩繽紛！"
+    ],
+    "safety_notes": "務必選用兒童可水洗無毒顏料並備好濕紙巾，避免沾染衣物或揉眼睛。"
+  },
+  {
+    "id": "act_group_01",
+    "title_zh": "聖經大風吹：吹向愛耶穌的小朋友！",
+    "activity_type": "movement",
+    "story_ids": [
+      "nt_48",
+      "nt_40",
+      "nt_30",
+      "*"
+    ],
+    "themes": [
+      "聖靈充滿",
+      "喜樂",
+      "接納",
+      "教會大家庭"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 5,
+    "max_kids": 18,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "改用地上軟墊圓點取代椅子，每人一定有位子坐，減少輸贏挫敗感。",
+    "materials": [
+      {
+        "name": "地上巧拼墊或彩色紙圓（與人數相同）",
+        "quantity": "每人 1 片",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "幼兒友善改良版「大風吹」：老師喊「大風吹！」，孩子問「吹什麼？」，老師喊「吹今天有穿白色衣服的人！」、「吹喜歡聽故事的人！」。",
+      "符合條件的孩子笑著互換軟墊位置，最後一題喊「吹所有耶穌好愛的小朋友！」，全班一起歡呼交換位置！"
+    ],
+    "safety_notes": "使用地上防滑軟墊取代硬椅子，慢跑不推擠，避免搶椅子跌倒。"
+  },
+  {
+    "id": "act_group_02",
+    "title_zh": "背對背夾球運愛心（合作團康）",
+    "activity_type": "movement",
+    "story_ids": [
+      "nt_32",
+      "nt_50",
+      "ot_20",
+      "ot_17"
+    ],
+    "themes": [
+      "同心",
+      "友愛",
+      "合作",
+      "幫助弱小"
+    ],
+    "age_groups": [
+      "5-6",
+      "3-4"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 4,
+    "max_kids": 16,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "兩位小朋友一組（3–4 歲改用雙手共同捧一顆大球），一起把球運到終點。",
+    "materials": [
+      {
+        "name": "充氣軟球或大氣球（厚乳膠防破）",
+        "quantity": "2–3 顆",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "參考室內合作團康「汗流浹背接力賽」幼兒簡化版：兩人一組夾著軟球慢慢橫走 2 公尺。",
+      "球掉了沒關係，彼此說「加油！」撿起來繼續走。",
+      "連結故事：就像四個朋友同心合意抬癱子到耶穌面前，互相幫忙最有力量！"
+    ],
+    "safety_notes": "優先使用充氣海綿軟球（比氣球更安全，不怕爆裂嚇到幼兒）。"
+  },
+  {
+    "id": "act_group_03",
+    "title_zh": "你是我的小眼睛（信任走軟墊）",
+    "activity_type": "story_interaction",
+    "story_ids": [
+      "nt_49",
+      "ot_06",
+      "ot_14",
+      "nt_30"
+    ],
+    "themes": [
+      "信靠",
+      "引導",
+      "勇敢",
+      "順服"
+    ],
+    "age_groups": [
+      "5-6",
+      "3-4"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 14,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "老師牽著閉眼（不蒙布）的孩子走過兩塊軟抱枕，練習專心聽指令。",
+    "materials": [
+      {
+        "name": "軟抱枕 2 個（當溫柔小障礙物）",
+        "quantity": "2 個",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "改編自信任團康「你是我的眼」幼兒安全版：不戴眼罩、只輕輕閉眼，由老師或搭檔牽著手用口頭引導「往前兩步、跨過軟抱枕」。",
+      "走到終點張開眼睛擊掌，分享「有人引導的時候是不是比較安心？神就是我們最棒的引導者！」"
+    ],
+    "safety_notes": "場地完全清空無硬物，全程有人牽手保護，不強迫害怕閉眼的幼兒。"
+  },
+  {
+    "id": "act_group_04",
+    "title_zh": "色彩支援最前線（觀察尋寶）",
+    "activity_type": "movement",
+    "story_ids": [
+      "ot_09",
+      "ot_01",
+      "ot_04",
+      "*"
+    ],
+    "themes": [
+      "創造",
+      "感恩",
+      "合作",
+      "觀察力"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 3,
+    "max_kids": 18,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "全班一起當同一隊合作找教室裡的指定顏色小物，不須分隊競爭。",
+    "materials": [
+      {
+        "name": "無需額外材料（善用教室現有積木與繪本）",
+        "quantity": "0",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "幼兒友善版「支援最前線」：老師喊「請幫忙找 3 個紅色的安全玩具！」，大家一起找出來放進地墊中央。",
+      "輪流找紅、黃、藍、綠四色，連結到《約瑟的彩衣》、《彩虹之約》或《神創造五彩世界》。"
+    ],
+    "safety_notes": "限拿教室低處安全物品，不拿水壺、剪刀或重物，遞交時用放的不可丟擲。"
+  },
+  {
+    "id": "act_group_05",
+    "title_zh": "故事大拼圖狩獵（視知覺合作）",
+    "activity_type": "story_interaction",
+    "story_ids": [
+      "ot_23",
+      "nt_28",
+      "nt_38",
+      "*"
+    ],
+    "themes": [
+      "智慧",
+      "同心",
+      "認識聖經",
+      "喜樂"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "把本軟體下載的 1 張大故事圖印出剪成 4–6 大塊，全班一起在桌上拼起來。",
+    "materials": [
+      {
+        "name": "本週故事 A4 彩色圖卡剪成 4–6 大塊（可用本軟體下載列印）",
+        "quantity": "1 組",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "把 4–6 塊大拼圖發給小朋友，請大家圍在桌邊像小小偵探一樣合作拼出完整故事圖。",
+      "拼完後問孩子：「這張圖是在講今天故事的哪一段？」一起複習核心信息。"
+    ],
+    "safety_notes": "拼圖由老師課前剪成大塊且修去尖角。"
+  },
+  {
+    "id": "act_group_06",
+    "title_zh": "黏土捏捏樂：神用愛塑造我們",
+    "activity_type": "craft",
+    "story_ids": [
+      "ot_01",
+      "ot_02",
+      "nt_35",
+      "ot_16",
+      "*"
+    ],
+    "themes": [
+      "創造",
+      "自我價值",
+      "分享",
+      "感恩"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 16,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "每人一小團安全小麥黏土，自由搓圓捏出故事裡的一樣東西（小羊、小魚、愛心、星星）。",
+    "materials": [
+      {
+        "name": "兒童無毒小麥黏土",
+        "quantity": "每人 1 小盒",
+        "advance_prep": false
+      },
+      {
+        "name": "塑膠桌墊或 A4 護貝紙",
+        "quantity": "每人 1 張",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "發給每位孩子一小團無毒黏土，練習搓圓、壓扁（訓練手部小肌肉與觸覺）。",
+      "邀請孩子捏出今天故事裡印象最深的一樣東西（例如五個小圓餅、小彩虹、小綿羊），輪流舉起來給大家看並掌聲鼓勵。"
+    ],
+    "safety_notes": "選用食品級無毒小麥黏土，提醒 3 歲幼兒不可放入口中，結束後確實洗手。"
+  },
+  {
+    "id": "act_group_07",
+    "title_zh": "比手畫腳猜聖經小明星",
+    "activity_type": "role_play",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "喜樂",
+      "勇敢",
+      "認識聖經",
+      "表達"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 3,
+    "max_kids": 18,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "老師先做簡單動作（划船、牧羊、禱告、彈琴）讓全班一起猜，再邀請願意表現的孩子上台。",
+    "materials": [
+      {
+        "name": "4–6 張簡單動作圖卡（小船、獅子、小羊、彩虹、星星）",
+        "quantity": "1 組",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "參考經典室內團康「比手畫腳」幼兒版：不講話只做動作，猜猜老師演的是哪個聖經動物或動作。",
+      "猜對時全班一起比個大讚，鼓勵害羞的孩子也可以跟著大家一起模仿動作。"
+    ],
+    "safety_notes": "表演空間保留一臂距離，避免手腳伸展碰撞旁邊同學。"
+  },
+  {
+    "id": "act_group_08",
+    "title_zh": "小背畫畫猜一猜（安靜觸覺專注）",
+    "activity_type": "story_interaction",
+    "story_ids": [
+      "nt_28",
+      "nt_44",
+      "nt_35",
+      "ot_16",
+      "*"
+    ],
+    "themes": [
+      "專注",
+      "同理心",
+      "認識聖經",
+      "恩典"
+    ],
+    "age_groups": [
+      "5-6",
+      "3-4"
+    ],
+    "duration_minutes": 8,
+    "min_kids": 2,
+    "max_kids": 14,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "老師用食指輕輕在孩子背上（或手心）畫大圓圈、愛心、十字架或小魚，讓孩子猜是什麼。",
+    "materials": [
+      {
+        "name": "無需額外材料",
+        "quantity": "0",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "改編自室內觸覺遊戲「畫背猜謎」幼兒版：只用超簡單 3 個圖案（圓形太陽、十字架、大愛心）。",
+      "老師輕輕畫在孩子背上或掌心，請孩子猜猜看並說出它代表今天的哪個故事重點。",
+      "幫助好動孩子快速收心安靜，特別適合故事前或禱告前使用。"
+    ],
+    "safety_notes": "提醒力道輕柔、不可用指甲刮；若孩子不喜歡被碰背部，改畫在手掌心即可。"
+  },
+  {
+    "id": "act_group_09",
+    "title_zh": "紅綠燈聽指令：神說停就停！",
+    "activity_type": "movement",
+    "story_ids": [
+      "ot_07",
+      "ot_16",
+      "ot_17",
+      "ot_06",
+      "*"
+    ],
+    "themes": [
+      "順服",
+      "守規矩",
+      "忍耐",
+      "專注"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 3,
+    "max_kids": 18,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "孩子在教室原地踏步或慢走，看老師舉紅牌停住、舉綠牌前進。",
+    "materials": [
+      {
+        "name": "紅色與綠色色紙圓牌各 1 張",
+        "quantity": "2 張",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "訓練幼兒衝動控制與專注力：老師舉綠牌時大家開心原地踏步；老師一舉紅牌並說「聽神的話停下來！」，大家立刻變雕像不動。",
+      "5–6 歲可加入黃牌「慢動作走路」，玩 4–5 回合後連結到順服神的話保護我們。"
+    ],
+    "safety_notes": "建議原地踏步或慢走，不鼓勵高速衝刺，避免急停摔倒。"
+  },
+  {
+    "id": "act_group_10",
+    "title_zh": "彩色圈圈過河跳跳（下肢協調與輪流）",
+    "activity_type": "movement",
+    "story_ids": [
+      "ot_14",
+      "ot_06",
+      "nt_34",
+      "ot_17"
+    ],
+    "themes": [
+      "勇敢",
+      "信心",
+      "拯救",
+      "同行"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 10,
+    "min_kids": 2,
+    "max_kids": 16,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "不需要",
+    "solo_child_alternative": "在地上排 5–6 個防滑踏墊或平放呼拉圈，孩子輪流一步一步跳過去。",
+    "materials": [
+      {
+        "name": "兒童防滑彩色圓墊或平放呼拉圈",
+        "quantity": "5–6 個",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "把 5–6 個防滑圓墊排成一條「信心石頭路」跨越河面。",
+      "3–4 歲一步一格穩穩跨過去；5–6 歲雙腳併攏跳進每個圈圈裡，每跳一格喊「耶穌陪我！」。",
+      "練習排隊輪流與幫同學拍手加油。"
+    ],
+    "safety_notes": "務必使用底部防滑踏墊，或用膠帶固定呼拉圈避免滑動絆倒。"
+  }
+]

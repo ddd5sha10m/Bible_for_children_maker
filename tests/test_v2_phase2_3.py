@@ -1,0 +1,98 @@
+"""Unit tests for V2.0 Phase 2 & 3: 52 short activities, 60-min LessonBuilder, LessonRepository, and ExportManager."""
+
+from __future__ import annotations
+
+import unittest
+
+from app.core.export_manager import ExportManager
+from app.core.lesson_builder import LessonBuilder, LessonRepository
+from app.core.recommendation_engine import RecommendationEngine
+from app.database.db import ACTIVITIES_JSON_PATH, Database
+from app.database.models import ImageResult, LessonConditions
+from app.database.repositories import ActivityRepository, StoryRepository
+
+
+class TestV2Phase2And3(unittest.TestCase):
+    def setUp(self) -> None:
+        self.db = Database(":memory:")
+        self.db.initialize()
+        self.db.seed_from_json(activities_path=ACTIVITIES_JSON_PATH)
+        self.story_repo = StoryRepository(self.db.conn)
+        self.activity_repo = ActivityRepository(self.db.conn)
+        self.lesson_repo = LessonRepository(self.db.conn)
+        self.rec_engine = RecommendationEngine(self.story_repo, self.activity_repo)
+        self.builder = LessonBuilder(self.story_repo, self.activity_repo, self.rec_engine)
+        self.exporter = ExportManager()
+
+    def tearDown(self) -> None:
+        self.db.close()
+
+    def test_52_short_activities_include_ot_and_group_games(self) -> None:
+        activities = self.activity_repo.list_activities()
+        self.assertGreaterEqual(len(activities), 50)
+        for act in activities:
+            self.assertLessEqual(act.duration_minutes, 15, f"{act.id} exceeds 15 minutes")
+            self.assertGreaterEqual(act.duration_minutes, 8, f"{act.id} too short")
+        ot_ids = [a.id for a in activities if a.id.startswith("act_ot_")]
+        group_ids = [a.id for a in activities if a.id.startswith("act_group_")]
+        self.assertEqual(len(ot_ids), 10)
+        self.assertEqual(len(group_ids), 10)
+
+    def test_lesson_builder_save_load_duplicate_and_attach_asset(self) -> None:
+        lesson, _rec = self.builder.build_default_lesson(
+            LessonConditions(story_id="nt_35", prep_minutes=30, teacher_count=2, age_profile="平均")
+        )
+        self.assertEqual(lesson.total_minutes, 60)
+        self.assertEqual(len(lesson.stages), 5)
+        self.lesson_repo.save_lesson(lesson)
+
+        sample_img = ImageResult(
+            id="freebibleimages:preschool-jesus-5000_01",
+            source_id="freebibleimages",
+            external_id="preschool-jesus-5000_01",
+            title="學齡前繪本：五餅二魚 #01",
+            creator="Sue Bentley / FreeBibleimages.org",
+            preview_url="mock://preview/5000_01.jpg",
+            download_url="mock://download/5000_01.jpg",
+            source_page_url="mock://source/5000",
+            license_code="CC BY-SA",
+            license_url="mock://license/cc-by-sa",
+            license_status="verified",
+            is_downloadable=True,
+        )
+        self.lesson_repo.attach_asset(lesson.id, sample_img)
+
+        loaded = self.lesson_repo.get_lesson(lesson.id)
+        self.assertIsNotNone(loaded)
+        assert loaded is not None
+        self.assertEqual(loaded.story_id, "nt_35")
+        self.assertEqual(len(loaded.assets), 1)
+        self.assertIsNotNone(loaded.parent_guide)
+
+        duplicated = self.lesson_repo.duplicate_lesson(lesson.id)
+        self.assertIsNotNone(duplicated)
+        assert duplicated is not None
+        self.assertNotEqual(duplicated.id, lesson.id)
+        self.assertIn("複本", duplicated.title_zh)
+        self.assertEqual(len(duplicated.assets), 1)
+
+    def test_export_manager_generates_all_4_traditional_chinese_documents(self) -> None:
+        lesson, _rec = self.builder.build_default_lesson(LessonConditions(story_id="ot_22"))
+        story = self.story_repo.get_story("ot_22")
+        assert story is not None
+        scenes = self.story_repo.get_scenes_for_story("ot_22")
+
+        teacher_html = self.exporter.render_teacher_plan_html(lesson, story, scenes)
+        materials_html = self.exporter.render_materials_html(lesson)
+        parent_html = self.exporter.render_parent_guide_html(lesson, story)
+        slides_html = self.exporter.render_slides_html(lesson, story)
+
+        self.assertIn("大衛與歌利亞", teacher_html)
+        self.assertIn("3–4 歲幼兒引導", teacher_html)
+        self.assertIn("材料準備清單", materials_html)
+        self.assertIn("親子延伸卡", parent_html)
+        self.assertIn("今天我們學到", slides_html)
+
+
+if __name__ == "__main__":
+    unittest.main()

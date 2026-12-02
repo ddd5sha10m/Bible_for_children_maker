@@ -23,6 +23,7 @@ class SearchPage(QWidget):
 
     back_requested = Signal()
     search_images_requested = Signal(str, object)  # story_id, Optional[scene_id]
+    create_lesson_requested = Signal(str)          # story_id
 
     def __init__(self) -> None:
         super().__init__()
@@ -40,6 +41,11 @@ class SearchPage(QWidget):
         back_btn.clicked.connect(self.back_requested.emit)
         top_bar.addWidget(back_btn)
         top_bar.addStretch(1)
+
+        self.create_lesson_btn = QPushButton("以此故事建立 60 分鐘教案")
+        self.create_lesson_btn.setProperty("secondary", True)
+        self.create_lesson_btn.clicked.connect(self._on_create_lesson)
+        top_bar.addWidget(self.create_lesson_btn)
 
         self.search_all_btn = QPushButton("搜尋整個故事的插畫素材")
         self.search_all_btn.clicked.connect(self._on_search_whole_story)
@@ -156,3 +162,7 @@ class SearchPage(QWidget):
     def _on_search_whole_story(self) -> None:
         if self._current_story:
             self.search_images_requested.emit(self._current_story.id, None)
+
+    def _on_create_lesson(self) -> None:
+        if self._current_story:
+            self.create_lesson_requested.emit(self._current_story.id)

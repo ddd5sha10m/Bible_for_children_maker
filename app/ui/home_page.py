@@ -1,4 +1,4 @@
-"""Home page: minimal Traditional Chinese story search, autocomplete, themes, and history."""
+"""Home page: minimal Traditional Chinese story search, autocomplete, multi-story themes, and history."""
 
 from __future__ import annotations
 
@@ -40,7 +40,7 @@ class HomePage(QWidget):
 
         title = QLabel("聖經故事素材搜尋器")
         title.setObjectName("TitleLabel")
-        subtitle = QLabel("輸入中文故事名稱、俗稱（如「耶穌變出食物」）或品格主題（如「勇敢」、「恩典」），快速找到 CC0 / 公共領域插畫")
+        subtitle = QLabel("輸入中文故事名稱、俗稱（如「耶穌變出食物」）或品格主題（如「勇敢」、「恩典」），快速找到兒童繪本插畫")
         subtitle.setObjectName("SubtitleLabel")
         subtitle.setWordWrap(True)
         layout.addWidget(title)
@@ -49,7 +49,7 @@ class HomePage(QWidget):
         # Search bar
         search_row = QHBoxLayout()
         self.search_input = QLineEdit()
-        self.search_input.setPlaceholderText("請輸入聖經故事名稱，例如：挪亞方舟、五餅二魚、大衛打巨人...")
+        self.search_input.setPlaceholderText("請輸入聖經故事名稱或主題，例如：挪亞方舟、五餅二魚、勇敢、恩典...")
         self.search_input.setMinimumHeight(42)
         self.search_input.returnPressed.connect(self._on_submit)
         self.search_input.textChanged.connect(self._on_text_changed)
@@ -71,18 +71,18 @@ class HomePage(QWidget):
 
         # Quick teaching theme chips
         theme_row = QHBoxLayout()
-        theme_label = QLabel("依兒主品格／真理主題快速找：")
+        theme_label = QLabel("依兒主品格／真理主題列出全部相關故事：")
         theme_label.setObjectName("SubtitleLabel")
         theme_row.addWidget(theme_label)
         for theme in QUICK_THEMES:
             btn = QPushButton(theme)
             btn.setProperty("chip", True)
-            btn.clicked.connect(lambda _checked=False, t=theme: self._trigger_theme(t))
+            btn.clicked.connect(lambda _checked=False, t=theme: self.show_theme_results(t))
             theme_row.addWidget(btn)
         theme_row.addStretch(1)
         layout.addLayout(theme_row)
 
-        # Bottom split: OT/NT 50-story catalog + Recent Search History
+        # Bottom split: OT/NT/Theme catalog + Recent Search History
         body_row = QHBoxLayout()
         body_row.setSpacing(16)
 
@@ -94,10 +94,13 @@ class HomePage(QWidget):
         self.tabs = QTabWidget()
         self.ot_list = QListWidget()
         self.nt_list = QListWidget()
+        self.theme_list = QListWidget()
         self.ot_list.itemClicked.connect(self._on_story_item_clicked)
         self.nt_list.itemClicked.connect(self._on_story_item_clicked)
+        self.theme_list.itemClicked.connect(self._on_story_item_clicked)
         self.tabs.addTab(self.ot_list, "舊約精選（25）")
         self.tabs.addTab(self.nt_list, "新約精選（25）")
+        self.theme_tab_index = self.tabs.addTab(self.theme_list, "主題篩選結果")
         catalog_layout.addWidget(self.tabs)
 
         history_card = QFrame()
@@ -134,6 +137,33 @@ class HomePage(QWidget):
             if q:
                 self.history_list.addItem(q)
 
+    def show_theme_results(self, theme: str) -> int:
+        """List ALL stories matching a teaching theme instead of jumping to only one story."""
+        self.search_input.setText(theme)
+        self.suggest_list.hide()
+        themed = self._engine.search_by_teaching_point(theme)
+        self.theme_list.clear()
+
+        if not themed:
+            self.tabs.setTabText(self.theme_tab_index, f"主題「{theme}」（0）")
+            self.theme_list.addItem(f"找不到包含主題「{theme}」的故事。")
+            self.tabs.setCurrentIndex(self.theme_tab_index)
+            return 0
+
+        self._repo.record_search(theme, matched_story_id=None)
+        self.tabs.setTabText(self.theme_tab_index, f"主題「{theme}」（{len(themed)} 個故事）")
+        for story, matched_scenes in themed:
+            scene_names = "、".join(sc.title_zh for sc in matched_scenes[:2])
+            suffix = "…" if len(matched_scenes) > 2 else ""
+            item = QListWidgetItem(
+                f"[{story.testament}] {story.title_zh}（{story.bible_reference}）｜相關情節：{scene_names}{suffix}"
+            )
+            item.setData(Qt.ItemDataRole.UserRole, story.id)
+            self.theme_list.addItem(item)
+
+        self.tabs.setCurrentIndex(self.theme_tab_index)
+        return len(themed)
+
     def _on_text_changed(self, text: str) -> None:
         cleaned = text.strip()
         if not cleaned:
@@ -155,11 +185,6 @@ class HomePage(QWidget):
         if q:
             self.suggest_list.hide()
             self.story_query_submitted.emit(q)
-
-    def _trigger_theme(self, theme: str) -> None:
-        self.search_input.setText(theme)
-        self.suggest_list.hide()
-        self.story_query_submitted.emit(theme)
 
     def _on_suggestion_clicked(self, item: QListWidgetItem) -> None:
         story_id = item.data(Qt.ItemDataRole.UserRole)

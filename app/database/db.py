@@ -1,4 +1,4 @@
-"""SQLite database initialization and JSON seeding utilities."""
+"""SQLite database initialization, safe migrations, and JSON seeding utilities (V1 + V2.0)."""
 
 from __future__ import annotations
 
@@ -7,7 +7,9 @@ import sqlite3
 from pathlib import Path
 from typing import Optional
 
-from app.config import DEFAULT_DB_PATH, SCENES_JSON_PATH, STORIES_JSON_PATH
+from app.config import DATA_DIR, DEFAULT_DB_PATH, SCENES_JSON_PATH, STORIES_JSON_PATH
+
+ACTIVITIES_JSON_PATH = DATA_DIR / "activities.json"
 
 SCHEMA_SQL = """
 PRAGMA foreign_keys = ON;
@@ -22,18 +24,23 @@ CREATE TABLE IF NOT EXISTS stories (
     summary TEXT NOT NULL,
     keywords_en TEXT NOT NULL,      -- JSON array of English search keywords
     category TEXT NOT NULL,
-    is_active INTEGER NOT NULL DEFAULT 1
+    is_active INTEGER NOT NULL DEFAULT 1,
+    core_message TEXT NOT NULL DEFAULT '',
+    memory_verse_simple TEXT NOT NULL DEFAULT '',
+    age_3_4_guide TEXT NOT NULL DEFAULT '',
+    age_5_6_guide TEXT NOT NULL DEFAULT '',
+    teaching_notes TEXT NOT NULL DEFAULT ''
 );
 
 CREATE TABLE IF NOT EXISTS story_scenes (
     id TEXT PRIMARY KEY,
     story_id TEXT NOT NULL,
     title_zh TEXT NOT NULL,
-    keywords_en TEXT NOT NULL,      -- JSON array of English search keywords
+    keywords_en TEXT NOT NULL,
     sequence INTEGER NOT NULL,
     bible_reference TEXT NOT NULL,
     key_verse TEXT NOT NULL DEFAULT '',
-    teaching_points TEXT NOT NULL DEFAULT '[]',  -- JSON array of themes e.g. ["勇敢", "信心"]
+    teaching_points TEXT NOT NULL DEFAULT '[]',
     life_application TEXT NOT NULL DEFAULT '',
     FOREIGN KEY (story_id) REFERENCES stories(id) ON DELETE CASCADE
 );
@@ -106,6 +113,98 @@ CREATE TABLE IF NOT EXISTS downloads (
     FOREIGN KEY (image_id) REFERENCES images(id) ON DELETE SET NULL,
     FOREIGN KEY (story_id) REFERENCES stories(id) ON DELETE SET NULL
 );
+
+-- === V2.0 Module 3-6 Tables (Non-destructive additive schema) ===
+
+CREATE TABLE IF NOT EXISTS activities (
+    id TEXT PRIMARY KEY,
+    title_zh TEXT NOT NULL,
+    activity_type TEXT NOT NULL,
+    story_ids TEXT NOT NULL DEFAULT '["*"]',     -- JSON array
+    themes TEXT NOT NULL DEFAULT '[]',           -- JSON array
+    age_groups TEXT NOT NULL DEFAULT '["3-4","5-6"]',
+    duration_minutes INTEGER NOT NULL DEFAULT 10,
+    min_kids INTEGER NOT NULL DEFAULT 2,
+    max_kids INTEGER NOT NULL DEFAULT 15,
+    prep_minutes INTEGER NOT NULL DEFAULT 5,
+    prep_difficulty TEXT NOT NULL DEFAULT '低',
+    energy_level TEXT NOT NULL DEFAULT '混合',
+    parent_participation TEXT NOT NULL DEFAULT '可選',
+    solo_child_alternative TEXT NOT NULL DEFAULT '',
+    steps TEXT NOT NULL DEFAULT '[]',            -- JSON array
+    safety_notes TEXT NOT NULL DEFAULT ''
+);
+
+CREATE TABLE IF NOT EXISTS activity_materials (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    activity_id TEXT NOT NULL,
+    name TEXT NOT NULL,
+    quantity TEXT NOT NULL DEFAULT '適量',
+    advance_prep INTEGER NOT NULL DEFAULT 0,
+    FOREIGN KEY (activity_id) REFERENCES activities(id) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS lessons (
+    id TEXT PRIMARY KEY,
+    story_id TEXT NOT NULL,
+    title_zh TEXT NOT NULL,
+    target_age TEXT NOT NULL DEFAULT '3–6 歲混齡',
+    total_minutes INTEGER NOT NULL DEFAULT 60,
+    teacher_count INTEGER NOT NULL DEFAULT 2,
+    prep_minutes INTEGER NOT NULL DEFAULT 30,
+    core_message TEXT NOT NULL DEFAULT '',
+    memory_verse TEXT NOT NULL DEFAULT '',
+    schedule_json TEXT NOT NULL DEFAULT '[]',    -- 5-stage editable schedule JSON
+    teacher_notes TEXT NOT NULL DEFAULT '',
+    status TEXT NOT NULL DEFAULT 'draft',
+    created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (story_id) REFERENCES stories(id) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS lesson_activities (
+    lesson_id TEXT NOT NULL,
+    activity_id TEXT NOT NULL,
+    role TEXT NOT NULL DEFAULT 'primary',        -- primary / backup / worship
+    stage_name TEXT NOT NULL DEFAULT '唱遊活動',
+    custom_minutes INTEGER,
+    PRIMARY KEY (lesson_id, activity_id, role),
+    FOREIGN KEY (lesson_id) REFERENCES lessons(id) ON DELETE CASCADE,
+    FOREIGN KEY (activity_id) REFERENCES activities(id) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS lesson_assets (
+    lesson_id TEXT NOT NULL,
+    image_id TEXT NOT NULL,
+    sequence INTEGER NOT NULL DEFAULT 1,
+    caption TEXT NOT NULL DEFAULT '',
+    PRIMARY KEY (lesson_id, image_id),
+    FOREIGN KEY (lesson_id) REFERENCES lessons(id) ON DELETE CASCADE,
+    FOREIGN KEY (image_id) REFERENCES images(id) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS parent_guides (
+    lesson_id TEXT PRIMARY KEY,
+    story_summary TEXT NOT NULL DEFAULT '',
+    core_message TEXT NOT NULL DEFAULT '',
+    memory_verse TEXT NOT NULL DEFAULT '',
+    discussion_question TEXT NOT NULL DEFAULT '',
+    home_activity TEXT NOT NULL DEFAULT '',
+    prayer_prompt TEXT NOT NULL DEFAULT '',
+    estimated_minutes TEXT NOT NULL DEFAULT '3–5 分鐘',
+    FOREIGN KEY (lesson_id) REFERENCES lessons(id) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS lesson_sessions (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    lesson_id TEXT NOT NULL,
+    taught_date TEXT NOT NULL,
+    teacher_name TEXT NOT NULL DEFAULT '',
+    attendance_count INTEGER DEFAULT 0,
+    reflection TEXT NOT NULL DEFAULT '',
+    rating INTEGER DEFAULT 5,
+    FOREIGN KEY (lesson_id) REFERENCES lessons(id) ON DELETE CASCADE
+);
 """
 
 DEFAULT_SOURCES = [
@@ -118,7 +217,7 @@ DEFAULT_SOURCES = [
 
 
 class Database:
-    """Thin SQLite manager for Bible Story Finder."""
+    """Thin SQLite manager for Bible Story Finder & Sunday School Toolkit V2.0."""
 
     def __init__(self, db_path: Optional[Path | str] = None) -> None:
         self.db_path = Path(db_path) if db_path is not None else DEFAULT_DB_PATH
@@ -132,25 +231,38 @@ class Database:
     def conn(self) -> sqlite3.Connection:
         return self._conn
 
-    def _migrate_story_scenes_columns(self) -> None:
-        """Ensure existing SQLite files receive the new teaching fields cleanly."""
-        cols = {
+    def _migrate_columns(self) -> None:
+        """Non-destructively add new columns to existing SQLite files."""
+        scene_cols = {
             row["name"]
             for row in self._conn.execute("PRAGMA table_info(story_scenes)").fetchall()
         }
-        migrations = [
+        for col_name, col_def in [
             ("key_verse", "TEXT NOT NULL DEFAULT ''"),
             ("teaching_points", "TEXT NOT NULL DEFAULT '[]'"),
             ("life_application", "TEXT NOT NULL DEFAULT ''"),
-        ]
-        for col_name, col_def in migrations:
-            if col_name not in cols:
+        ]:
+            if col_name not in scene_cols:
                 self._conn.execute(f"ALTER TABLE story_scenes ADD COLUMN {col_name} {col_def}")
 
+        story_cols = {
+            row["name"]
+            for row in self._conn.execute("PRAGMA table_info(stories)").fetchall()
+        }
+        for col_name, col_def in [
+            ("core_message", "TEXT NOT NULL DEFAULT ''"),
+            ("memory_verse_simple", "TEXT NOT NULL DEFAULT ''"),
+            ("age_3_4_guide", "TEXT NOT NULL DEFAULT ''"),
+            ("age_5_6_guide", "TEXT NOT NULL DEFAULT ''"),
+            ("teaching_notes", "TEXT NOT NULL DEFAULT ''"),
+        ]:
+            if col_name not in story_cols:
+                self._conn.execute(f"ALTER TABLE stories ADD COLUMN {col_name} {col_def}")
+
     def initialize(self) -> None:
-        """Create all tables, apply safe column migrations, and seed default sources."""
+        """Create all V1 & V2 tables, apply safe column migrations, and seed default sources."""
         self._conn.executescript(SCHEMA_SQL)
-        self._migrate_story_scenes_columns()
+        self._migrate_columns()
         self._conn.executemany(
             """
             INSERT OR IGNORE INTO sources (id, name, base_url, api_url, status)
@@ -165,8 +277,9 @@ class Database:
         stories_path: Path = STORIES_JSON_PATH,
         scenes_path: Path = SCENES_JSON_PATH,
         replace_existing: bool = False,
+        activities_path: Optional[Path] = ACTIVITIES_JSON_PATH,
     ) -> tuple[int, int]:
-        """Load curated stories and scenes JSON into SQLite."""
+        """Load curated stories, scenes, and (if present) V2.0 activities JSON into SQLite."""
         stories_data = json.loads(stories_path.read_text(encoding="utf-8"))
         scenes_data = json.loads(scenes_path.read_text(encoding="utf-8"))
 
@@ -178,8 +291,9 @@ class Database:
                     f"""
                     {sql_mode} INTO stories (
                         id, testament, title_zh, title_en, aliases,
-                        bible_reference, summary, keywords_en, category, is_active
-                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                        bible_reference, summary, keywords_en, category, is_active,
+                        core_message, memory_verse_simple, age_3_4_guide, age_5_6_guide, teaching_notes
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                     """,
                     (
                         item["id"],
@@ -192,6 +306,11 @@ class Database:
                         json.dumps(item["keywords_en"], ensure_ascii=False),
                         item["category"],
                         1 if item.get("is_active", True) else 0,
+                        item.get("core_message", ""),
+                        item.get("memory_verse_simple", ""),
+                        item.get("age_3_4_guide", ""),
+                        item.get("age_5_6_guide", ""),
+                        item.get("teaching_notes", ""),
                     ),
                 )
 
@@ -216,7 +335,75 @@ class Database:
                     ),
                 )
 
+        if activities_path and activities_path.exists():
+            self.seed_activities(activities_path, replace_existing=replace_existing)
+
         return len(stories_data), len(scenes_data)
+
+    def seed_activities(
+        self,
+        activities_path: Path = ACTIVITIES_JSON_PATH,
+        replace_existing: bool = False,
+    ) -> int:
+        """Load curated V2.0 preschool activities and materials into SQLite."""
+        if not activities_path.exists():
+            return 0
+        activities_data = json.loads(activities_path.read_text(encoding="utf-8"))
+        sql_mode = "INSERT OR REPLACE" if replace_existing else "INSERT OR IGNORE"
+
+        with self._conn:
+            for act in activities_data:
+                exists_before = (
+                    self._conn.execute(
+                        "SELECT 1 FROM activities WHERE id = ?", (act["id"],)
+                    ).fetchone()
+                    is not None
+                )
+                self._conn.execute(
+                    f"""
+                    {sql_mode} INTO activities (
+                        id, title_zh, activity_type, story_ids, themes, age_groups,
+                        duration_minutes, min_kids, max_kids, prep_minutes, prep_difficulty,
+                        energy_level, parent_participation, solo_child_alternative, steps, safety_notes
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    """,
+                    (
+                        act["id"],
+                        act["title_zh"],
+                        act["activity_type"],
+                        json.dumps(act.get("story_ids", ["*"]), ensure_ascii=False),
+                        json.dumps(act.get("themes", []), ensure_ascii=False),
+                        json.dumps(act.get("age_groups", ["3-4", "5-6"]), ensure_ascii=False),
+                        int(act.get("duration_minutes", 10)),
+                        int(act.get("min_kids", 2)),
+                        int(act.get("max_kids", 15)),
+                        int(act.get("prep_minutes", 5)),
+                        act.get("prep_difficulty", "低"),
+                        act.get("energy_level", "混合"),
+                        act.get("parent_participation", "可選"),
+                        act.get("solo_child_alternative", ""),
+                        json.dumps(act.get("steps", []), ensure_ascii=False),
+                        act.get("safety_notes", ""),
+                    ),
+                )
+                if replace_existing or not exists_before:
+                    self._conn.execute(
+                        "DELETE FROM activity_materials WHERE activity_id = ?", (act["id"],)
+                    )
+                    for mat in act.get("materials", []):
+                        self._conn.execute(
+                            """
+                            INSERT INTO activity_materials (activity_id, name, quantity, advance_prep)
+                            VALUES (?, ?, ?, ?)
+                            """,
+                            (
+                                act["id"],
+                                mat["name"],
+                                mat.get("quantity", "適量"),
+                                1 if mat.get("advance_prep", False) else 0,
+                            ),
+                        )
+        return len(activities_data)
 
     def close(self) -> None:
         self._conn.close()

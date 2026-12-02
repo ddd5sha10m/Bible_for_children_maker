@@ -1,4 +1,4 @@
-"""Repository layer for stories, scenes, images, search history, and admin inspection."""
+"""Repository layer for stories, scenes, images, V2.0 activities, search history, and admin inspection."""
 
 from __future__ import annotations
 
@@ -7,7 +7,7 @@ import sqlite3
 from datetime import datetime
 from typing import Optional
 
-from app.database.models import ImageResult, Story, StoryScene
+from app.database.models import Activity, ActivityMaterial, ImageResult, Story, StoryScene
 
 
 class StoryRepository:
@@ -29,6 +29,11 @@ class StoryRepository:
             keywords_en=json.loads(row["keywords_en"]),
             category=row["category"],
             is_active=bool(row["is_active"]),
+            core_message=row["core_message"] or "",
+            memory_verse_simple=row["memory_verse_simple"] or "",
+            age_3_4_guide=row["age_3_4_guide"] or "",
+            age_5_6_guide=row["age_5_6_guide"] or "",
+            teaching_notes=row["teaching_notes"] or "",
         )
 
     @staticmethod
@@ -80,8 +85,9 @@ class StoryRepository:
                 """
                 INSERT OR REPLACE INTO stories (
                     id, testament, title_zh, title_en, aliases,
-                    bible_reference, summary, keywords_en, category, is_active
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    bible_reference, summary, keywords_en, category, is_active,
+                    core_message, memory_verse_simple, age_3_4_guide, age_5_6_guide, teaching_notes
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 """,
                 (
                     story.id,
@@ -94,6 +100,11 @@ class StoryRepository:
                     json.dumps(story.keywords_en, ensure_ascii=False),
                     story.category,
                     1 if story.is_active else 0,
+                    story.core_message,
+                    story.memory_verse_simple,
+                    story.age_3_4_guide,
+                    story.age_5_6_guide,
+                    story.teaching_notes,
                 ),
             )
 
@@ -217,3 +228,59 @@ class ImageRepository:
                 )
             )
         return results
+
+
+class ActivityRepository:
+    """Data access layer for V2.0 Module 3 Preschool Activity Library."""
+
+    def __init__(self, conn: sqlite3.Connection) -> None:
+        self._conn = conn
+
+    def _get_materials(self, activity_id: str) -> list[ActivityMaterial]:
+        rows = self._conn.execute(
+            "SELECT name, quantity, advance_prep FROM activity_materials WHERE activity_id = ? ORDER BY id ASC",
+            (activity_id,),
+        ).fetchall()
+        return [
+            ActivityMaterial(
+                name=r["name"],
+                quantity=r["quantity"],
+                advance_prep=bool(r["advance_prep"]),
+            )
+            for r in rows
+        ]
+
+    def _row_to_activity(self, row: sqlite3.Row) -> Activity:
+        return Activity(
+            id=row["id"],
+            title_zh=row["title_zh"],
+            activity_type=row["activity_type"],
+            story_ids=json.loads(row["story_ids"] or '["*"]'),
+            themes=json.loads(row["themes"] or "[]"),
+            age_groups=json.loads(row["age_groups"] or '["3-4","5-6"]'),
+            duration_minutes=int(row["duration_minutes"]),
+            min_kids=int(row["min_kids"]),
+            max_kids=int(row["max_kids"]),
+            prep_minutes=int(row["prep_minutes"]),
+            prep_difficulty=row["prep_difficulty"],
+            energy_level=row["energy_level"],
+            parent_participation=row["parent_participation"],
+            solo_child_alternative=row["solo_child_alternative"] or "",
+            materials=self._get_materials(row["id"]),
+            steps=json.loads(row["steps"] or "[]"),
+            safety_notes=row["safety_notes"] or "",
+        )
+
+    def list_activities(self, activity_type: Optional[str] = None) -> list[Activity]:
+        if activity_type:
+            rows = self._conn.execute(
+                "SELECT * FROM activities WHERE activity_type = ? ORDER BY id ASC",
+                (activity_type,),
+            ).fetchall()
+        else:
+            rows = self._conn.execute("SELECT * FROM activities ORDER BY id ASC").fetchall()
+        return [self._row_to_activity(r) for r in rows]
+
+    def get_activity(self, activity_id: str) -> Optional[Activity]:
+        row = self._conn.execute("SELECT * FROM activities WHERE id = ?", (activity_id,)).fetchone()
+        return self._row_to_activity(row) if row else None
