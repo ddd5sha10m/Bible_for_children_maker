@@ -1,16 +1,16 @@
 @echo off
-setlocal EnableExtensions
 chcp 65001 >nul
+setlocal EnableExtensions
 cd /d "%~dp0"
 
-title Bible Story Finder — Windows EXE 打包工具
+title Bible Story Finder - Windows EXE Builder
 echo ============================================================
-echo   正在使用 PyInstaller 打包 Windows 獨立執行檔 (.exe)
+echo   正在使用 PyInstaller 打包 Windows 獨立執行檔
 echo ============================================================
 echo.
 
 if not exist ".venv\Scripts\python.exe" (
-    echo [錯誤] 請先執行一次 start_all.bat 完成虛擬環境與套件安裝。
+    echo [錯誤] 找不到 .venv\Scripts\python.exe，請先執行一次 start_all.bat 完成環境安裝。
     pause
     exit /b 1
 )
