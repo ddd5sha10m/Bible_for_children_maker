@@ -1,17 +1,36 @@
-"""Application configuration and locked product policy flags."""
+"""Application configuration and locked product policy flags.
+
+Supports both direct Python execution (via start_all.bat / macOS) and PyInstaller frozen builds.
+"""
 
 from __future__ import annotations
 
+import sys
 from dataclasses import dataclass
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+
+def _resolve_base_dir() -> Path:
+    if getattr(sys, "frozen", False) and hasattr(sys, "_MEIPASS"):
+        return Path(sys._MEIPASS)  # type: ignore[attr-defined]
+    return Path(__file__).resolve().parent.parent
+
+
+def _resolve_writable_data_dir() -> Path:
+    if getattr(sys, "frozen", False):
+        return Path(sys.executable).resolve().parent / "user_data"
+    return Path(__file__).resolve().parent.parent / "data"
+
+
+BASE_DIR = _resolve_base_dir()
 DATA_DIR = BASE_DIR / "data"
 ASSETS_DIR = BASE_DIR / "assets"
 STORIES_JSON_PATH = DATA_DIR / "stories.json"
 SCENES_JSON_PATH = DATA_DIR / "scenes.json"
-DEFAULT_DB_PATH = DATA_DIR / "bible_story_finder.db"
-CACHE_DIR = DATA_DIR / "cache"
+
+WRITABLE_DATA_DIR = _resolve_writable_data_dir()
+DEFAULT_DB_PATH = WRITABLE_DATA_DIR / "bible_story_finder.db"
+CACHE_DIR = WRITABLE_DATA_DIR / "cache"
 
 
 @dataclass(frozen=True)

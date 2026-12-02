@@ -2,60 +2,53 @@
 
 讓每一位兒童主日學老師，不論年齡、電腦操作能力或英文程度，只要輸入想教的聖經故事，就能快速找到免費、合法（CC0 / Public Domain）且適合兒童教學的插畫素材。
 
-## 目前進度：Sprint 1（故事資料庫與核心引擎）
+## MVP 開發進度：Sprint 1–5 全數完成
 
-- **專案架構**：已完成模組化目錄結構（`ui`、`core`、`connectors`、`services`、`database`、`data`、`tests`）。
-- **50 個精選聖經故事（`data/stories.json`）**：舊約 25 個＋新約 25 個，包含繁體中文名稱、常見別名／俗稱、經文範圍、教學摘要、分類與英文搜尋關鍵字。
-- **故事情節資料庫（`data/scenes.json`）**：每個故事皆包含 4–5 個依聖經敘事順序排列的情節（共 203 個情節），並附對應經文與英文搜尋詞。
-- **故事搜尋引擎（`app/core/story_engine.py`）**：支援繁體中文精確搜尋、別名對應、口語模糊比對（「你是不是想搜尋這個故事？」）、輸入即時建議與管理者編輯功能。
-- **SQLite 資料庫（`app/database/`）**：已完成所有資料表結構（`stories`、`story_scenes`、`images`、`story_scene_images`、`sources`、`favorites`、`search_history`、`downloads`）與 JSON 自動匯入機制。
-- **已鎖定第 9 節產品決策**：
-  - 搜尋結果策略：**品質優先**（依故事與情節關聯度排序）。
-  - 檔案格式：**允許下載 SVG**（預覽時轉 PNG 顯示，確保安全）。
-  - 維護機制：**保留隱藏管理者模式**（供維護故事、情節、搜尋詞與圖庫狀態）。
+- **Sprint 1（故事與情節資料庫）**：50 個精選聖經故事（舊約 25＋新約 25）、203 個依聖經敘事排列的情節，每個情節皆附**兒主金句（`key_verse`）**、**品格／真理教學重點（`teaching_points`）**與**生活應用（`life_application`）**，支援繁體中文名稱、別名／俗稱與教學主題搜尋。
+- **Sprint 2（圖庫 API 串接）**：完成 `Openverse`（限定插畫／數位藝術）與 `Wikimedia Commons`（`extmetadata`）平行容錯搜尋與品質優先排序（`Openclipart` 依決策暫停使用）。
+- **Sprint 3（嚴格三層授權引擎）**：僅允許 `CC0` / `PDM`，實作原始頁面 HTML 交叉驗證、`unverified` 禁止程式內下載保護、多關鍵字（含英文聖經章節與主角人名）自動備援，並產出 30 張隨機抽查表（`docs/sprint3_license_audit_30.md`）。
+- **Sprint 4（PySide6 繁體中文桌面介面）**：完成首頁搜尋、即時建議、主題標籤、情節卡片、三欄圖片預覽（支援 SVG 安全轉點陣圖）、單張／批次 ZIP 下載（附 `LICENSES.txt` 與 `README.txt`）、本機 SQLite 收藏與隱藏管理者模式（`Ctrl+Shift+A`）。
+- **Sprint 5（Windows 一鍵啟動與驗收）**：提供 `start_all.bat`（將資料夾從 Mac 複製到 Windows 後，以系統管理員執行即可自動建環境並啟動）、選用 `build_windows_exe.bat`＋`BibleStoryFinder.spec` 與兒主老師驗收手冊（`docs/USER_ACCEPTANCE_TEST.md`）。
 
-## 環境與快速驗證
+## Windows 快速啟動（建議方式）
 
-建議開發與打包環境為 **Python 3.11+**（程式同時相容 Python 3.9+）。
+1. 將整個 `Bible_for_children_maker` 資料夾複製到 Windows 電腦（複製前可略過 `.venv/` 與 `data/cache/`）。
+2. 對 **`start_all.bat`** 按右鍵 → **「以系統管理員身分執行」**。
+3. 首次執行會自動檢查／安裝 Python 3.11、建立 `.venv`、安裝必要套件並開啟桌面介面；後續直接雙擊即可秒開。
+
+## macOS 開發與測試指令
 
 ```bash
-# 安裝套件（建議使用虛擬環境）
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-
-# 執行單元測試（可使用 pytest 或內建 unittest）
+# 執行全部 23 項單元測試
 python3 -m unittest discover -s tests -v
 
-# 透過 CLI 快速試用 Sprint 1 故事搜尋引擎
+# CLI 快速測試故事、主題與連網授權驗證
 python3 main.py --query "耶穌變出食物"
+python3 main.py --theme "勇敢"
+python3 main.py --query "五餅二魚" --search-images --verify-licenses
+
+# 重新產出 30 張授權抽查表
+python3 scripts/audit_30_licenses.py
 ```
 
-## 專案結構
+## 專案目錄結構
 
 ```text
 Bible_for_children_maker/
-├── main.py                  # 程式進入點（目前提供 Sprint 1 CLI 測試模式，Sprint 4 接上 PySide6 GUI）
-├── docs/MVP_SPEC.md         # 定案 MVP 產品規格書
-├── app/
-│   ├── config.py            # 路徑與產品策略設定（品質優先、SVG、管理者模式）
-│   ├── ui/                  # PySide6 繁體中文桌面介面（Sprint 4）
-│   ├── core/                # 故事引擎、搜尋引擎、圖片標準化、嚴格授權引擎
-│   ├── connectors/          # Openverse、Wikimedia Commons、Openclipart 串接介面
-│   ├── services/            # 下載（含 ZIP + LICENSES.txt）、收藏、縮圖快取服務
-│   └── database/            # SQLite Schema、資料模型、Repository 層
+├── start_all.bat                 # Windows 一鍵環境建置與啟動檔（右鍵系統管理員執行）
+├── build_windows_exe.bat         # Windows 端選用 PyInstaller EXE 打包腳本
+├── BibleStoryFinder.spec         # PyInstaller 打包設定檔
+├── main.py                       # 主程式進入點（無參數啟動 PySide6 GUI；支援 CLI 參數）
+├── docs/
+│   ├── MVP_SPEC.md               # 定案 MVP 規格書摘要
+│   ├── sprint2_verification_report.md
+│   ├── sprint3_license_audit_30.md
+│   └── USER_ACCEPTANCE_TEST.md   # Windows 部署與兒主老師驗收指南
+├── app/                          # ui / core / connectors / services / database / config
 ├── data/
-│   ├── stories.json         # 50 個精選聖經故事
-│   └── scenes.json          # 203 個依敘事排序的故事情節
-├── assets/
-│   ├── icons/
-│   └── styles/
-└── tests/                   # 單元測試（覆蓋 AC-001 ~ AC-003 與授權政策）
+│   ├── stories.json              # 50 個精選故事（含英文聖經章節與主角關鍵字）
+│   └── scenes.json               # 203 個情節（含金句、教學重點、生活應用）
+├── assets/styles/main.qss        # 繁體中文桌面介面樣式表
+├── scripts/                      # API 實測與 30 張授權抽查腳本
+└── tests/                        # 23 項單元測試（覆蓋 AC-001 ~ AC-011）
 ```
-
-## 後續里程碑
-
-- **Sprint 2**：完成 Openverse、Wikimedia Commons、Openclipart API 串接與平行搜尋。
-- **Sprint 3**：完成三層 CC0 / PDM 授權驗證引擎與 30 張人工抽查機制。
-- **Sprint 4**：完成 PySide6 繁體中文桌面介面、預覽、收藏、單張與批次 ZIP 下載。
-- **Sprint 5**：Windows EXE（PyInstaller）打包與兒童主日學老師實際操作測試。
