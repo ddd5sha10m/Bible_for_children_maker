@@ -109,9 +109,11 @@ CREATE TABLE IF NOT EXISTS downloads (
 """
 
 DEFAULT_SOURCES = [
-    ("openclipart", "Openclipart", "https://openclipart.org", "https://openclipart.org/search/json/", "disabled"),
-    ("wikimedia", "Wikimedia Commons", "https://commons.wikimedia.org", "https://commons.wikimedia.org/w/api.php", "active"),
+    ("freebibleimages", "FreeBibleimages 學齡前繪本", "https://www.freebibleimages.org", "https://www.freebibleimages.org/illustrations/", "active"),
+    ("sweet_publishing", "Sweet Publishing 兒童聖經繪本", "https://commons.wikimedia.org/wiki/Commons:Bible_Illustrations", "https://commons.wikimedia.org/w/api.php", "active"),
     ("openverse", "Openverse", "https://openverse.org", "https://api.openverse.org/v1/images/", "active"),
+    ("wikimedia", "Wikimedia Commons", "https://commons.wikimedia.org", "https://commons.wikimedia.org/w/api.php", "active"),
+    ("openclipart", "Openclipart", "https://openclipart.org", "https://openclipart.org/search/json/", "disabled"),
 ]
 
 

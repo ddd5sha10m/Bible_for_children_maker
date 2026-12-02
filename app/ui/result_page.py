@@ -5,7 +5,8 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Optional
 
-from PySide6.QtCore import Qt, Signal
+from PySide6.QtCore import QUrl, Qt, Signal
+from PySide6.QtGui import QDesktopServices
 from PySide6.QtWidgets import (
     QCheckBox,
     QComboBox,
@@ -202,9 +203,15 @@ class ResultPage(QWidget):
         title.setWordWrap(True)
         layout.addWidget(title)
 
-        badge = QLabel(
-            f"✓ {img.license_code} 可下載" if img.is_downloadable else f"僅顯示來源（{img.license_code} 未驗證）"
-        )
+        if img.is_downloadable:
+            badge_text = (
+                f"✓ {img.license_code} 可下載（附署名）"
+                if img.license_code == "CC BY-SA"
+                else f"✓ {img.license_code} 可下載"
+            )
+        else:
+            badge_text = f"僅顯示來源（{img.license_code} 未驗證）"
+        badge = QLabel(badge_text)
         badge.setObjectName("BadgeVerified" if img.is_downloadable else "BadgeUnverified")
         layout.addWidget(badge)
 
@@ -215,18 +222,29 @@ class ResultPage(QWidget):
         layout.addWidget(meta)
 
         actions = QHBoxLayout()
-        chk = QCheckBox("勾選打包")
-        chk.setEnabled(img.is_downloadable)
-        chk.setChecked(img.id in self._selected_ids)
-        chk.stateChanged.connect(
-            lambda state, iid=img.id: self._on_toggle_select(iid, state == Qt.CheckState.Checked.value)
-        )
-        actions.addWidget(chk)
+        if img.is_downloadable:
+            chk = QCheckBox("勾選打包")
+            chk.setChecked(img.id in self._selected_ids)
+            chk.stateChanged.connect(
+                lambda state, iid=img.id: self._on_toggle_select(iid, state == Qt.CheckState.Checked.value)
+            )
+            actions.addWidget(chk)
 
-        preview_btn = QPushButton("預覽 / 下載")
-        preview_btn.setProperty("secondary", True)
-        preview_btn.clicked.connect(lambda _checked=False, image=img: self._open_preview(image))
-        actions.addWidget(preview_btn)
+            preview_btn = QPushButton("預覽 / 下載")
+            preview_btn.setProperty("secondary", True)
+            preview_btn.clicked.connect(lambda _checked=False, image=img: self._open_preview(image))
+            actions.addWidget(preview_btn)
+        else:
+            open_btn = QPushButton("前往原網站下載")
+            open_btn.clicked.connect(
+                lambda _checked=False, url=img.source_page_url: QDesktopServices.openUrl(QUrl(url))
+            )
+            actions.addWidget(open_btn)
+
+            preview_btn = QPushButton("預覽")
+            preview_btn.setProperty("secondary", True)
+            preview_btn.clicked.connect(lambda _checked=False, image=img: self._open_preview(image))
+            actions.addWidget(preview_btn)
         layout.addLayout(actions)
         return card
 

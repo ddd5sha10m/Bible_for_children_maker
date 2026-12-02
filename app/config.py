@@ -35,18 +35,19 @@ CACHE_DIR = WRITABLE_DATA_DIR / "cache"
 
 @dataclass(frozen=True)
 class ProductPolicy:
-    """Locked MVP decisions from Section 0 & Section 9 of the specification."""
+    """Product policy: Children's Open Storybook Mode (CC0 / PDM / CC BY-SA with auto-attribution)."""
 
-    # Section 4.2: Strict license policy
-    allowed_licenses: tuple[str, ...] = ("CC0", "PDM")
-    # Section 9A: Prioritize relevance/quality over raw result count
+    # Allowed open licenses (CC BY-SA enabled for children's & preschool Bible storybooks;
+    # CC BY-NC / CC BY-ND / All Rights Reserved remain strictly rejected)
+    allowed_licenses: tuple[str, ...] = ("CC0", "PDM", "CC BY-SA")
+    # Section 9A: Prioritize kid-friendly relevance/quality over raw result count
     quality_first_ranking: bool = True
     # Section 9B: Allow SVG downloads (render to PNG for safe UI preview)
     allow_svg_download: bool = True
     # Section 9C: Keep hidden admin mode for maintaining stories/scenes/keywords
     enable_admin_mode: bool = True
     # Section 5.4: Performance and stability guardrails
-    source_timeout_seconds: float = 5.0
+    source_timeout_seconds: float = 6.0
     max_concurrent_downloads: int = 3
 
 

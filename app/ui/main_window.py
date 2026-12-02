@@ -18,7 +18,9 @@ from PySide6.QtWidgets import (
 )
 
 from app.config import ASSETS_DIR, DEFAULT_POLICY
+from app.connectors.freebibleimages import FreeBibleimagesPreschoolConnector
 from app.connectors.openverse import OpenverseConnector
+from app.connectors.sweet_publishing import SweetPublishingConnector
 from app.connectors.wikimedia import WikimediaConnector
 from app.core.search_engine import SearchEngine
 from app.core.story_engine import StoryEngine
@@ -42,7 +44,12 @@ class MainWindow(QMainWindow):
         self._image_repo = ImageRepository(db.conn)
         self._story_engine = StoryEngine(self._story_repo)
         self._search_engine = SearchEngine(
-            connectors=[OpenverseConnector(), WikimediaConnector()]
+            connectors=[
+                FreeBibleimagesPreschoolConnector(),
+                SweetPublishingConnector(),
+                OpenverseConnector(),
+                WikimediaConnector(),
+            ]
         )
         self._download_service = DownloadService(conn=db.conn)
         self._favorite_service = FavoriteService(db.conn)

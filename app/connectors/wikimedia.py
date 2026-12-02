@@ -17,17 +17,22 @@ WIKIMEDIA_API_URL = "https://commons.wikimedia.org/w/api.php"
 SUPPORTED_MIMES = {"image/jpeg", "image/png", "image/svg+xml", "image/webp"}
 CC0_URL = "https://creativecommons.org/publicdomain/zero/1.0/"
 PDM_URL = "https://creativecommons.org/publicdomain/mark/1.0/"
+CC_BY_SA_URL = "https://creativecommons.org/licenses/by-sa/4.0/"
 
 
 def _parse_wikimedia_license(extmeta: dict[str, Any]) -> tuple[str, str]:
-    """Return (normalized_code, license_url) or ('REJECTED', '') if not strictly CC0/PDM."""
+    """Return (normalized_code, license_url) or ('REJECTED', '') if not CC0/PDM/CC BY-SA."""
     short_name = strip_html((extmeta.get("LicenseShortName") or {}).get("value", "")).lower()
     license_key = strip_html((extmeta.get("License") or {}).get("value", "")).lower()
     license_url = strip_html((extmeta.get("LicenseUrl") or {}).get("value", ""))
     combined = f"{short_name} {license_key}"
 
+    if "by-nc" in combined or "by-nd" in combined:
+        return "REJECTED", license_url
     if "cc0" in combined or "cc-zero" in combined:
         return "CC0", license_url or CC0_URL
+    if "by-sa" in combined or "attribution-sharealike" in combined:
+        return "CC BY-SA", license_url or CC_BY_SA_URL
     if "public domain" in combined or combined.startswith("pd") or " pd-" in combined or "pdm" in combined:
         return "PDM", license_url or PDM_URL
     return "REJECTED", license_url
@@ -56,7 +61,7 @@ class WikimediaConnector(ImageSourceConnector):
 
         extmeta = info.get("extmetadata") or {}
         license_code, license_url = _parse_wikimedia_license(extmeta)
-        if license_code not in {"CC0", "PDM"}:
+        if license_code not in {"CC0", "PDM", "CC BY-SA"}:
             return None
 
         download_url = str(info.get("url") or "").strip()

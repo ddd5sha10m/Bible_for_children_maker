@@ -1,4 +1,4 @@
-"""Strict 3-tier CC0 / Public Domain Mark (PDM) license verification engine (Sprint 3)."""
+"""Strict 3-tier open-license verification engine (CC0 / PDM / CC BY-SA for children's storybooks)."""
 
 from __future__ import annotations
 
@@ -21,6 +21,13 @@ NORMALIZED_LICENSE_MAP = {
     "public-domain": "PDM",
     "public domain mark": "PDM",
     "pd": "PDM",
+    "by-sa": "CC BY-SA",
+    "cc-by-sa": "CC BY-SA",
+    "cc by-sa": "CC BY-SA",
+    "cc by-sa 3.0": "CC BY-SA",
+    "cc by-sa 4.0": "CC BY-SA",
+    "cc-by-sa-3.0": "CC BY-SA",
+    "cc-by-sa-4.0": "CC BY-SA",
 }
 
 _CC0_PAGE_MARKERS = (
@@ -36,18 +43,23 @@ _PDM_PAGE_MARKERS = (
     "public domain mark",
     "this work is in the public domain",
     "no known copyright restrictions",
-    "licensetpl_short",
     "public domain",
     "pd-old",
     "pd-us",
     "pd-art",
 )
 
+_CC_BY_SA_PAGE_MARKERS = (
+    "creativecommons.org/licenses/by-sa/",
+    "attribution-sharealike",
+    "cc by-sa 4.0",
+    "cc by-sa 3.0",
+    "cc-by-sa",
+)
+
 _DISALLOWED_PAGE_MARKERS = (
     "creativecommons.org/licenses/by-nc",
     "creativecommons.org/licenses/by-nd",
-    "creativecommons.org/licenses/by-sa",
-    "creativecommons.org/licenses/by/",
     "all rights reserved",
 )
 
@@ -69,47 +81,46 @@ def normalize_license_code(raw_code: Optional[str]) -> str:
     cleaned = raw_code.strip().lower()
     if cleaned in NORMALIZED_LICENSE_MAP:
         return NORMALIZED_LICENSE_MAP[cleaned]
+    if "by-nc" in cleaned or "by-nd" in cleaned:
+        return raw_code.strip().upper()
     if "cc0" in cleaned or "zero/1.0" in cleaned:
         return "CC0"
+    if "by-sa" in cleaned or "attribution-sharealike" in cleaned:
+        return "CC BY-SA"
     if "public domain" in cleaned or "pdm" in cleaned or cleaned.startswith("pd-"):
         return "PDM"
     return raw_code.strip().upper()
 
 
 def detect_page_license(html: str) -> tuple[Optional[str], str]:
-    """Inspect original source page HTML for CC0, PDM, or conflicting license evidence.
-
-    Returns:
-        (detected_license_code_or_None, evidence_description)
-    """
+    """Inspect original source page HTML for CC0, PDM, CC BY-SA, or disallowed license evidence."""
     if not html or not html.strip():
         return None, "原始頁面內容空白"
 
     lower = html.lower()
 
-    # Check explicit CC0 first
+    # Check disallowed non-commercial / no-derivatives / all-rights-reserved first
+    for marker in _DISALLOWED_PAGE_MARKERS:
+        if marker in lower:
+            return "DISALLOWED", f"原始頁面包含非允許授權 ({marker})"
+
     for marker in _CC0_PAGE_MARKERS:
         if marker in lower:
             return "CC0", f"原始頁面包含 CC0 標示 ({marker})"
 
-    # Check explicit Public Domain / PDM markers
+    for marker in _CC_BY_SA_PAGE_MARKERS:
+        if marker in lower:
+            return "CC BY-SA", f"原始頁面包含 CC BY-SA 授權標示 ({marker})"
+
     for marker in _PDM_PAGE_MARKERS:
         if marker in lower:
-            # Make sure a conflicting CC BY-NC / BY-ND isn't the sole license
-            if "creativecommons.org/licenses/by-nc" in lower or "creativecommons.org/licenses/by-nd" in lower:
-                return "CONFLICT", "原始頁面同時出現 Public Domain 與限制性 CC 授權，依嚴格策略排除"
             return "PDM", f"原始頁面包含 Public Domain 標示 ({marker})"
 
-    # Check disallowed licenses
-    for marker in _DISALLOWED_PAGE_MARKERS:
-        if marker in lower:
-            return "DISALLOWED", f"原始頁面為非允許授權 ({marker})"
-
-    return None, "原始頁面未找到明確 CC0 / Public Domain 授權證據"
+    return None, "原始頁面未找到明確 CC0 / Public Domain / CC BY-SA 授權證據"
 
 
 class LicenseEngine:
-    """Enforces the 3-tier strict license verification policy (Section 4.2 & 4.4)."""
+    """Enforces the 3-tier strict open-license verification policy."""
 
     def __init__(
         self,
@@ -124,12 +135,7 @@ class LicenseEngine:
         image: ImageResult,
         source_page_license: Optional[str] = None,
     ) -> ImageResult:
-        """Evaluate an ImageResult given API metadata and an already-extracted source page license.
-
-        Tier 1: API license code must be CC0 or PDM.
-        Tier 2: Source page license must match CC0 or PDM (and not conflict with disallowed terms).
-        Tier 3: Missing evidence, unknown license, or conflicts -> unverified or rejected.
-        """
+        """Evaluate an ImageResult against Tier 1 + Tier 2 + Tier 3 license rules."""
         api_code = normalize_license_code(image.license_code)
         image.license_code = api_code
 
@@ -138,34 +144,23 @@ class LicenseEngine:
             image.is_downloadable = False
             return image
 
-        # Tier 1: Reject explicitly disallowed licenses (CC BY, CC BY-SA, CC BY-NC, etc.)
         if api_code not in self._policy.allowed_licenses:
             image.license_status = "rejected" if api_code != "UNKNOWN" else "unverified"
             image.is_downloadable = False
             return image
 
-        # Must have verifiable source page, license URL, and download URL
         if not image.source_page_url or not image.license_url or not image.download_url:
             image.license_status = "unverified"
             image.is_downloadable = False
             return image
 
-        # Tier 2: Cross-check original source page license
         if source_page_license is None:
             image.license_status = "unverified"
             image.is_downloadable = False
             return image
 
         page_code = normalize_license_code(source_page_license)
-        if page_code not in self._policy.allowed_licenses:
-            image.license_status = "rejected"
-            image.is_downloadable = False
-            return image
-
-        # Allow CC0 <-> PDM compatibility only if both are strictly in allowed_licenses,
-        # except when caller explicitly requires exact match (both CC0 and PDM are public-domain equivalents).
-        if page_code != api_code:
-            # Spec Section 4.2: CC0 and PDM are distinct tools; if page contradicts API, flag rejected
+        if page_code not in self._policy.allowed_licenses or page_code != api_code:
             image.license_status = "rejected"
             image.is_downloadable = False
             return image
@@ -180,7 +175,6 @@ class LicenseEngine:
         api_code = normalize_license_code(image.license_code)
         image.license_code = api_code
 
-        # Tier 1 fast-fail
         if api_code not in self._policy.allowed_licenses:
             image.license_status = "rejected" if api_code != "UNKNOWN" else "unverified"
             image.is_downloadable = False
@@ -189,7 +183,7 @@ class LicenseEngine:
                 api_license=api_code,
                 page_license=None,
                 status=image.license_status,
-                evidence=f"API 授權 ({api_code}) 不符合嚴格 CC0 / PDM 政策",
+                evidence=f"API 授權 ({api_code}) 不符合允許清單 {self._policy.allowed_licenses}",
             )
 
         if not image.source_page_url or not image.license_url or not image.download_url:
@@ -203,19 +197,21 @@ class LicenseEngine:
                 evidence="缺少原始頁面、授權網址或下載連結",
             )
 
-        # Wikimedia Commons extmetadata is extracted directly from Commons page license templates;
-        # still allow live page fetch if desired, or verify directly if already from Wikimedia API.
-        if image.source_id == "wikimedia" and image.license_status == "verified" and image.is_downloadable:
+        # Sources whose connectors already verified machine-readable / live page license templates
+        if (
+            image.source_id in {"wikimedia", "sweet_publishing", "freebibleimages"}
+            and image.license_status == "verified"
+            and image.is_downloadable
+        ):
             image.verified_at = datetime.now(timezone.utc)
             return LicenseAuditResult(
                 image=image,
                 api_license=api_code,
                 page_license=api_code,
                 status="verified",
-                evidence="Wikimedia Commons 檔案頁機器可讀授權模板 (extmetadata) 驗證通過",
+                evidence=f"{image.source_id} 原始來源頁授權模板驗證通過 ({api_code})",
             )
 
-        # Tier 2: Fetch original source page HTML and detect license evidence
         try:
             html = self._page_fetcher(image.source_page_url, timeout=timeout)
         except (ConnectorNetworkError, Exception) as exc:
@@ -252,7 +248,6 @@ class LicenseEngine:
                 evidence=evidence,
             )
 
-        # Both API and original page confirm CC0 or PDM
         if detected in self._policy.allowed_licenses:
             image.license_status = "verified"
             image.is_downloadable = True

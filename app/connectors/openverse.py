@@ -14,7 +14,7 @@ from app.core.license_engine import normalize_license_code
 from app.database.models import ImageResult
 
 OPENVERSE_API_URL = "https://api.openverse.org/v1/images/"
-ALLOWED_OPENVERSE_LICENSES = {"cc0", "pdm"}
+ALLOWED_OPENVERSE_LICENSES = {"cc0", "pdm", "by-sa"}
 
 
 class OpenverseConnector(ImageSourceConnector):
@@ -56,6 +56,7 @@ class OpenverseConnector(ImageSourceConnector):
             height=height,
             has_download_url=bool(download_url),
             file_format=file_format,
+            style=style,
         )
 
         ext_id = str(item.get("id") or "")
@@ -74,7 +75,6 @@ class OpenverseConnector(ImageSourceConnector):
             height=int(height) if isinstance(height, int) else None,
             style=style,
             file_format=file_format,
-            # Openverse aggregates third-party sources; keep unverified until Sprint 3 page check
             license_status="unverified",
             is_downloadable=False,
             relevance_score=relevance,
@@ -85,8 +85,8 @@ class OpenverseConnector(ImageSourceConnector):
         limit = int(filters.get("limit", 20))
         params: dict[str, Any] = {
             "q": keyword,
-            "license": "cc0,pdm",
-            "category": "illustration,digitized_artwork",
+            "license": "cc0,pdm,by-sa",
+            "category": "illustration",
             "page_size": min(max(limit, 1), 20),
             "mature": "false",
         }

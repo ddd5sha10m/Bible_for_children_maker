@@ -13,7 +13,9 @@ from __future__ import annotations
 import argparse
 import sys
 
+from app.connectors.freebibleimages import FreeBibleimagesPreschoolConnector
 from app.connectors.openverse import OpenverseConnector
+from app.connectors.sweet_publishing import SweetPublishingConnector
 from app.connectors.wikimedia import WikimediaConnector
 from app.core.search_engine import SearchEngine
 from app.core.story_engine import StoryEngine
@@ -96,7 +98,14 @@ def main(argv: list[str] | None = None) -> int:
             )
             label = f"{top.story.title_zh} / {selected_scene.title_zh}" if selected_scene else top.story.title_zh
             print(f"\n正在平行搜尋圖庫素材：{label}（備選關鍵字：{', '.join(keywords[:3])}）...")
-            search_engine = SearchEngine(connectors=[OpenverseConnector(), WikimediaConnector()])
+            search_engine = SearchEngine(
+                connectors=[
+                    FreeBibleimagesPreschoolConnector(),
+                    SweetPublishingConnector(),
+                    OpenverseConnector(),
+                    WikimediaConnector(),
+                ]
+            )
             report = search_engine.search_keywords(
                 keywords,
                 style_filter=args.style,

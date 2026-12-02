@@ -33,6 +33,12 @@ def fetch_binary(url: str, timeout: float = 15.0) -> bytes:
 
 def format_license_entry(image: ImageResult, saved_filename: str) -> str:
     """Format a single image's attribution & provenance record for LICENSES.txt (Section 2.4)."""
+    extra_note = ""
+    if image.license_code == "CC BY-SA":
+        extra_note = (
+            f"署名提醒（CC BY-SA）：使用於教材或簡報時，請標示作者「{image.creator or 'Unknown'}」"
+            "並保留授權連結，衍生作品亦請採相同授權分享。\n"
+        )
     return (
         f"檔案名稱：{saved_filename}\n"
         f"原始名稱：{image.title}\n"
@@ -42,6 +48,7 @@ def format_license_entry(image: ImageResult, saved_filename: str) -> str:
         f"授權網址：{image.license_url}\n"
         f"原始頁面：{image.source_page_url}\n"
         f"原始圖片網址：{image.download_url}\n"
+        f"{extra_note}"
     )
 
 
@@ -49,8 +56,8 @@ def generate_licenses_text(entries: list[tuple[ImageResult, str]]) -> str:
     """Build LICENSES.txt content for a batch ZIP export."""
     header = (
         "Bible Story Finder — 素材授權紀錄 (LICENSES.txt)\n"
-        "本壓縮檔內所有圖片皆經過 CC0 / Public Domain Mark (PDM) 授權政策篩選與驗證。\n"
-        "保留原始來源與作者資訊，方便日後追溯。\n"
+        "本壓縮檔內所有圖片皆經過開放授權（CC0 / PDM / CC BY-SA）篩選與驗證。\n"
+        "若含 CC BY-SA 兒童繪本素材，請依下方紀錄標示作者與來源。\n"
         "============================================================\n\n"
     )
     body = "\n------------------------------------------------------------\n\n".join(

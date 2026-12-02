@@ -1,4 +1,4 @@
-"""Unified image normalization, rule-based style classifier, and quality-first relevance scoring."""
+"""Unified image normalization, rule-based style classifier, and kid-friendly quality ranking."""
 
 from __future__ import annotations
 
@@ -16,8 +16,8 @@ STYLE_LABELS_ZH = {
 }
 
 _STYLE_KEYWORDS: list[tuple[str, tuple[str, ...]]] = [
-    ("watercolor", ("watercolor", "watercolour", "aquarelle", "storybook")),
-    ("cartoon", ("cartoon", "comic", "chibi", "cute", "children's illustration", "kids")),
+    ("watercolor", ("watercolor", "watercolour", "aquarelle", "storybook", "preschool", "sue bentley")),
+    ("cartoon", ("cartoon", "comic", "chibi", "cute", "children", "kids", "sweet media", "sweet publishing")),
     ("vector", ("vector", "svg", "clipart", "flat illustration")),
     (
         "classic",
@@ -84,8 +84,9 @@ def compute_relevance_score(
     height: Optional[int] = None,
     has_download_url: bool = True,
     file_format: str = "jpg",
+    style: Optional[str] = None,
 ) -> float:
-    """Section 9A: Quality-first relevance score (0-100) prioritizing exact story matches & usable assets."""
+    """Section 9A: Kid-friendly quality-first relevance score (0-100)."""
     score = 0.0
     kw_tokens = [t for t in _TOKEN_RE.findall(keyword.lower()) if t not in _STOP_WORDS]
     title_l = (title or "").lower()
@@ -95,10 +96,10 @@ def compute_relevance_score(
     if kw_tokens:
         title_hits = sum(1 for t in kw_tokens if t in title_l)
         corpus_hits = sum(1 for t in kw_tokens if t in corpus)
-        score += (title_hits / len(kw_tokens)) * 55.0
-        score += (corpus_hits / len(kw_tokens)) * 20.0
+        score += (title_hits / len(kw_tokens)) * 50.0
+        score += (corpus_hits / len(kw_tokens)) * 18.0
         if keyword.lower() in title_l:
-            score += 10.0
+            score += 8.0
 
     # Reward usable image dimensions (or scalable SVG)
     if file_format == "svg":
@@ -115,4 +116,11 @@ def compute_relevance_score(
     if has_download_url:
         score += 5.0
 
-    return round(min(score, 100.0), 2)
+    # Kid-friendly style priority: surface colorful storybook / cartoon / vector above dark oil paintings
+    resolved_style = style or classify_style(title, tags, file_format)
+    if resolved_style in {"watercolor", "cartoon", "vector"}:
+        score += 14.0
+    elif resolved_style == "classic":
+        score -= 8.0
+
+    return round(max(0.0, min(score, 100.0)), 2)

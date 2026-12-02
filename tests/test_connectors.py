@@ -95,14 +95,14 @@ class TestSprint2ConnectorsAndSearchEngine(unittest.TestCase):
                         },
                         "102": {
                             "pageid": 102,
-                            "title": "File:Modern_CCBY_Photo.jpg",
+                            "title": "File:Modern_CCBYNC_Photo.jpg",
                             "imageinfo": [
                                 {
-                                    "url": "mock://wikimedia/ccby.jpg",
-                                    "descriptionurl": "mock://wikimedia/File:CCBY",
+                                    "url": "mock://wikimedia/ccbync.jpg",
+                                    "descriptionurl": "mock://wikimedia/File:CCBYNC",
                                     "mime": "image/jpeg",
                                     "extmetadata": {
-                                        "LicenseShortName": {"value": "CC BY-SA 4.0"},
+                                        "LicenseShortName": {"value": "CC BY-NC 4.0"},
                                     },
                                 }
                             ],

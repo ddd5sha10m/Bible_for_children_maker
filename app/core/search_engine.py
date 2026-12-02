@@ -45,6 +45,7 @@ class SearchEngine:
         keyword: str,
         style_filter: Optional[str],
         limit_per_source: int,
+        all_keywords: Optional[list[str]] = None,
     ) -> tuple[list[ImageResult], dict[str, int], dict[str, str]]:
         raw_results: list[ImageResult] = []
         per_source_counts: dict[str, int] = {c.source_id: 0 for c in self._connectors}
@@ -55,7 +56,11 @@ class SearchEngine:
             pool.submit(
                 conn.search,
                 keyword,
-                {"style": style_filter, "limit": limit_per_source},
+                {
+                    "style": style_filter,
+                    "limit": limit_per_source,
+                    "all_keywords": all_keywords or [keyword],
+                },
             ): conn
             for conn in self._connectors
         }
@@ -103,13 +108,20 @@ class SearchEngine:
 
         for kw in cleaned_keywords[:max_keyword_attempts]:
             used_keywords.append(kw)
-            raw_items, counts, errors = self._run_single_keyword(kw, style_filter, limit_per_source)
+            raw_items, counts, errors = self._run_single_keyword(
+                kw, style_filter, limit_per_source, all_keywords=cleaned_keywords
+            )
             for src, cnt in counts.items():
                 total_counts[src] = total_counts.get(src, 0) + cnt
             last_errors.update(errors)
 
             for img in raw_items:
-                if img.license_code not in self._policy.allowed_licenses:
+                is_link_only_storybook = (
+                    img.source_id == "freebibleimages"
+                    and not img.is_downloadable
+                    and img.license_status == "unverified"
+                )
+                if not is_link_only_storybook and img.license_code not in self._policy.allowed_licenses:
                     continue
                 if img.file_format.lower() == "svg" and not self._policy.allow_svg_download:
                     continue
@@ -132,14 +144,22 @@ class SearchEngine:
         if verify_licenses and merged:
             to_verify = merged[:verify_top_n]
             remaining = merged[verify_top_n:]
-            audit_results = self._license_engine.verify_batch(to_verify)
-            kept: list[ImageResult] = []
+            need_check = [
+                img for img in to_verify
+                if not (img.source_id == "freebibleimages" and not img.is_downloadable)
+            ]
+            link_only = [
+                img for img in to_verify
+                if (img.source_id == "freebibleimages" and not img.is_downloadable)
+            ]
+            audit_results = self._license_engine.verify_batch(need_check)
+            kept: list[ImageResult] = list(link_only)
             for audit in audit_results:
                 if audit.status == "rejected":
                     rejected.append(audit.image)
                 else:
                     kept.append(audit.image)
-            # Prioritize verified (downloadable) items first, then unverified
+            # Prioritize verified (downloadable) items first, then link-only storybooks / unverified
             kept.sort(
                 key=lambda img: (
                     0 if img.license_status == "verified" else 1,
