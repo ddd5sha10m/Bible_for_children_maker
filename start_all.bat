@@ -99,6 +99,13 @@ echo [步驟 3/4] 套件已就緒，略過安裝。
 
 :launch_app
 REM === Step 4: Launch Bible Story Finder GUI ===
+if not exist "app\connectors\freebibleimages.py" (
+    echo [錯誤] 找不到 app\connectors\freebibleimages.py！
+    echo 請確認從 Mac 複製或解壓縮過來時，app 資料夾內的子資料夾都有完整保留。
+    pause
+    exit /b 1
+)
+set "PYTHONPATH=%~dp0"
 echo [步驟 4/4] 正在啟動 Bible Story Finder...
 echo 小提示：程式開啟後，按 Ctrl+Shift+A 可開啟隱藏管理者模式。
 echo.

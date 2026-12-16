@@ -21,6 +21,9 @@ STORIES_JSON = DATA_DIR / "stories.json"
 DUAL_TRACK_JSON = DATA_DIR / "dual_track_lessons.json"
 OUT_MD = DOCS_DIR / "DUAL_TRACK_LESSONS_50.md"
 OUT_HTML = DOCS_DIR / "DUAL_TRACK_LESSONS_50.html"
+WORSHIP_PLAYLIST_URL = (
+    "https://youtube.com/playlist?list=PLS_-nbj4pq2brm1ypdrFuGzZEJaeIXkJC&si=Z3zvr1uDKbifTfrN"
+)
 
 
 def _esc(text: str) -> str:
@@ -107,6 +110,7 @@ def generate_markdown(records: list[dict]) -> str:
         "",
         "- **幼稚園組（3–6 歲）**：核心精神為「全人發展、生活化、遊戲化」，透過做中學、玩中學、感官探索與同儕互動認識故事，保留彈性節奏、中間休息調整與自制力培養提醒。",
         "- **國小組（7–12 歲）**：核心精神為「自發、互動、共好（核心素養）」，透過系統性經文脈絡、閱讀理解提問、自然／社會科跨領域數位探究與小組共好行動，將聖經價值內化於心。",
+        f"- **🎵 兒童跳舞敬拜歌單（YouTube）**：[點此開啟敬拜歌單]({WORSHIP_PLAYLIST_URL})（可直接投影播放，帶孩子一起跳舞敬拜暖身）",
         "",
         "## 目錄總覽",
         "",
@@ -131,7 +135,7 @@ def generate_markdown(records: list[dict]) -> str:
                 f"- **數位教材準備（零耗材）**：{kg['digital_media']}",
                 f"- **一句核心重點**：{kg['core_message']}",
                 f"- **幼兒簡短記憶句**：{kg['memory_verse']}",
-                f"- **1. 暖身與詩歌**：{kg['warm_up']}",
+                f"- **1. 暖身與詩歌**：{kg['warm_up']}（[🎵 兒童跳舞敬拜歌單]({WORSHIP_PLAYLIST_URL})）",
                 "- **2. 簡明故事（感官三畫面）**：",
             ]
         )
@@ -152,7 +156,7 @@ def generate_markdown(records: list[dict]) -> str:
                 f"- **神學與分齡備忘**：{kg['teaching_notes']}",
                 "",
                 f"### 國小組（7–12 歲｜{el['core_spirit']}）",
-                f"- **數位教材準備（零耗材）**：{el['digital_media']}",
+                f"- **數位教材準備（零耗材）**：{el['digital_media']}（[🎵 兒童跳舞敬拜歌單]({WORSHIP_PLAYLIST_URL})）",
                 f"- **核心信仰價值**：{el['core_value']}",
                 f"- **記憶與理解經文**：{el['memory_verse']}",
                 f"- **1. 系統性故事脈絡**：{el['story_arc']}",
@@ -163,7 +167,7 @@ def generate_markdown(records: list[dict]) -> str:
             lines.append(f"  - {q}")
         lines.extend(
             [
-                "- **3. 跨領域數位連結（自然 × 社會）**：",
+                "- **3. 生活連結小發現（自然 × 社會，老師輕鬆聊）**：",
                 f"  - {el['science_link']}",
                 f"  - {el['social_link']}",
                 f"- **4. 探究與共好活動《{el['activity_title']}》**：",
@@ -231,7 +235,7 @@ def generate_html(records: list[dict]) -> str:
                     <div><b>核心重點：</b>{_esc(kg['core_message'])}</div>
                     <div><b>簡短記憶句：</b>{_esc(kg['memory_verse'])}</div>
                   </div>
-                  <div class="stage"><h4>1. 暖身與詩歌</h4><p>{_esc(kg['warm_up'])}</p></div>
+                  <div class="stage"><h4>1. 暖身與詩歌</h4><p>{_esc(kg['warm_up'])} <a class="inline-playlist" href="{_esc(WORSHIP_PLAYLIST_URL)}" target="_blank" rel="noopener noreferrer">🎵 跳舞敬拜歌單</a></p></div>
                   <div class="stage"><h4>2. 簡明故事（感官三畫面）</h4><ul>{beats_li}</ul></div>
                   <div class="stage"><h4>3. 休息與調整</h4><p>{_esc(kg['rest_break'])}</p></div>
                   <div class="stage">
@@ -250,7 +254,7 @@ def generate_html(records: list[dict]) -> str:
                     <strong>國小組（7–12 歲）</strong>
                     <span>自發・互動・共好（核心素養 × 跨領域探究）</span>
                   </div>
-                  <div class="media-bar"><b>數位教材（零耗材）：</b>{_esc(el['digital_media'])}</div>
+                  <div class="media-bar"><b>數位教材（零耗材）：</b>{_esc(el['digital_media'])} <a class="inline-playlist" href="{_esc(WORSHIP_PLAYLIST_URL)}" target="_blank" rel="noopener noreferrer">🎵 跳舞敬拜歌單</a></div>
                   <div class="highlight-box el-box">
                     <div><b>核心信仰價值：</b>{_esc(el['core_value'])}</div>
                     <div><b>記憶與理解經文：</b>{_esc(el['memory_verse'])}</div>
@@ -261,7 +265,7 @@ def generate_html(records: list[dict]) -> str:
                     <ul>{el_q_li}</ul>
                   </div>
                   <div class="stage">
-                    <h4>2. 跨領域數位連結（自然 × 社會）</h4>
+                    <h4>2. 生活連結小發現（自然 × 社會，老師輕鬆聊）</h4>
                     <div class="subject-box sci">{_esc(el['science_link'])}</div>
                     <div class="subject-box soc">{_esc(el['social_link'])}</div>
                   </div>
@@ -340,6 +344,31 @@ def generate_html(records: list[dict]) -> str:
       font-weight: bold;
       border-color: #f0b429;
     }}
+    .playlist-btn {{
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 6px;
+      background: #e12d39;
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: bold;
+      border: 1px solid #cf1124;
+    }}
+    .playlist-btn:hover {{ background: #cf1124; }}
+    .inline-playlist {{
+      display: inline-block;
+      margin-left: 6px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #fff0f0;
+      color: #c81e1e;
+      border: 1px solid #f8b4b4;
+      font-size: 12px;
+      font-weight: bold;
+      text-decoration: none;
+    }}
+    .inline-playlist:hover {{ background: #fde8e8; }}
     .count-pill {{
       margin-left: auto;
       font-size: 13px;
@@ -493,6 +522,7 @@ def generate_html(records: list[dict]) -> str:
       <button type="button" class="mode-btn active" data-mode="both">雙組對照</button>
       <button type="button" class="mode-btn" data-mode="kg">只看幼稚園組</button>
       <button type="button" class="mode-btn" data-mode="el">只看國小組</button>
+      <a class="playlist-btn" href="{_esc(WORSHIP_PLAYLIST_URL)}" target="_blank" rel="noopener noreferrer">🎵 兒童跳舞敬拜歌單</a>
       <span class="count-pill" id="countPill">顯示 50 / 50 篇</span>
     </div>
   </header>

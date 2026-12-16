@@ -12,6 +12,18 @@ from __future__ import annotations
 
 import argparse
 import sys
+from pathlib import Path
+
+# Ensure the directory containing main.py always takes precedence over any
+# globally installed package named `app` (and works regardless of CWD).
+_PROJECT_ROOT = Path(__file__).resolve().parent
+if str(_PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(_PROJECT_ROOT))
+
+if not (_PROJECT_ROOT / "app" / "connectors" / "freebibleimages.py").is_file():
+    print(f"[錯誤] 找不到必要模組資料夾：{_PROJECT_ROOT / 'app' / 'connectors'}")
+    print("請確認複製或解壓縮到這台電腦時，整個 app/ 子資料夾（包含 connectors、core、database、services、ui）都有完整複製。")
+    raise SystemExit(1)
 
 from app.connectors.freebibleimages import FreeBibleimagesPreschoolConnector
 from app.connectors.openverse import OpenverseConnector
