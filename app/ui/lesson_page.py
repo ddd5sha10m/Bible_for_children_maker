@@ -1,11 +1,17 @@
-"""V2.0 Lesson Planner & Export Center: flexible preschool flow (no rigid timers), live activity previews."""
+"""V2.0 Lesson Planner & Export Center: dual-track (Kindergarten + Elementary) digital-first planner.
+
+Includes click-only dropdowns (mouse wheel scrolling never accidentally changes selections)
+and automatic curriculum mapping based on the selected age profile.
+"""
 
 from __future__ import annotations
 
+import html
 from pathlib import Path
 from typing import Optional
 
-from PySide6.QtCore import Qt, Signal
+from PySide6.QtCore import Qt, QUrl, Signal
+from PySide6.QtGui import QDesktopServices
 from PySide6.QtWidgets import (
     QComboBox,
     QFileDialog,
@@ -33,6 +39,33 @@ from app.database.repositories import ActivityRepository, StoryRepository
 from app.services.cache_service import CacheService
 from app.services.download_service import sanitize_filename
 
+DEFAULT_WORSHIP_PLAYLIST_URL = (
+    "https://youtube.com/playlist?list=PLS_-nbj4pq2brm1ypdrFuGzZEJaeIXkJC&si=Z3zvr1uDKbifTfrN"
+)
+
+AGE_PROFILE_OPTIONS = [
+    "幼稚園組（3–6歲混齡）",
+    "幼稚園組（3–4歲較多）",
+    "幼稚園組（5–6歲較多）",
+    "國小組（7–12歲）",
+    "幼小混齡（幼稚園＋國小）",
+]
+
+
+class NoWheelComboBox(QComboBox):
+    """QComboBox that ignores mouse wheel events so hovering & scrolling never accidentally changes selections."""
+
+    def __init__(self, parent: Optional[QWidget] = None) -> None:
+        super().__init__(parent)
+        self.setFocusPolicy(Qt.FocusPolicy.StrongFocus)
+
+    def wheelEvent(self, event) -> None:  # type: ignore[override]
+        event.ignore()
+
+
+def _esc(text: str) -> str:
+    return html.escape(text or "")
+
 
 def _format_activity_preview_html(act: Optional[Activity]) -> str:
     """Format a concise, scannable HTML summary of an activity so teachers can decide immediately."""
@@ -41,21 +74,82 @@ def _format_activity_preview_html(act: Optional[Activity]) -> str:
 
     type_zh = ACTIVITY_TYPE_LABELS_ZH.get(act.activity_type, act.activity_type)
     mat_str = "、".join(f"{m.name}({m.quantity})" for m in act.materials) if act.materials else "免額外材料"
-    steps_html = "".join(f"<li>{s}</li>" for s in act.steps)
+    steps_html = "".join(f"<li>{_esc(s)}</li>" for s in act.steps)
     return (
         f"<div style='line-height:1.5;'>"
         f"<div style='color:#245770; font-weight:700; margin-bottom:4px;'>"
         f"類型：{type_zh} ｜ 約 {act.duration_minutes} 分鐘 ｜ 準備：{act.prep_difficulty} ｜ {act.energy_level}"
         f"</div>"
-        f"<div><b>所需材料：</b>{mat_str}</div>"
+        f"<div><b>所需材料：</b>{_esc(mat_str)}</div>"
         f"<div style='margin-top:4px;'><b>帶領步驟：</b><ol style='margin:2px 0 4px 18px;'>{steps_html}</ol></div>"
-        f"<div style='color:#9A5B13;'><b>自制力與安全提醒：</b>{act.safety_notes}</div>"
+        f"<div style='color:#9A5B13;'><b>自制力與安全提醒：</b>{_esc(act.safety_notes)}</div>"
+        f"</div>"
+    )
+
+
+def _format_curriculum_preview_html(lesson: LessonPlan) -> str:
+    """Render the matched Kindergarten / Elementary / Mixed digital curriculum highlights."""
+    dt = lesson.dual_track_data
+    track = getattr(lesson, "curriculum_track", "kindergarten")
+    if not dt:
+        return "<span style='color:#777;'>此故事尚未載入雙軌數位教案資料。</span>"
+
+    if track == "elementary":
+        el = dt["elementary"]
+        qs = "".join(f"<li>{_esc(q)}</li>" for q in el.get("reading_questions", []))
+        steps = "".join(f"<li>{_esc(s)}</li>" for s in el.get("activity_steps", []))
+        return (
+            f"<div style='line-height:1.55;'>"
+            f"<div style='color:#1D5B79; font-weight:700; margin-bottom:6px;'>"
+            f"📘 目前對應：國小組（7–12 歲）｜核心精神：自發、互動、共好（數位零耗材）</div>"
+            f"<div><b>數位教材準備：</b>{_esc(el.get('digital_media', ''))}</div>"
+            f"<div style='margin-top:4px;'><b>故事脈絡：</b>{_esc(el.get('story_arc', ''))}</div>"
+            f"<div style='margin-top:4px;'><b>閱讀理解提問：</b><ul style='margin:2px 0 4px 18px;'>{qs}</ul></div>"
+            f"<div style='background:#ECFDF5; padding:6px 8px; border-radius:4px; margin-top:4px;'>"
+            f"{_esc(el.get('science_link', ''))}</div>"
+            f"<div style='background:#EFF6FF; padding:6px 8px; border-radius:4px; margin-top:4px;'>"
+            f"{_esc(el.get('social_link', ''))}</div>"
+            f"<div style='margin-top:6px;'><b>數位探究共好活動《{_esc(el.get('activity_title', ''))}》：</b>"
+            f"<ol style='margin:2px 0 4px 18px;'>{steps}</ol></div>"
+            f"<div style='color:#1D5B79;'><b>價值內化與靜心默想：</b>{_esc(el.get('reflection_prompt', ''))}</div>"
+            f"</div>"
+        )
+
+    if track == "mixed":
+        kg = dt["kindergarten"]
+        el = dt["elementary"]
+        beats = "".join(f"<li>{_esc(b)}</li>" for b in kg.get("story_beats", []))
+        return (
+            f"<div style='line-height:1.55;'>"
+            f"<div style='color:#6B46C1; font-weight:700; margin-bottom:6px;'>"
+            f"🤝 目前對應：幼小混齡雙軌（幼稚園感官遊戲 × 國小生活探索）</div>"
+            f"<div><b>【幼稚園】感官三畫面：</b><ul style='margin:2px 0 4px 18px;'>{beats}</ul></div>"
+            f"<div style='background:#ECFDF5; padding:6px 8px; border-radius:4px; margin-top:4px;'>"
+            f"<b>【國小】</b>{_esc(el.get('science_link', ''))}</div>"
+            f"<div style='background:#EFF6FF; padding:6px 8px; border-radius:4px; margin-top:4px;'>"
+            f"<b>【國小】</b>{_esc(el.get('social_link', ''))}</div>"
+            f"<div style='margin-top:4px; color:#9A5B13;'><b>混齡帶班小提醒：</b>{_esc(kg.get('self_control_tip', ''))}</div>"
+            f"</div>"
+        )
+
+    kg = dt["kindergarten"]
+    beats = "".join(f"<li>{_esc(b)}</li>" for b in kg.get("story_beats", []))
+    steps = "".join(f"<li>{_esc(s)}</li>" for s in kg.get("activity_steps", []))
+    return (
+        f"<div style='line-height:1.55;'>"
+        f"<div style='color:#C96A2B; font-weight:700; margin-bottom:6px;'>"
+        f"🧸 目前對應：幼稚園組（3–6 歲）｜核心精神：全人發展、生活化、遊戲化（做中學、玩中學）</div>"
+        f"<div><b>數位教材準備（零耗材）：</b>{_esc(kg.get('digital_media', ''))}</div>"
+        f"<div style='margin-top:4px;'><b>簡明故事（感官三畫面）：</b><ul style='margin:2px 0 4px 18px;'>{beats}</ul></div>"
+        f"<div style='margin-top:4px;'><b>數位互動活動《{_esc(kg.get('activity_title', ''))}》：</b>"
+        f"<ol style='margin:2px 0 4px 18px;'>{steps}</ol></div>"
+        f"<div style='color:#9A5B13;'><b>一句話禱告：</b>{_esc(kg.get('prayer', ''))}</div>"
         f"</div>"
     )
 
 
 class LessonPage(QWidget):
-    """Streamlined 3-step flexible Preschool Lesson Planner with live activity previews & sticky export bar."""
+    """Streamlined 3-step Dual-Track Lesson Planner with click-only dropdowns & sticky export bar."""
 
     search_images_for_story_requested = Signal(str)  # story_id
 
@@ -96,15 +190,15 @@ class LessonPage(QWidget):
         # Top header + saved lessons quick bar
         header_row = QHBoxLayout()
         title_col = QVBoxLayout()
-        title = QLabel("幼兒主日學彈性教案產生器")
+        title = QLabel("主日學雙軌數位教案產生器（幼稚園組 × 國小組）")
         title.setObjectName("TitleLabel")
-        subtitle = QLabel("不綁死硬性時間，保留中間休息與自制力培養，簡化故事重點讓孩子快速吸收")
+        subtitle = QLabel("依年齡比例自動切換幼稚園感官遊戲或國小生活化自然／社會課程；下拉選單須點擊才會切換，不誤觸")
         subtitle.setObjectName("SubtitleLabel")
         title_col.addWidget(title)
         title_col.addWidget(subtitle)
         header_row.addLayout(title_col, 1)
 
-        self.saved_combo = QComboBox()
+        self.saved_combo = NoWheelComboBox()
         self.saved_combo.setMinimumWidth(230)
         load_btn = QPushButton("開啟舊教案")
         load_btn.setProperty("secondary", True)
@@ -124,15 +218,15 @@ class LessonPage(QWidget):
         s1_layout.setContentsMargins(18, 14, 18, 14)
         s1_layout.setSpacing(10)
 
-        s1_badge = QLabel("步驟 1｜選擇聖經故事與備課條件")
+        s1_badge = QLabel("步驟 1｜選擇聖經故事與年齡組別（點選「年齡比例」自動對應幼稚園／國小課程）")
         s1_badge.setObjectName("SectionBadge")
-        s1_badge.setFixedWidth(220)
+        s1_badge.setFixedWidth(540)
         s1_layout.addWidget(s1_badge)
 
         story_row = QHBoxLayout()
-        self.story_combo = QComboBox()
+        self.story_combo = NoWheelComboBox()
         self.story_combo.setMinimumHeight(38)
-        gen_btn = QPushButton("一鍵推薦活動並產生教案")
+        gen_btn = QPushButton("一鍵產生對應組別教案")
         gen_btn.setMinimumHeight(38)
         gen_btn.clicked.connect(self._on_generate_lesson)
         story_row.addWidget(self.story_combo, 1)
@@ -143,23 +237,24 @@ class LessonPage(QWidget):
         cond_grid.setHorizontalSpacing(14)
         cond_grid.setVerticalSpacing(8)
 
-        self.prep_combo = QComboBox()
+        self.prep_combo = NoWheelComboBox()
         for mins in (15, 30, 60, 120):
             self.prep_combo.addItem(f"備課 {mins} 分鐘", mins)
         self.prep_combo.setCurrentIndex(1)
 
-        self.teacher_combo = QComboBox()
+        self.teacher_combo = NoWheelComboBox()
         for n in (1, 2, 3):
             self.teacher_combo.addItem(f"教師 {n} 人" + ("以上" if n == 3 else ""), n)
         self.teacher_combo.setCurrentIndex(1)
 
-        self.age_combo = QComboBox()
-        self.age_combo.addItems(["平均", "3-4較多", "5-6較多"])
+        self.age_combo = NoWheelComboBox()
+        self.age_combo.addItems(AGE_PROFILE_OPTIONS)
+        self.age_combo.currentIndexChanged.connect(self._on_generate_lesson)
 
-        self.craft_combo = QComboBox()
+        self.craft_combo = NoWheelComboBox()
         self.craft_combo.addItems(["可選", "避免", "希望安排"])
 
-        self.energy_combo = QComboBox()
+        self.energy_combo = NoWheelComboBox()
         self.energy_combo.addItems(["混合", "靜態", "動態"])
 
         cond_items = [
@@ -176,6 +271,32 @@ class LessonPage(QWidget):
         s1_layout.addLayout(cond_grid)
         layout.addWidget(step1_card)
 
+        # === Dual-Track Curriculum Preview Card (Kindergarten / Elementary / Mixed) ===
+        track_card = QFrame()
+        track_card.setObjectName("Card")
+        t_layout = QVBoxLayout(track_card)
+        t_layout.setContentsMargins(18, 14, 18, 14)
+        t_layout.setSpacing(10)
+
+        t_head = QHBoxLayout()
+        t_badge = QLabel("對應組別數位課程重點（依「年齡比例」自動切換）")
+        t_badge.setObjectName("SectionBadge")
+        t_badge.setFixedWidth(360)
+        playlist_btn = QPushButton("🎵 開啟兒童跳舞敬拜歌單（YouTube）")
+        playlist_btn.setProperty("secondary", True)
+        playlist_btn.clicked.connect(self._on_open_worship_playlist)
+        t_head.addWidget(t_badge)
+        t_head.addStretch(1)
+        t_head.addWidget(playlist_btn)
+        t_layout.addLayout(t_head)
+
+        self.curriculum_preview = QLabel()
+        self.curriculum_preview.setTextFormat(Qt.TextFormat.RichText)
+        self.curriculum_preview.setWordWrap(True)
+        self.curriculum_preview.setAlignment(Qt.AlignmentFlag.AlignTop | Qt.AlignmentFlag.AlignLeft)
+        t_layout.addWidget(self.curriculum_preview)
+        layout.addWidget(track_card)
+
         # === STEP 2: Activity Selection with Live Preview Cards ===
         step2_card = QFrame()
         step2_card.setObjectName("Card")
@@ -191,7 +312,7 @@ class LessonPage(QWidget):
         worship_row = QHBoxLayout()
         worship_lbl = QLabel("暖身詩歌：")
         worship_lbl.setStyleSheet("font-weight: 700;")
-        self.worship_combo = QComboBox()
+        self.worship_combo = NoWheelComboBox()
         self.worship_combo.currentIndexChanged.connect(self._on_activity_swapped)
         worship_row.addWidget(worship_lbl)
         worship_row.addWidget(self.worship_combo, 1)
@@ -213,7 +334,7 @@ class LessonPage(QWidget):
         p_layout.setSpacing(8)
         p_title = QLabel("★ 主要活動")
         p_title.setStyleSheet("font-weight: 700; font-size: 15px; color: #1C3A4B;")
-        self.primary_combo = QComboBox()
+        self.primary_combo = NoWheelComboBox()
         self.primary_combo.currentIndexChanged.connect(self._on_activity_swapped)
         self.primary_preview = QLabel()
         self.primary_preview.setTextFormat(Qt.TextFormat.RichText)
@@ -230,7 +351,7 @@ class LessonPage(QWidget):
         b_layout.setSpacing(8)
         b_title = QLabel("☆ 備用活動（視孩子狀況彈性替換）")
         b_title.setStyleSheet("font-weight: 700; font-size: 15px; color: #1C3A4B;")
-        self.backup_combo = QComboBox()
+        self.backup_combo = NoWheelComboBox()
         self.backup_combo.currentIndexChanged.connect(self._on_activity_swapped)
         self.backup_preview = QLabel()
         self.backup_preview.setTextFormat(Qt.TextFormat.RichText)
@@ -252,9 +373,9 @@ class LessonPage(QWidget):
         s3_layout.setContentsMargins(18, 14, 18, 14)
         s3_layout.setSpacing(12)
 
-        s3_badge = QLabel("步驟 3｜簡化故事重點、彈性流程（含休息）與簡報插畫")
+        s3_badge = QLabel("步驟 3｜核心重點、彈性流程與簡報插畫")
         s3_badge.setObjectName("SectionBadge")
-        s3_badge.setFixedWidth(380)
+        s3_badge.setFixedWidth(320)
         s3_layout.addWidget(s3_badge)
 
         form = QFormLayout()
@@ -263,11 +384,11 @@ class LessonPage(QWidget):
         self.core_edit = QLineEdit()
         self.memory_edit = QLineEdit()
         self.notes_edit = QTextEdit()
-        self.notes_edit.setMaximumHeight(74)
+        self.notes_edit.setMaximumHeight(82)
         form.addRow("教案名稱：", self.title_edit)
-        form.addRow("一句核心重點：", self.core_edit)
-        form.addRow("幼兒簡短記憶句：", self.memory_edit)
-        form.addRow("自制力與秩序提醒：", self.notes_edit)
+        form.addRow("核心重點／信仰價值：", self.core_edit)
+        form.addRow("記憶句／經文：", self.memory_edit)
+        form.addRow("帶領與數位教材提醒：", self.notes_edit)
         s3_layout.addLayout(form)
 
         split_row = QHBoxLayout()
@@ -408,6 +529,12 @@ class LessonPage(QWidget):
         self._refresh_assets_list()
         return self._current_lesson.title_zh
 
+    def _on_open_worship_playlist(self) -> None:
+        url = DEFAULT_WORSHIP_PLAYLIST_URL
+        if self._current_lesson and self._current_lesson.dual_track_data:
+            url = self._current_lesson.dual_track_data.get("worship_playlist_url") or url
+        QDesktopServices.openUrl(QUrl(url))
+
     def _on_generate_lesson(self) -> None:
         story_id = self.story_combo.currentData()
         if not story_id:
@@ -443,6 +570,7 @@ class LessonPage(QWidget):
         self.core_edit.setText(lesson.core_message)
         self.memory_edit.setText(lesson.memory_verse)
         self.notes_edit.setPlainText(lesson.teacher_notes)
+        self.curriculum_preview.setText(_format_curriculum_preview_html(lesson))
 
         for combo, act in [
             (self.worship_combo, lesson.worship_activity),
@@ -471,7 +599,7 @@ class LessonPage(QWidget):
         for st in lesson.stages:
             row = QHBoxLayout()
             name_lbl = QLabel(st.name)
-            name_lbl.setFixedWidth(104)
+            name_lbl.setFixedWidth(116)
             name_lbl.setStyleSheet("font-weight: 700; color: #245770;")
 
             edit = QLineEdit(st.content)
@@ -493,7 +621,7 @@ class LessonPage(QWidget):
         self._current_lesson.primary_activity = self._activity_repo.get_activity(str(p_id)) if p_id else None
         self._current_lesson.backup_activity = self._activity_repo.get_activity(str(b_id)) if b_id else None
 
-        if len(self._stage_edits) >= 4:
+        if len(self._stage_edits) >= 4 and self._current_lesson.curriculum_track == "kindergarten":
             if self._current_lesson.worship_activity:
                 self._stage_edits[0].setText(
                     f"輕鬆開場、唱詩歌《{self._current_lesson.worship_activity.title_zh}》，練習跟著老師做動作與安靜坐好。"
@@ -515,7 +643,7 @@ class LessonPage(QWidget):
     def _refresh_materials_list(self) -> None:
         self.materials_list.clear()
         if not self._current_lesson or not self._current_lesson.materials:
-            self.materials_list.addItem("本堂課所選活動無需額外購買材料！")
+            self.materials_list.addItem("本堂課採數位零耗材設計，無需額外購買材料！")
             return
         for mat in self._current_lesson.materials:
             tag = "【需提前準備】" if mat.advance_prep else "【現場取用】"

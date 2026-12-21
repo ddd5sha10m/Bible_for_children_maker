@@ -52,7 +52,104 @@ class ExportManager:
             f"<tr><td style='width:22%;'><b>{_esc(st.name)}</b></td><td>{_esc(st.content)}</td></tr>"
             for st in lesson.stages
         )
-        # Keep story outline concise (up to 4 short beats) for quick preschool delivery
+        dt = lesson.dual_track_data
+        track = getattr(lesson, "curriculum_track", "kindergarten")
+        playlist_url = (dt or {}).get("worship_playlist_url", "")
+        playlist_html = (
+            f"<div><b>兒童跳舞敬拜歌單（YouTube）：</b><a href='{_esc(playlist_url)}'>{_esc(playlist_url)}</a></div>"
+            if playlist_url
+            else ""
+        )
+
+        # Elementary Track (國小組：自發、互動、共好 + 生活化自然/社會連結)
+        if track == "elementary" and dt and "elementary" in dt:
+            el = dt["elementary"]
+            q_html = "".join(f"<li>{_esc(q)}</li>" for q in el.get("reading_questions", []))
+            steps_html = "".join(f"<li>{_esc(s)}</li>" for s in el.get("activity_steps", []))
+            return f"""<!DOCTYPE html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><style>{_BASE_CSS}</style></head>
+<body>
+  <h1>{_esc(lesson.title_zh)}</h1>
+  <div class="meta">
+    聖經出處：{_esc(story.bible_reference)} ｜ 對象：{_esc(lesson.target_age)} ｜
+    核心精神：自發、互動、共好（生活化數位教案）
+  </div>
+
+  <div class="box">
+    <b>核心信仰價值：</b>{_esc(lesson.core_message)}<br/>
+    <b>記憶與理解經文：</b>{_esc(lesson.memory_verse)}<br/>
+    <b>數位教材（零耗材）：</b>{_esc(el.get("digital_media", ""))}
+    {playlist_html}
+  </div>
+
+  <h2>一、系統性故事脈絡與閱讀理解</h2>
+  <p><b>故事脈絡：</b>{_esc(el.get("story_arc", ""))}</p>
+  <ul>{q_html}</ul>
+
+  <h2>二、生活連結小發現（自然 × 社會，老師輕鬆聊）</h2>
+  <div class="box">{_esc(el.get("science_link", ""))}</div>
+  <div class="box">{_esc(el.get("social_link", ""))}</div>
+
+  <h2>三、彈性課程流程</h2>
+  <table>
+    <tr><th>階段</th><th>帶領內容（可依現場節奏彈性調整）</th></tr>
+    {stage_rows}
+  </table>
+
+  <h2>四、數位探究共好活動：{_esc(el.get("activity_title", ""))}</h2>
+  <ol>{steps_html}</ol>
+  <div class="warn">
+    <b>價值內化與靜心禱告：</b>{_esc(el.get("reflection_prompt", ""))}
+  </div>
+</body>
+</html>"""
+
+        # Mixed Track (幼小混齡：幼稚園感官＋國小生活化自然社會)
+        if track == "mixed" and dt and "kindergarten" in dt and "elementary" in dt:
+            kg = dt["kindergarten"]
+            el = dt["elementary"]
+            beats_html = "".join(f"<li>{_esc(b)}</li>" for b in kg.get("story_beats", []))
+            q_html = "".join(f"<li>{_esc(q)}</li>" for q in el.get("reading_questions", []))
+            return f"""<!DOCTYPE html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><style>{_BASE_CSS}</style></head>
+<body>
+  <h1>{_esc(lesson.title_zh)}</h1>
+  <div class="meta">
+    聖經出處：{_esc(story.bible_reference)} ｜ 對象：{_esc(lesson.target_age)} ｜
+    節奏：彈性時間（大帶小雙軌共好）
+  </div>
+
+  <div class="box">
+    <b>核心重點：</b>{_esc(lesson.core_message)}<br/>
+    <b>記憶句與經文：</b>{_esc(lesson.memory_verse)}<br/>
+    <b>數位教材（零耗材）：</b>{_esc(kg.get("digital_media", ""))}
+    {playlist_html}
+  </div>
+
+  <div class="warn">
+    <b>自制力與混齡帶領提醒：</b><br/>
+    {_esc(lesson.teacher_notes)}
+  </div>
+
+  <h2>一、幼稚園組感官三畫面故事</h2>
+  <ul>{beats_html}</ul>
+
+  <h2>二、國小組生活連結小發現（自然 × 社會，老師輕鬆聊）</h2>
+  <div class="box">{_esc(el.get("science_link", ""))}</div>
+  <div class="box">{_esc(el.get("social_link", ""))}</div>
+  <ul>{q_html}</ul>
+
+  <h2>三、彈性課程流程</h2>
+  <table>
+    <tr><th>階段</th><th>帶領內容（可依現場節奏彈性增減）</th></tr>
+    {stage_rows}
+  </table>
+</body>
+</html>"""
+
+        # Kindergarten Track (default preschool layout)
         scene_items = "".join(
             f"<li><b>{_esc(sc.title_zh)}</b>（重點：{_esc('、'.join(sc.teaching_points[:2]))}）</li>"
             for sc in scenes[:4]
@@ -89,6 +186,7 @@ class ExportManager:
   <div class="box">
     <b>一句核心重點：</b>{_esc(lesson.core_message)}<br/>
     <b>幼兒簡短記憶句：</b>{_esc(lesson.memory_verse)}
+    {playlist_html}
   </div>
 
   <div class="warn">
@@ -196,8 +294,27 @@ class ExportManager:
             f"</div>"
         )
 
-        # Simple Activity Slide (max 2 short cues + 1 rule reminder)
-        if lesson.primary_activity:
+        # Elementary / Mixed Life Discovery & Inquiry Slides
+        dt = lesson.dual_track_data
+        track = getattr(lesson, "curriculum_track", "kindergarten")
+        if track in ("elementary", "mixed") and dt and "elementary" in dt:
+            el = dt["elementary"]
+            slides.append(
+                f"<div class='slide' style='text-align:left;'>"
+                f"<div class='slide-title' style='text-align:center;'>生活小發現（自然 × 社會）</div>"
+                f"<div class='box' style='font-size:15pt;'>{_esc(el.get('science_link', ''))}</div>"
+                f"<div class='box' style='font-size:15pt;'>{_esc(el.get('social_link', ''))}</div>"
+                f"</div>"
+            )
+            el_steps = "".join(f"<li>{_esc(s)}</li>" for s in el.get("activity_steps", []))
+            slides.append(
+                f"<div class='slide' style='text-align:left;'>"
+                f"<div class='slide-title' style='text-align:center;'>動動腦一起做：{_esc(el.get('activity_title', ''))}</div>"
+                f"<ol style='font-size:15pt;'>{el_steps}</ol>"
+                f"<div class='warn' style='font-size:14pt;'>靜心想想：{_esc(el.get('reflection_prompt', ''))}</div>"
+                f"</div>"
+            )
+        elif lesson.primary_activity:
             act = lesson.primary_activity
             short_steps = "".join(f"<li>{_esc(s)}</li>" for s in act.steps[:2])
             slides.append(

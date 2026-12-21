@@ -93,6 +93,32 @@ class TestV2Phase2And3(unittest.TestCase):
         self.assertIn("休息與調整", teacher_html)
         self.assertIn("今天記住一句話", slides_html)
 
+    def test_age_profile_maps_to_elementary_and_mixed_dual_track_curricula(self) -> None:
+        # Elementary track
+        el_lesson, _ = self.builder.build_default_lesson(
+            LessonConditions(story_id="ot_04", age_profile="國小組（7–12歲）", parent_mode="不安排")
+        )
+        self.assertEqual(el_lesson.curriculum_track, "elementary")
+        self.assertIn("國小組", el_lesson.title_zh)
+        self.assertIn("生活自然×社會", [s.name for s in el_lesson.stages])
+        story = self.story_repo.get_story("ot_04")
+        assert story is not None
+        scenes = self.story_repo.get_scenes_for_story("ot_04")
+        el_html = self.exporter.render_teacher_plan_html(el_lesson, story, scenes)
+        el_slides = self.exporter.render_slides_html(el_lesson, story)
+        self.assertIn("生活連結小發現", el_html)
+        self.assertIn("生活小發現（自然 × 社會）", el_slides)
+
+        # Mixed Kindergarten + Elementary track
+        mix_lesson, _ = self.builder.build_default_lesson(
+            LessonConditions(story_id="ot_04", age_profile="幼小混齡（幼稚園＋國小）", parent_mode="不安排")
+        )
+        self.assertEqual(mix_lesson.curriculum_track, "mixed")
+        self.assertIn("幼小混齡", mix_lesson.title_zh)
+        mix_html = self.exporter.render_teacher_plan_html(mix_lesson, story, scenes)
+        self.assertIn("幼稚園組感官三畫面故事", mix_html)
+        self.assertIn("國小組生活連結小發現", mix_html)
+
 
 if __name__ == "__main__":
     unittest.main()

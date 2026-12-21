@@ -9,6 +9,7 @@ from dataclasses import dataclass, field
 from datetime import datetime
 from typing import Optional
 
+from app.config import DUAL_TRACK_LESSONS_JSON_PATH
 from app.core.recommendation_engine import ActivityRecommendation, RecommendationEngine
 from app.database.models import (
     Activity,
@@ -19,6 +20,37 @@ from app.database.models import (
     Story,
 )
 from app.database.repositories import ActivityRepository, ImageRepository, StoryRepository
+
+_DUAL_TRACK_CACHE: Optional[dict[str, dict]] = None
+
+
+def load_dual_track_map() -> dict[str, dict]:
+    """Load and cache the 50-story digital-first Kindergarten/Elementary lesson dataset."""
+    global _DUAL_TRACK_CACHE
+    if _DUAL_TRACK_CACHE is not None:
+        return _DUAL_TRACK_CACHE
+    mapping: dict[str, dict] = {}
+    if DUAL_TRACK_LESSONS_JSON_PATH.is_file():
+        try:
+            items = json.loads(DUAL_TRACK_LESSONS_JSON_PATH.read_text(encoding="utf-8"))
+            for item in items:
+                sid = item.get("story_id")
+                if sid:
+                    mapping[str(sid)] = item
+        except Exception:
+            mapping = {}
+    _DUAL_TRACK_CACHE = mapping
+    return mapping
+
+
+def resolve_curriculum_track(age_profile: str) -> str:
+    """Map the user-selected age ratio option to 'kindergarten', 'elementary', or 'mixed'."""
+    text = (age_profile or "").strip()
+    if "幼小" in text or ("幼稚園" in text and "國小" in text):
+        return "mixed"
+    if "國小" in text:
+        return "elementary"
+    return "kindergarten"
 
 
 @dataclass
@@ -34,7 +66,7 @@ class LessonPlan:
     id: str
     story_id: str
     title_zh: str
-    target_age: str = "3–6 歲混齡"
+    target_age: str = "幼稚園組（3–6 歲混齡）"
     total_minutes: int = 60
     teacher_count: int = 2
     prep_minutes: int = 30
@@ -51,6 +83,8 @@ class LessonPlan:
     status: str = "draft"
     created_at: str = ""
     updated_at: str = ""
+    curriculum_track: str = "kindergarten"  # "kindergarten" | "elementary" | "mixed"
+    dual_track_data: Optional[dict] = None
 
     def recompute_total_minutes(self) -> int:
         self.total_minutes = sum(max(0, int(s.minutes)) for s in self.stages)
@@ -58,7 +92,7 @@ class LessonPlan:
 
 
 class LessonBuilder:
-    """Assembles a structured 60-minute preschool Sunday School lesson plan from Story + Recommendations."""
+    """Assembles flexible digital-first Sunday School lesson plans for Kindergarten, Elementary, or Mixed ages."""
 
     def __init__(
         self,
@@ -74,7 +108,9 @@ class LessonBuilder:
         rec = self._rec_engine.recommend(conditions)
         story = rec.story
         scenes = self._story_repo.get_scenes_for_story(story.id)
-        # Keep story narrative concise (top 3 key beats) so preschoolers grasp the main point quickly
+        dt = load_dual_track_map().get(story.id)
+        track = resolve_curriculum_track(conditions.age_profile)
+
         key_beats = [sc.title_zh for sc in scenes[:3]] if scenes else [story.title_zh]
         short_flow = " → ".join(key_beats)
 
@@ -82,55 +118,152 @@ class LessonBuilder:
         primary_title = rec.primary_activity.title_zh if rec.primary_activity else "故事互動遊戲"
         backup_note = f"（備用：{rec.backup_activity.title_zh}）" if rec.backup_activity else ""
 
-        # 4 flexible stages with NO rigid minute quotas and NO parent-response block;
-        # includes dedicated rest & emotional regulation time for 3-6 year-olds.
-        stages = [
-            LessonStage(
-                name="暖身與詩歌",
-                minutes=0,
-                content=f"輕鬆開場、唱詩歌《{worship_title}》，練習跟著老師做動作與安靜坐好。",
-                activity_id=rec.worship_activity.id if rec.worship_activity else None,
-            ),
-            LessonStage(
-                name="簡明故事",
-                minutes=0,
-                content=f"用 3 個重點畫面講《{story.title_zh}》：{short_flow}（核心：{story.core_message or story.title_zh}）",
-            ),
-            LessonStage(
-                name="休息與調整",
-                minutes=0,
-                content="彈性喝水、上廁所、伸懶腰或深呼吸數到 3，讓孩子緩和情緒並準備好進入遊戲。",
-            ),
-            LessonStage(
-                name="主題活動與禱告",
-                minutes=0,
-                content=f"進行《{primary_title}》{backup_note}，練習排隊輪流與聽指令停頓，最後用 1 句簡短禱告結束。",
-                activity_id=rec.primary_activity.id if rec.primary_activity else None,
-            ),
-        ]
-
         age_label = {
-            "3-4較多": "3–6 歲混齡（3–4 歲較多）",
-            "5-6較多": "3–6 歲混齡（5–6 歲較多）",
-            "平均": "3–6 歲混齡",
-        }.get(conditions.age_profile, "3–6 歲混齡")
+            "3-4較多": "幼稚園組（3–4 歲較多）",
+            "5-6較多": "幼稚園組（5–6 歲較多）",
+            "平均": "幼稚園組（3–6 歲混齡）",
+            "幼稚園組（3–4歲較多）": "幼稚園組（3–4 歲較多）",
+            "幼稚園組（5–6歲較多）": "幼稚園組（5–6 歲較多）",
+            "幼稚園組（3–6歲混齡）": "幼稚園組（3–6 歲混齡）",
+            "國小組（7–12歲）": "國小組（7–12 歲）",
+            "幼小混齡（幼稚園＋國小）": "幼小混齡（幼稚園＋國小）",
+        }.get(conditions.age_profile, conditions.age_profile or "幼稚園組（3–6 歲混齡）")
 
-        self_control_tip = (
-            "【自制力培養提醒】3–6 歲幼兒自制力仍在發展中：活動前先用一句話約定規則，"
-            "多練習「排隊輪流、聽指令停頓、玩完慢慢深呼吸收心」，並隨時依孩子狀態安排短暫休息。"
-        )
-        combined_notes = f"{self_control_tip}\n{story.teaching_notes}".strip()
+        if track == "elementary" and dt:
+            el = dt["elementary"]
+            q1 = el["reading_questions"][0] if el.get("reading_questions") else ""
+            stages = [
+                LessonStage(
+                    name="閱讀理解導入",
+                    minutes=0,
+                    content=f"故事脈絡：{el['story_arc']}｜思辨提問：{q1}",
+                ),
+                LessonStage(
+                    name="生活自然×社會",
+                    minutes=0,
+                    content=f"{el['science_link']} ／ {el['social_link']}",
+                ),
+                LessonStage(
+                    name="探究共好活動",
+                    minutes=0,
+                    content=f"進行《{el['activity_title']}》（數位零耗材討論實作），鼓勵自主發言與小組互助共好。",
+                    activity_id=rec.primary_activity.id if rec.primary_activity else None,
+                ),
+                LessonStage(
+                    name="內化與靜心禱告",
+                    minutes=0,
+                    content=el["reflection_prompt"],
+                ),
+            ]
+            title_zh = f"《{story.title_zh}》國小組核心素養數位教案"
+            core_msg = el["core_value"]
+            mem_verse = el["memory_verse"]
+            combined_notes = (
+                "【核心精神：自發、互動、共好】以生活日常自然聊出話題，不需背誦艱深名詞，鼓勵孩子主動發問與分享。\n"
+                f"【數位教材（零耗材）】{el['digital_media']}"
+            )
+        elif track == "mixed" and dt:
+            kg = dt["kindergarten"]
+            el = dt["elementary"]
+            stages = [
+                LessonStage(
+                    name="暖身與跳舞敬拜",
+                    minutes=0,
+                    content=f"播放兒童跳舞敬拜歌單與《{worship_title}》，由國小大哥哥大姊姊當小幫手帶幼稚園一起律動。",
+                    activity_id=rec.worship_activity.id if rec.worship_activity else None,
+                ),
+                LessonStage(
+                    name="雙軌故事時間",
+                    minutes=0,
+                    content=f"【幼】用 3 畫面講《{story.title_zh}》：{short_flow}｜【小】延伸脈絡：{el['story_arc']}",
+                ),
+                LessonStage(
+                    name="休息與生活發現",
+                    minutes=0,
+                    content=f"【幼】{kg['rest_break']}｜【小】老師用生活例子輕鬆聊：{el['science_link']}",
+                ),
+                LessonStage(
+                    name="大帶小活動禱告",
+                    minutes=0,
+                    content=f"大小混齡進行《{kg['activity_title']}》或《{primary_title}》{backup_note}，最後合十禱告與靜心默想。",
+                    activity_id=rec.primary_activity.id if rec.primary_activity else None,
+                ),
+            ]
+            title_zh = f"《{story.title_zh}》幼小混齡雙軌數位教案"
+            core_msg = f"【幼】{kg['core_message']} ｜ 【小】{el['core_value']}"
+            mem_verse = f"{kg['memory_verse']}（國小延伸：{el['memory_verse']}）"
+            combined_notes = (
+                f"【幼兒自制力提醒】{kg['self_control_tip']}\n"
+                f"【國小共好引導】邀請國小生照顧幼稚園弟妹，並用生活小發現自然引發討論。\n"
+                f"【數位教材（零耗材）】{kg['digital_media']}"
+            )
+        else:
+            kg = dt["kindergarten"] if dt else None
+            warm_txt = (
+                kg["warm_up"]
+                if kg
+                else f"輕鬆開場、唱詩歌《{worship_title}》，練習跟著老師做動作與安靜坐好。"
+            )
+            story_txt = (
+                " ／ ".join(kg["story_beats"])
+                if kg and kg.get("story_beats")
+                else f"用 3 個重點畫面講《{story.title_zh}》：{short_flow}（核心：{story.core_message or story.title_zh}）"
+            )
+            rest_txt = (
+                kg["rest_break"]
+                if kg
+                else "彈性喝水、上廁所、伸懶腰或深呼吸數到 3，讓孩子緩和情緒並準備好進入遊戲。"
+            )
+            act_name = kg["activity_title"] if kg else primary_title
+            prayer_txt = f"禱告：{kg['prayer']}" if kg else "最後用 1 句簡短禱告結束。"
+            stages = [
+                LessonStage(
+                    name="暖身與詩歌",
+                    minutes=0,
+                    content=warm_txt,
+                    activity_id=rec.worship_activity.id if rec.worship_activity else None,
+                ),
+                LessonStage(
+                    name="簡明故事",
+                    minutes=0,
+                    content=story_txt,
+                ),
+                LessonStage(
+                    name="休息與調整",
+                    minutes=0,
+                    content=rest_txt,
+                ),
+                LessonStage(
+                    name="主題活動與禱告",
+                    minutes=0,
+                    content=f"進行《{act_name}》或《{primary_title}》{backup_note}，練習排隊輪流與聽指令停頓；{prayer_txt}",
+                    activity_id=rec.primary_activity.id if rec.primary_activity else None,
+                ),
+            ]
+            title_zh = f"《{story.title_zh}》幼稚園組數位彈性教案"
+            core_msg = (kg["core_message"] if kg else None) or story.core_message or story.summary
+            mem_verse = (kg["memory_verse"] if kg else None) or story.memory_verse_simple or (scenes[0].key_verse if scenes else "")
+            self_control_tip = (
+                f"【自制力培養提醒】{kg['self_control_tip']}"
+                if kg
+                else (
+                    "【自制力培養提醒】3–6 歲幼兒自制力仍在發展中：活動前先用一句話約定規則，"
+                    "多練習「排隊輪流、聽指令停頓、玩完慢慢深呼吸收心」，並隨時依孩子狀態安排短暫休息。"
+                )
+            )
+            media_line = f"\n【數位教材（零耗材）】{kg['digital_media']}" if kg else ""
+            combined_notes = f"{self_control_tip}{media_line}\n{story.teaching_notes}".strip()
 
         lesson = LessonPlan(
             id=f"lesson_{uuid.uuid4().hex[:10]}",
             story_id=story.id,
-            title_zh=f"《{story.title_zh}》幼兒主日學彈性教案",
+            title_zh=title_zh,
             target_age=age_label,
             total_minutes=0,
             teacher_count=conditions.teacher_count,
             prep_minutes=conditions.prep_minutes,
-            core_message=story.core_message or story.summary,
-            memory_verse=story.memory_verse_simple or (scenes[0].key_verse if scenes else ""),
+            core_message=core_msg,
+            memory_verse=mem_verse,
             stages=stages,
             worship_activity=rec.worship_activity,
             primary_activity=rec.primary_activity,
@@ -139,6 +272,8 @@ class LessonBuilder:
             parent_guide=rec.parent_guide,
             teacher_notes=combined_notes,
             status="draft",
+            curriculum_track=track,
+            dual_track_data=dt,
         )
         return lesson, rec
 
@@ -378,6 +513,8 @@ class LessonRepository:
             status=row["status"],
             created_at=row["created_at"],
             updated_at=row["updated_at"],
+            curriculum_track=resolve_curriculum_track(row["target_age"]),
+            dual_track_data=load_dual_track_map().get(row["story_id"]),
         )
         # Reconstruct materials
         mat_map: dict[str, ActivityMaterial] = {}

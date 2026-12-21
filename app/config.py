@@ -27,6 +27,7 @@ DATA_DIR = BASE_DIR / "data"
 ASSETS_DIR = BASE_DIR / "assets"
 STORIES_JSON_PATH = DATA_DIR / "stories.json"
 SCENES_JSON_PATH = DATA_DIR / "scenes.json"
+DUAL_TRACK_LESSONS_JSON_PATH = DATA_DIR / "dual_track_lessons.json"
 
 WRITABLE_DATA_DIR = _resolve_writable_data_dir()
 DEFAULT_DB_PATH = WRITABLE_DATA_DIR / "bible_story_finder.db"

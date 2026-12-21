@@ -1,54 +1,130 @@
-# Bible Story Finder｜聖經故事素材搜尋器
+# Sunday School Toolkit｜兒童主日學聖經故事素材與雙軌數位備課工具
 
-讓每一位兒童主日學老師，不論年齡、電腦操作能力或英文程度，只要輸入想教的聖經故事，就能快速找到免費、合法（CC0 / Public Domain）且適合兒童教學的插畫素材。
+## 一、程式整體目的與設計理念
 
-## MVP 開發進度：Sprint 1–5 全數完成
+**Sunday School Toolkit**（原名 *Bible Story Finder*）是一套專為教會兒童主日學同工打造的單機桌面備課工具，旨在解決老師每週備課時必須分別查聖經資料、找合法插畫、設計遊戲、編排教案與製作簡報的繁瑣流程。
 
-- **Sprint 1（故事與情節資料庫）**：50 個精選聖經故事（舊約 25＋新約 25）、203 個依聖經敘事排列的情節，每個情節皆附**兒主金句（`key_verse`）**、**品格／真理教學重點（`teaching_points`）**與**生活應用（`life_application`）**，支援繁體中文名稱、別名／俗稱與教學主題搜尋。
-- **Sprint 2（圖庫 API 串接）**：完成 `Openverse`（限定插畫／數位藝術）與 `Wikimedia Commons`（`extmetadata`）平行容錯搜尋與品質優先排序（`Openclipart` 依決策暫停使用）。
-- **Sprint 3（嚴格三層授權引擎）**：僅允許 `CC0` / `PDM`，實作原始頁面 HTML 交叉驗證、`unverified` 禁止程式內下載保護、多關鍵字（含英文聖經章節與主角人名）自動備援，並產出 30 張隨機抽查表（`docs/sprint3_license_audit_30.md`）。
-- **Sprint 4（PySide6 繁體中文桌面介面）**：完成首頁搜尋、即時建議、主題標籤、情節卡片、三欄圖片預覽（支援 SVG 安全轉點陣圖）、單張／批次 ZIP 下載（附 `LICENSES.txt` 與 `README.txt`）、本機 SQLite 收藏與隱藏管理者模式（`Ctrl+Shift+A`）。
-- **Sprint 5（Windows 一鍵啟動與驗收）**：提供 `start_all.bat`（將資料夾從 Mac 複製到 Windows 後，以系統管理員執行即可自動建環境並啟動）、選用 `build_windows_exe.bat`＋`BibleStoryFinder.spec` 與兒主老師驗收手冊（`docs/USER_ACCEPTANCE_TEST.md`）。
+整體設計圍繞四大核心理念：
 
-## Windows 快速啟動（建議方式）
+1. **為非專業背景、家庭主婦與長者同工友善設計**：全繁體中文直覺操作，下拉選單採「點擊才觸發（`NoWheelComboBox`）」防滾輪誤觸設計；國小組的自然與社會連結全面改寫為廚房、天氣、家庭相處等淺白生活口語，老師不必背誦學術名詞，看過就能自然帶孩子聊天。
+2. **數位教材優先、大幅節省教會預算**：減少購買黏土、美勞材料包與大量影印學習單的支出，以投影繪本圖片、免費兒歌／YouTube 跳舞敬拜歌單、口語思辨與零道具互動遊戲為核心。
+3. **雙軌分齡、兼顧幼兒自制力與國小素養**：
+   - **幼稚園組（3–6 歲）**：核心精神為「全人發展、生活化、遊戲化（做中學、玩中學）」，採無硬性計時的彈性流程，內建專屬「休息與調整」階段與自制力培養提醒（排隊輪流、聽指令停頓、深呼吸收心）。
+   - **國小組（7–12 歲）**：核心精神為「自發、互動、共好（核心素養）」，結合系統性故事脈絡、閱讀理解提問、生活化自然／社會小發現與靜心價值內化。
+   - **幼小混齡（幼稚園＋國小）**：自動整合雙組重點，引導大帶小一起敬拜、聽故事與互助共好。
+4. **嚴格開源授權把關**：整合合法開源圖庫與原站外連模式，下載時自動產出 `LICENSES.txt` 授權來源紀錄，讓教會安心使用、不誤觸版權風險。
 
-1. 將整個 `Bible_for_children_maker` 資料夾複製到 Windows 電腦（複製前可略過 `.venv/` 與 `data/cache/`）。
-2. 對 **`start_all.bat`** 按右鍵 → **「以系統管理員身分執行」**。
-3. 首次執行會自動檢查／安裝 Python 3.11、建立 `.venv`、安裝必要套件並開啟桌面介面；後續直接雙擊即可秒開。
+---
 
-## macOS 開發與測試指令
+## 二、核心功能與內建資源說明
+
+專案目前內建 **50 篇精選聖經故事、203 個分鏡情節、52 個短時程幼兒活動與 50 篇（共 100 份）雙軌數位教案**，並通過 30 項自動化單元測試驗證。
+
+### 1. 聖經故事與主題庫（導覽列：`1. 找故事與插畫`）
+- **50 篇核心故事**：涵蓋舊約 25 篇、新約 25 篇，每篇均包含聖經出處、簡化核心信息、記憶句、分齡引導、神學教學注意事項與細分情節（共 203 個場景）。
+- **直覺中文搜尋與多故事主題瀏覽**：支援故事名、俗稱別名（如「耶穌變出食物」）或教學主題（如「勇敢」「分享」「饒恕」）搜尋；點選主題可一次列出對應的多篇故事，方便課程統籌規劃系列主題。
+
+### 2. 兒童繪本開源插畫搜尋、收藏與下載
+- **四大合法素材來源**：整合 **FreeBibleimages**（完整對應 50/50 篇兒童繪本故事組）、**Sweet Publishing**（CC BY-SA 3.0）、**Openverse**（限定插畫類別）與 **Wikimedia Commons**（`Openclipart` 維持停用）。
+- **彈性取得與合規紀錄**：
+  - 支援直接下載的圖片可單張下載或批次打包成 ZIP，並自動附帶 `LICENSES.txt` 與 `README.txt` 授權紀錄。
+  - 需至原網站下載的繪本組（如 FreeBibleimages）以「外連預覽卡片」呈現，提供一鍵開啟原網址，讓老師自由前往複製或下載。
+- **一鍵加入教案與本機收藏（`我的收藏`）**：可直接點「＋加入教案」放進教學簡報，或存入本機 SQLite 收藏庫供日後重複使用。
+
+### 3. 雙軌數位教案產生器（導覽列：`2. 教案產生器與匯出`）
+- **年齡比例自動對應課程**：於步驟 1 點選「年齡比例」即可即時切換整份教案內容與 PDF 版面：
+  - `幼稚園組（3–6歲混齡）`／`幼稚園組（3–4歲較多）`／`幼稚園組（5–6歲較多）` → 幼稚園感官遊戲與自制力彈性教案。
+  - `國小組（7–12歲）` → 國小核心素養、閱讀理解與生活化自然／社會小發現教案。
+  - `幼小混齡（幼稚園＋國小）` → 大小共好雙軌教案。
+- **防誤觸操作與內建敬拜歌單**：所有下拉選單均停用滑鼠滾輪誤觸（必須點擊才展開），並內建「🎵 開啟兒童跳舞敬拜歌單（YouTube）」一鍵開啟鈕。
+- **52 個短時程活動庫與即時並排預覽**：涵蓋 8 大活動類型（含 10 個感覺統合／職能治療遊戲與 10 個室內團體遊戲，均為 8–15 分鐘），系統依備課時間、教師人數與動靜偏好推薦暖身詩歌、主要活動與備用活動；切換選單時即時並排顯示完整玩法、材料與安全提醒。
+- **歷史教案累積**：支援將教案「儲存教案草稿」至本機 SQLite 資料庫，並可隨時「開啟舊教案」或「複製」改編。
+
+### 4. 一鍵雙 PDF 匯出（PySide6 原生 HTML 轉 PDF）
+底部固定操作列提供兩項繁體中文原生 PDF 匯出（免安裝 Word／PowerPoint）：
+- **匯出教師版教案 PDF**：依所選組別自動排版（幼稚園組含簡明故事、彈性四階段與自制力提醒；國小組含故事脈絡、閱讀提問、生活化自然×社會小發現與探究活動；均附敬拜歌單網址）。
+- **匯出教學簡報 PDF（橫式投影片）**：自動整合已加入教案的故事插畫、核心金句頁與活動／生活小發現投影片，直接接投影機即可上課。
+
+### 5. 隨附離線數位手冊與教會列印護貝工具書（`docs/`）
+- **`docs/TEACHER_INTRO_GUIDE.md`**：給教會老師與同工的淺白精簡介紹與共創回饋指南（無工程術語，適合直接分享討論）。
+- **`docs/DUAL_TRACK_LESSONS_50.html`（及 `.md`）**：離線互動版 50 篇雙軌數位教案全集，免開主程式即可用瀏覽器／平板檢索、切換組別並一鍵開啟跳舞敬拜歌單。
+- **`docs/CHURCH_LAMINATION_GUIDE.html`（及 `.md`）**：教會列印護貝版實體工具書，收錄全套 50 故事 × 主題 × 52 活動關聯圖與活動步驟詳述。
+
+### 6. 隱藏管理者模式（快捷鍵 `Ctrl+Shift+A`）
+供主日學課程統籌者檢視與維護資料庫內的故事與素材狀態，一般教學介面保持簡潔不干擾。
+
+---
+
+## 三、完整使用步驟
+
+### 步驟 A：Windows 電腦啟動方式
+1. 將整個 `Bible_for_children_maker` 資料夾完整複製到 Windows 電腦（建議路徑與資料夾名稱不含空格或 `(1)` 等括號，並確認 `app/` 底下包含 `connectors`、`core`、`database`、`services`、`ui` 五個子資料夾；複製前可略過 `.venv/` 與 `data/cache/`）。
+2. 首次使用時，對 **`start_all.bat`** 按右鍵 → 選擇 **「以系統管理員身分執行」**，系統會自動檢查／安裝 Python 3.11、建立 `.venv`、安裝必要套件並啟動桌面介面。
+3. 後續直接雙擊 `start_all.bat` 即可快速開啟；若需打包獨立執行檔，可另行執行 `build_windows_exe.bat`。
+
+### 步驟 B：老師每週備課 5 步驟
+1. **找故事**：在「1. 找故事與插畫」輸入本週聖經故事或點選主題分類，查看故事重點與分鏡情節。
+2. **挑插畫**：搜尋開源兒童繪本素材；可直接下載的圖片點「＋加入教案」（或單張／批次 ZIP 下載），原站繪本組則點網址前往原站複製或下載。
+3. **選年齡比例產生教案**：切到「2. 教案產生器與匯出」，選擇故事並點選「年齡比例」（幼稚園組、國小組或幼小混齡），系統立即帶入對應課程內容。
+4. **即時預覽與微調**：檢視對應組別數位課程重點與並排活動預覽，並依本班狀況微調流程文字。
+5. **儲存與匯出上課**：點底部「儲存教案草稿」，再點「匯出教師版教案 PDF」或「匯出教學簡報 PDF」即可上課；暖身時點「🎵 開啟兒童跳舞敬拜歌單」播放音樂帶動唱。
+
+---
+
+## 四、macOS 開發與維護指令
 
 ```bash
-# 執行全部 23 項單元測試
+# 執行全部 30 項單元測試
 python3 -m unittest discover -s tests -v
+
+# 重新產出 50 篇雙軌數位教案（HTML + Markdown）
+python3 scripts/generate_dual_track_lessons.py
+
+# 重新產出教會列印護貝手冊
+python3 scripts/generate_church_guide.py
 
 # CLI 快速測試故事、主題與連網授權驗證
 python3 main.py --query "耶穌變出食物"
 python3 main.py --theme "勇敢"
 python3 main.py --query "五餅二魚" --search-images --verify-licenses
-
-# 重新產出 30 張授權抽查表
-python3 scripts/audit_30_licenses.py
 ```
 
-## 專案目錄結構
+---
+
+## 五、專案目錄結構
 
 ```text
 Bible_for_children_maker/
-├── start_all.bat                 # Windows 一鍵環境建置與啟動檔（右鍵系統管理員執行）
-├── build_windows_exe.bat         # Windows 端選用 PyInstaller EXE 打包腳本
-├── BibleStoryFinder.spec         # PyInstaller 打包設定檔
-├── main.py                       # 主程式進入點（無參數啟動 PySide6 GUI；支援 CLI 參數）
-├── docs/
-│   ├── MVP_SPEC.md               # 定案 MVP 規格書摘要
-│   ├── sprint2_verification_report.md
-│   ├── sprint3_license_audit_30.md
-│   └── USER_ACCEPTANCE_TEST.md   # Windows 部署與兒主老師驗收指南
-├── app/                          # ui / core / connectors / services / database / config
+├── start_all.bat                     # Windows 一鍵環境建置與啟動檔
+├── build_windows_exe.bat             # Windows 選用 PyInstaller EXE 打包腳本
+├── BibleStoryFinder.spec             # PyInstaller 打包設定檔
+├── main.py                           # 主程式入口（無參數啟動 PySide6 GUI；支援 CLI）
+├── requirements.txt                  # Python 相依套件清單
+├── README.md                         # 完整專案功能與架構說明（本檔）
+├── app/
+│   ├── config.py                     # 路徑與授權策略設定（相容 PyInstaller）
+│   ├── ui/                           # 桌面介面（主視窗、首頁、搜尋、結果、預覽、教案頁、收藏、管理者、背景執行緒）
+│   ├── core/                         # 故事引擎、搜尋引擎、授權引擎、活動推薦、雙軌教案組裝、PDF 匯出
+│   ├── connectors/                   # FreeBibleimages、Sweet Publishing、Openverse、Wikimedia、Openclipart
+│   ├── services/                     # 單張／ZIP 下載（含 LICENSES.txt）、收藏、本機快取
+│   └── database/                     # 原生 sqlite3 資料庫遷移、資料模型與存取層
 ├── data/
-│   ├── stories.json              # 50 個精選故事（含英文聖經章節與主角關鍵字）
-│   └── scenes.json               # 203 個情節（含金句、教學重點、生活應用）
-├── assets/styles/main.qss        # 繁體中文桌面介面樣式表
-├── scripts/                      # API 實測與 30 張授權抽查腳本
-└── tests/                        # 23 項單元測試（覆蓋 AC-001 ~ AC-011）
+│   ├── stories.json                  # 50 篇聖經故事（舊約 25＋新約 25）
+│   ├── scenes.json                   # 203 個分鏡情節（含金句、教學重點、生活應用）
+│   ├── activities.json               # 52 個短時程幼兒活動（含感統與室內團康）
+│   ├── dual_track_lessons.json       # 50 篇幼稚園×國小雙軌數位教案（含敬拜歌單連結）
+│   └── bible_story_finder.db         # 本機 SQLite 資料庫
+├── docs/
+│   ├── TEACHER_INTRO_GUIDE.md        # 給教會老師的淺白精簡介紹與共創回饋指南
+│   ├── DUAL_TRACK_LESSONS_50.html    # 離線互動 50 篇雙軌數位教案手冊
+│   ├── DUAL_TRACK_LESSONS_50.md      # 50 篇雙軌數位教案 Markdown 版
+│   ├── CHURCH_LAMINATION_GUIDE.html  # 教會列印護貝版工具書（含關聯圖與活動詳述）
+│   ├── CHURCH_LAMINATION_GUIDE.md    # 教會列印護貝版 Markdown 檔
+│   ├── MVP_SPEC.md                   # MVP 規格書摘要
+│   ├── USER_ACCEPTANCE_TEST.md       # Windows 部署與驗收指南
+│   ├── sprint2_verification_report.md
+│   └── sprint3_license_audit_30.md
+├── scripts/                          # 手冊產出、圖庫檢測與授權抽查腳本
+├── assets/                           # 介面樣式（main.qss）與圖示資源
+└── tests/                            # 6 支測試套件，共 30 項單元測試
 ```
