@@ -17,6 +17,7 @@ ACTIVITY_TYPE_LABELS_ZH = {
     "craft": "美勞手作",
     "parent_child": "親子互動",
     "discussion": "情境討論",
+    "sensory": "感統探索",
 }
 
 
@@ -92,7 +93,7 @@ class RecommendationEngine:
         if cond.age_profile == "3-4較多":
             if "3-4" in act.age_groups:
                 score += 10.0
-            if act.activity_type in {"movement", "story_interaction", "worship"}:
+            if act.activity_type in {"movement", "story_interaction", "worship", "sensory"}:
                 score += 12.0
             if act.activity_type == "discussion":
                 score -= 12.0
