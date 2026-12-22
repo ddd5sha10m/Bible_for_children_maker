@@ -89,7 +89,7 @@ class ActivityMaterial:
 class Activity:
     id: str
     title_zh: str
-    activity_type: str  # worship / movement / story_interaction / picture_book / role_play / craft / parent_child / discussion
+    activity_type: str  # worship / movement / story_interaction / picture_book / role_play / craft / parent_child / discussion / sensory
     story_ids: list[str]  # specific story IDs or ["*"] for universal theme-based activities
     themes: list[str]
     age_groups: list[str]  # ["3-4", "5-6"]

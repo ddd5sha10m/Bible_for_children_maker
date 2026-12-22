@@ -31,6 +31,7 @@ from app.database.repositories import ActivityRepository, ImageRepository, Story
 from app.services.cache_service import CacheService
 from app.services.download_service import DownloadService
 from app.services.favorite_service import FavoriteService
+from app.ui.activities_page import ActivitiesPage
 from app.ui.admin_dialog import AdminDialog
 from app.ui.favorites_page import FavoritesPage
 from app.ui.home_page import HomePage
@@ -96,11 +97,15 @@ class MainWindow(QMainWindow):
         self.lesson_nav_btn = QPushButton("2. 教案產生器與匯出")
         self.lesson_nav_btn.clicked.connect(self._go_lesson_planner)
 
+        self.activities_nav_btn = QPushButton("3. 活動管理與編輯")
+        self.activities_nav_btn.clicked.connect(self._go_activities)
+
         self.fav_nav_btn = QPushButton("我的收藏")
         self.fav_nav_btn.clicked.connect(self._go_favorites)
 
         nav_layout.addWidget(self.home_nav_btn)
         nav_layout.addWidget(self.lesson_nav_btn)
+        nav_layout.addWidget(self.activities_nav_btn)
         nav_layout.addWidget(self.fav_nav_btn)
         root_layout.addWidget(nav)
 
@@ -120,12 +125,14 @@ class MainWindow(QMainWindow):
             self._lesson_repo,
             self._cache_service,
         )
+        self.activities_page = ActivitiesPage(self._activity_repo)
         self.favorites_page = FavoritesPage(self._favorite_service, self._download_service)
 
         self.stack.addWidget(self.home_page)
         self.stack.addWidget(self.search_page)
         self.stack.addWidget(self.result_page)
         self.stack.addWidget(self.lesson_page)
+        self.stack.addWidget(self.activities_page)
         self.stack.addWidget(self.favorites_page)
         root_layout.addWidget(self.stack, 1)
 
@@ -144,11 +151,13 @@ class MainWindow(QMainWindow):
         self.lesson_page.search_images_for_story_requested.connect(
             lambda sid: self._on_search_images_requested(sid, None)
         )
+        self.activities_page.activities_updated.connect(self._on_activities_updated)
 
     def _set_active_nav(self, active: str) -> None:
         mapping = {
             "home": self.home_nav_btn,
             "lesson": self.lesson_nav_btn,
+            "activities": self.activities_nav_btn,
             "favorites": self.fav_nav_btn,
         }
         for key, btn in mapping.items():
@@ -179,6 +188,14 @@ class MainWindow(QMainWindow):
         self.lesson_page.refresh_dropdowns()
         self._set_active_nav("lesson")
         self.stack.setCurrentWidget(self.lesson_page)
+
+    def _go_activities(self) -> None:
+        self.activities_page.refresh_list()
+        self._set_active_nav("activities")
+        self.stack.setCurrentWidget(self.activities_page)
+
+    def _on_activities_updated(self) -> None:
+        self.lesson_page.refresh_dropdowns()
 
     def _go_favorites(self) -> None:
         self.favorites_page.refresh()

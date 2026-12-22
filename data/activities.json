@@ -2344,5 +2344,4016 @@
       "練習排隊輪流與幫同學拍手加油。"
     ],
     "safety_notes": "務必使用底部防滑踏墊，或用膠帶固定呼拉圈避免滑動絆倒。"
+  },
+  {
+    "id": "SEN-002",
+    "title_zh": "撒種的小農夫",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "耶穌的比喻",
+      "聆聽神",
+      "殷勤",
+      "觸覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：馬太福音 13:1–23｜2–3歲使用手抓大型布球；4–6歲增加分類任務。",
+    "materials": [
+      {
+        "name": "大型布製種子或大型仿真素材",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "淺盤",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大湯匙",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "容器",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "展示素材並讓幼兒觀察。",
+      "用大湯匙舀取素材。",
+      "倒入不同容器，模擬播種與收成。"
+    ],
+    "safety_notes": "不使用米粒、豆類、乾麵等可吞嚥小物；素材須大於幼兒可能入口的尺寸。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-003",
+    "title_zh": "挪亞方舟水世界",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_04"
+    ],
+    "themes": [
+      "信心與順服",
+      "拯救與神蹟",
+      "神的保護",
+      "觸覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 6–9章｜2–3歲只做海綿吸擠；4–6歲可加入動物配對。",
+    "materials": [
+      {
+        "name": "淺水盆",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "大型海綿",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "大型塑膠動物",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "小杯",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "在淺盆中加入少量清水。",
+      "幼兒用海綿吸水、擠水。",
+      "替大型玩具動物清洗，再放入方舟模型。"
+    ],
+    "safety_notes": "水活動須由成人全程伸手可及監督；水量極少；活動後立即倒水並擦乾地面。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-004",
+    "title_zh": "神奇變身粉",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "更新改變",
+      "認識神",
+      "好奇探索",
+      "觸覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：羅馬書 12:2｜2–3歲由成人操作加水；4–6歲可預測變化。",
+    "materials": [
+      {
+        "name": "玉米粉",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "少量清水",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "淺托盤",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "攪拌匙",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "先觀察乾燥玉米粉。",
+      "逐步加入少量水並攪拌。",
+      "用手指或匙輕壓、慢慢流動，觀察質地改變。"
+    ],
+    "safety_notes": "避免揚起粉塵或吸入；不可食用；確認玉米過敏與皮膚敏感狀況。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-005",
+    "title_zh": "彩虹手指畫",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_04"
+    ],
+    "themes": [
+      "信實",
+      "神的應許",
+      "創造與起源",
+      "觸覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 9:8–17｜2–3歲可隔著密封袋按壓；4–6歲可畫指定圖案。",
+    "materials": [
+      {
+        "name": "幼兒適用無毒可水洗顏料",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "大張紙",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "圍裙",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "介紹顏色及繪畫範圍。",
+      "幼兒用手指或手掌沾取顏料作畫。",
+      "嘗試混色、畫線與圓形，完成後洗手。"
+    ],
+    "safety_notes": "使用標示適合幼兒的顏料；避免入口及眼睛接觸；對顏料敏感者可改用密封顏料袋。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-006",
+    "title_zh": "柔軟泡棉山",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "悔改",
+      "潔淨",
+      "神的愛",
+      "觸覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：詩篇 51:7｜2–3歲用海綿操作；4–6歲可用刮板塑形。",
+    "materials": [
+      {
+        "name": "幼兒適用無刺激泡沫材料",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "托盤",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型海綿",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "將少量泡沫放入托盤。",
+      "幼兒用手掌輕拍、按壓或堆疊泡沫。",
+      "用海綿吸走泡沫並觀察變化。"
+    ],
+    "safety_notes": "不可使用清潔劑或成人刮鬍泡；避免入口與眼睛接觸；地面防滑。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-007",
+    "title_zh": "建造堅固的房子",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "耶穌的比喻",
+      "智慧與忠心",
+      "順服",
+      "觸覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：馬太福音 7:24–27｜2–3歲以觸摸與倒沙為主；4–6歲可比較不同結構。",
+    "materials": [
+      {
+        "name": "清潔遊戲沙",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "模具",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "塑膠鏟",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "托盤",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "先觸摸乾沙。",
+      "成人加入少量水，讓幼兒比較濕沙。",
+      "用模具壓出沙塔，觀察鬆散與成形差異。"
+    ],
+    "safety_notes": "使用清潔遊戲沙；避免揚沙、食沙或揉眼；活動後洗手。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-008",
+    "title_zh": "紙張風暴",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_48"
+    ],
+    "themes": [
+      "早期教會",
+      "聖靈充滿",
+      "神的大能",
+      "觸覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：使徒行傳 2:1–4｜2–3歲以揉大張紙為主；4–6歲可撕出指定形狀。",
+    "materials": [
+      {
+        "name": "大張乾淨廢紙",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "紙箱",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "收納籃",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "示範安全撕紙。",
+      "幼兒撕紙、揉成紙球。",
+      "將紙球輕放入紙箱，再一起收拾。"
+    ],
+    "safety_notes": "不可使用訂書針、碎紙機或塑膠袋；避免小紙片入口；紙張不可覆蓋口鼻。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-010",
+    "title_zh": "雲朵麵團",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_47"
+    ],
+    "themes": [
+      "引導",
+      "神的同在",
+      "保護",
+      "觸覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：出埃及記 13:21–22｜2–3歲以短時間按壓為主；4–6歲可製作造型。",
+    "materials": [
+      {
+        "name": "幼兒適用雲朵麵團材料",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "托盤",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "大型模具",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "成人依材料說明預先調製並確認質地。",
+      "幼兒抓取、搓揉及壓模。",
+      "堆成雲朵或其他形狀並描述觸感。"
+    ],
+    "safety_notes": "避免粉塵吸入；確認麩質或其他成分過敏；不可食用。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-011",
+    "title_zh": "果凍觸覺探索",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "恩典",
+      "感恩",
+      "天父的愛",
+      "觸覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：詩篇 34:8｜2–3歲只用密封感官袋；4–6歲可用工具隔袋推壓。",
+    "materials": [
+      {
+        "name": "大型凝膠感官袋（優先）",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "托盤",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "大型塑膠工具",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "將凝膠封入牢固、雙層密封袋。",
+      "幼兒隔袋按壓、推動並觀察形變。",
+      "比較按壓前後形狀。"
+    ],
+    "safety_notes": "不建議直接提供果凍塊給幼兒感官玩；避免窒息與誤食；密封袋須成人檢查且全程監督。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-012",
+    "title_zh": "幫耶穌洗衣服",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_43"
+    ],
+    "themes": [
+      "謙卑服事",
+      "彼此相愛",
+      "愛心",
+      "觸覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：約翰福音 13:1–17｜2–3歲只擠海綿；4–6歲可依步驟完成布片轉移。",
+    "materials": [
+      {
+        "name": "大海綿",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "大型布片",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "兩個淺盆",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "少量清水",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "將布片放入少量清水中。",
+      "幼兒用海綿吸水並擠在布片上。",
+      "把布片移到空盆，重複後由成人整理。"
+    ],
+    "safety_notes": "不使用洗衣精；水盆需淺；地面保持乾燥；成人全程監督。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-013",
+    "title_zh": "耶穌的柔軟衣裳",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_09"
+    ],
+    "themes": [
+      "信心",
+      "耶穌的愛",
+      "醫治與關懷",
+      "觸覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：馬太福音 9:20–22｜2–3歲以自由觸摸為主；4–6歲可描述與分類。",
+    "materials": [
+      {
+        "name": "大型棉布",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "毛巾",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "毛氈",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "不同材質布片",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "逐一展示布片。",
+      "幼兒用手摸、揉或輕壓。",
+      "比較柔軟、粗糙、厚薄，並選出喜歡的材質。"
+    ],
+    "safety_notes": "布片保持大型、乾淨且無脫線；避免長布條纏繞頸部或身體。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-015",
+    "title_zh": "五塊光滑石頭",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_22"
+    ],
+    "themes": [
+      "勇氣與得勝",
+      "倚靠神",
+      "觀察力",
+      "觸覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：撒母耳記上 17:40–49｜2–3歲使用大型仿石；4–6歲可排序。",
+    "materials": [
+      {
+        "name": "大型、圓滑且無裂痕的石頭",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "托盤",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型木塊",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "成人檢查石頭無尖角、碎裂。",
+      "幼兒觸摸並比較重量與表面。",
+      "將石頭排列成圖案或依大小分類。"
+    ],
+    "safety_notes": "石頭須足夠大且不可入口；不可投擲；可改用大型軟質仿石。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-016",
+    "title_zh": "冰雪奇遇記",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_15"
+    ],
+    "themes": [
+      "天父的供應",
+      "感恩",
+      "拯救與神蹟",
+      "觸覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：出埃及記 16:14–15｜2–3歲以短暫觀察為主；4–6歲可預測融化變化。",
+    "materials": [
+      {
+        "name": "大型冰塊",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "托盤",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "滴管",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "少量溫水",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "成人準備大塊冰並放入托盤。",
+      "幼兒觀察冰、用滴管滴少量溫水。",
+      "觀察冰融化並描述冷、濕及形狀變化。"
+    ],
+    "safety_notes": "不可含冰或把冰放入口中；避免長時間直接接觸；融水立即擦乾防滑。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-017",
+    "title_zh": "神的創造印章",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_01"
+    ],
+    "themes": [
+      "奇妙創造",
+      "自我價值",
+      "寶貴價值",
+      "觸覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：詩篇 139:13–14｜2–3歲由成人協助壓印；4–6歲可比較紋路。",
+    "materials": [
+      {
+        "name": "幼兒適用黏土",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "大型葉片",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "大型塑膠印模",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "將黏土壓平。",
+      "把葉片或印模輕放在表面。",
+      "輕壓後取下，觀察留下的紋路。"
+    ],
+    "safety_notes": "不用尖銳貝殼或樹枝；黏土不可食用；留意植物接觸過敏。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-018",
+    "title_zh": "豐盛的收穫",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_20"
+    ],
+    "themes": [
+      "天父的供應",
+      "感恩",
+      "分享",
+      "愛與饒恕",
+      "觸覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：路得記 2:1–23｜2–3歲做簡單配對；4–6歲依兩種特徵分類。",
+    "materials": [
+      {
+        "name": "大型布製蔬果",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "仿真食物（無可拆小件）",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "托盤",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "收集籃",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "幼兒逐一觸摸大型素材。",
+      "依顏色、形狀或種類分類。",
+      "把素材放入籃子，模擬收成。"
+    ],
+    "safety_notes": "不用小型乾麵、豆類或可吞嚥素材；仿真食物不可當真食物入口。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-020",
+    "title_zh": "進入應許之地",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_17"
+    ],
+    "themes": [
+      "信心與順服",
+      "勇敢",
+      "神的應許",
+      "前庭覺與平衡"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：約書亞記 3:1–17｜2–3歲以繞過為主；4–6歲可跨越多個低障礙。",
+    "materials": [
+      {
+        "name": "低矮軟障礙物",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "軟墊",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "地面標記",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "安排低矮、間距足夠的軟障礙。",
+      "幼兒依序跨越或繞過。",
+      "到達終點後停下並分享完成感受。"
+    ],
+    "safety_notes": "障礙物低矮且穩固；不堆椅子或硬物；成人在旁看護。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-021",
+    "title_zh": "彼得走向耶穌",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_34"
+    ],
+    "themes": [
+      "專注耶穌",
+      "信心",
+      "耶穌的神蹟",
+      "前庭覺與平衡"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：馬太福音 14:22–33｜2–3歲點距較近；4–6歲可交替腳步。",
+    "materials": [
+      {
+        "name": "地板平面圓點",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "止滑軟墊",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "將圓點平放於地面。",
+      "幼兒依序踩點前進。",
+      "逐步調整點距，鼓勵左右腳交替。"
+    ],
+    "safety_notes": "圓點須固定且防滑；不在濕滑地面進行；不要求跳躍。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-023",
+    "title_zh": "十二使徒的腳步",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_30"
+    ],
+    "themes": [
+      "跟從耶穌",
+      "同心",
+      "分享福音",
+      "前庭覺與平衡"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：馬太福音 10:1–8｜2–3歲使用相鄰標記；4–6歲加入方向指令。",
+    "materials": [
+      {
+        "name": "大型平面呼拉圈或地板標記",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "將圈平放並固定。",
+      "幼兒依序踏入圈內再踏出。",
+      "逐步改變圈距或方向。"
+    ],
+    "safety_notes": "呼拉圈平放，不立起形成絆倒物；圈距依幼兒能力調整。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-026",
+    "title_zh": "保羅的旅程",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_49",
+      "nt_50"
+    ],
+    "themes": [
+      "早期教會",
+      "大使命",
+      "勇敢見證",
+      "前庭覺與平衡"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：使徒行傳 13–28章｜2–3歲只走直線；4–6歲加入轉向口令。",
+    "materials": [
+      {
+        "name": "地板膠帶",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "城市或地點圖卡",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "在地面貼出直線、彎線與折線。",
+      "幼兒沿路線慢走。",
+      "教師用簡單口令提示左轉、右轉或停下。"
+    ],
+    "safety_notes": "路線避開桌角、門口及逃生通道；不以競速方式進行。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-027",
+    "title_zh": "牧羊人帶領羊群",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_38"
+    ],
+    "themes": [
+      "耶穌的愛",
+      "保護",
+      "聆聽神",
+      "前庭覺與平衡"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：約翰福音 10:1–15｜2–3歲只繞一個錐；4–6歲可連續繞行。",
+    "materials": [
+      {
+        "name": "輕質軟三角錐",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型羊圖卡",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "將軟三角錐排成寬敞路線。",
+      "幼兒繞過三角錐前進。",
+      "到達羊圈後把羊圖卡放入指定區。"
+    ],
+    "safety_notes": "使用軟質、穩固的標誌物；避免尖角或狹窄路徑。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-028",
+    "title_zh": "爬上小山",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "倚靠神",
+      "保護",
+      "平安",
+      "前庭覺與平衡"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：詩篇 121:1–8｜2–3歲只使用單一低台階；4–6歲可連續上下低階。",
+    "materials": [
+      {
+        "name": "低矮穩固軟階梯",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "厚軟墊",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "教師先示範上下一階。",
+      "幼兒扶穩定支撐物踏上一階再下來。",
+      "依能力重複，不追求速度。"
+    ],
+    "safety_notes": "不使用高台；軟階梯須穩固；成人近距離保護，不拉扯幼兒手臂。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-029",
+    "title_zh": "約拿的大魚",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "順服",
+      "悔改",
+      "拯救與神蹟",
+      "前庭覺與平衡"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：約拿書 1–2章｜2–3歲可只做側身轉動；4–6歲可自主連續翻身。",
+    "materials": [
+      {
+        "name": "厚軟墊",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型魚圖卡",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "幼兒仰躺或側躺於軟墊。",
+      "鼓勵幼兒自主側滾一小段。",
+      "翻身後起身尋找魚圖卡。"
+    ],
+    "safety_notes": "不推動或強迫翻滾；只在地面軟墊進行；留意頭部周圍空間。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-030",
+    "title_zh": "天上的氣球",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_01"
+    ],
+    "themes": [
+      "奇妙創造",
+      "讚美",
+      "喜樂",
+      "前庭覺與平衡"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：詩篇 19:1–6｜2–3歲使用大布球近距離滾動；4–6歲可輕拍向上。",
+    "materials": [
+      {
+        "name": "大型布球或柔軟氣球替代品",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "教師輕輕向上拋球。",
+      "幼兒追蹤球的方向並用手輕拍。",
+      "輪流把球拍回空中。"
+    ],
+    "safety_notes": "優先使用布球；若使用氣球須防止破裂碎片被幼兒接觸或入口；不朝臉部拋球。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-031",
+    "title_zh": "跟隨摩西走曠野",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_14",
+      "ot_15"
+    ],
+    "themes": [
+      "引導",
+      "順服",
+      "神的同在",
+      "前庭覺與平衡"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：出埃及記 13:17–22｜2–3歲由成人陪同；4–6歲可輪流擔任隊伍領頭者。",
+    "materials": [
+      {
+        "name": "地面路線標記",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "音樂或口令",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "教師帶領隊伍沿寬敞路線慢走。",
+      "聽到口令時前進、停下或轉向。",
+      "抵達終點後一起休息。"
+    ],
+    "safety_notes": "隊伍保持間距；不奔跑、不推擠；路線避開障礙物。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-032",
+    "title_zh": "推開巨石",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_45"
+    ],
+    "themes": [
+      "受難與復活",
+      "復活大能",
+      "盼望",
+      "喜樂",
+      "本體覺與大肌肉"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：馬太福音 28:1–10｜2–3歲推短距離；4–6歲可繞過軟標誌。",
+    "materials": [
+      {
+        "name": "大型輕質軟球",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "地面標線",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "幼兒雙手放在軟球上。",
+      "沿地面標線慢慢推球前進。",
+      "抵達終點後停下並把球交回。"
+    ],
+    "safety_notes": "使用輕質軟球；不推向他人；球路線保持淨空。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-033",
+    "title_zh": "搬運約櫃",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "敬拜",
+      "合作",
+      "同心",
+      "秩序",
+      "本體覺與大肌肉"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：撒母耳記下 6:1–15｜2–3歲推空箱；4–6歲兩人合作搬輕箱。",
+    "materials": [
+      {
+        "name": "大型輕質紙箱",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "地面標線",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "確認紙箱空且無尖銳邊緣。",
+      "幼兒雙手搬動或與同伴合作推移。",
+      "沿短路線移動並放到指定區。"
+    ],
+    "safety_notes": "紙箱不可過重或套住幼兒；不要求幼兒抬起同伴或重物。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-034",
+    "title_zh": "挪亞動物搬家",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_04"
+    ],
+    "themes": [
+      "信心與順服",
+      "保護",
+      "合作",
+      "本體覺與大肌肉"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 6:19–22｜2–3歲一次搬一隻；4–6歲可依圖卡分類。",
+    "materials": [
+      {
+        "name": "大型布製動物",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "輕質收納籃",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "把布製動物放在地墊上。",
+      "幼兒蹲下取一隻動物。",
+      "抱著走到方舟區並放入籃中。"
+    ],
+    "safety_notes": "道具須輕且尺寸夠大；不使用重物；活動路線不可擁擠。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-039",
+    "title_zh": "約書亞攻城",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_17"
+    ],
+    "themes": [
+      "勇氣與得勝",
+      "信心與順服",
+      "神的大能",
+      "本體覺與大肌肉"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：約書亞記 6:1–27｜2–3歲推倒低矮積木；4–6歲可分工建造。",
+    "materials": [
+      {
+        "name": "大型軟積木",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "地面界線",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "共同堆出低矮城牆。",
+      "幼兒用手掌輕推指定區域讓牆倒下。",
+      "確認安全後重新堆疊。"
+    ],
+    "safety_notes": "積木不得倒向幼兒；不使用硬磚或高牆；一次一人推。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-040",
+    "title_zh": "好牧人找羊",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_38"
+    ],
+    "themes": [
+      "耶穌的比喻",
+      "無條件的愛",
+      "寶貴價值",
+      "本體覺與大肌肉"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：路加福音 15:1–7｜2–3歲只搬一隻；4–6歲可按顏色或數量收集。",
+    "materials": [
+      {
+        "name": "大型布羊",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "輕質收集籃",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "羊圈標記",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "把布羊放在可見的地墊位置。",
+      "幼兒蹲下取羊並站起。",
+      "抱到羊圈，輕放入籃。"
+    ],
+    "safety_notes": "布羊需大型、無可拆小件；籃子不可過重；不彎腰搬重物。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-041",
+    "title_zh": "抬起朋友的重擔",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_32"
+    ],
+    "themes": [
+      "彼此相愛",
+      "幫助弱小",
+      "合作",
+      "本體覺與大肌肉"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：加拉太書 6:2｜2–3歲搬一個小抱枕；4–6歲可合作整理。",
+    "materials": [
+      {
+        "name": "大型輕質抱枕",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "空收納箱",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "幼兒雙手抱起輕抱枕。",
+      "走到收納箱旁放入。",
+      "重複搬運並整理整齊。"
+    ],
+    "safety_notes": "抱枕保持輕量；不搬運其他幼兒或重物；路線保持暢通。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-042",
+    "title_zh": "約瑟搬糧食",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_10"
+    ],
+    "themes": [
+      "智慧與忠心",
+      "智慧管理",
+      "分享",
+      "本體覺與大肌肉"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 41:46–57｜2–3歲推空箱；4–6歲可依圖卡分類布袋。",
+    "materials": [
+      {
+        "name": "空紙箱",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型布袋",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "糧倉圖卡",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "把輕質布袋放入空紙箱。",
+      "幼兒雙手推箱沿地面移動。",
+      "到達糧倉圖卡處後取出布袋。"
+    ],
+    "safety_notes": "布袋不可裝重物；紙箱無釘子且不封閉；不可乘坐紙箱。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-043",
+    "title_zh": "跨越約旦河",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_17"
+    ],
+    "themes": [
+      "信心與順服",
+      "勇敢",
+      "拯救與神蹟",
+      "本體覺與大肌肉"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：約書亞記 3:14–17｜2–3歲跨低線；4–6歲可連續跨過多條標記。",
+    "materials": [
+      {
+        "name": "平面地板標記",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "軟墊",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "在地面貼出寬而低的河岸線。",
+      "幼兒跨過標記或踏過軟墊。",
+      "到達另一側後停下。"
+    ],
+    "safety_notes": "不設高障礙或遠距跳躍；標記止滑；依幼兒能力調整。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-044",
+    "title_zh": "保羅的腳步",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_49"
+    ],
+    "themes": [
+      "早期教會",
+      "更新改變",
+      "跟從耶穌",
+      "本體覺與大肌肉"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：使徒行傳 9:1–20｜2–3歲做大步與小步；4–6歲增加側走與方向變換。",
+    "materials": [
+      {
+        "name": "軟墊",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "地面方向標記",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "教師示範大步、小步、側走與原地踏步。",
+      "幼兒依口令模仿。",
+      "每種動作後回到休息位置。"
+    ],
+    "safety_notes": "不要求快速奔跑；保持幼兒間距；避免複雜交叉步。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-045",
+    "title_zh": "喜樂收割隊",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_20"
+    ],
+    "themes": [
+      "忍耐",
+      "殷勤",
+      "感恩",
+      "本體覺與大肌肉"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：加拉太書 6:9｜2–3歲一次收一件；4–6歲可依圖卡分類。",
+    "materials": [
+      {
+        "name": "大型布製蔬果",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "輕質籃子",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "把布製蔬果放在地墊上。",
+      "幼兒蹲下取一件。",
+      "站起後放入籃子，完成收集。"
+    ],
+    "safety_notes": "素材不可入口且無小零件；籃子保持輕量；不競速。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-046",
+    "title_zh": "建造生命的房子",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "耶穌的比喻",
+      "智慧與忠心",
+      "合作",
+      "本體覺與大肌肉"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "動態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：馬太福音 7:24–27｜2–3歲自由堆疊；4–6歲依圖片完成簡單結構。",
+    "materials": [
+      {
+        "name": "大型輕質軟積木",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "房屋圖片",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "觀察簡單房屋圖片。",
+      "幼兒搬取積木並排列底座。",
+      "逐步堆疊成低矮房屋，最後共同整理。"
+    ],
+    "safety_notes": "積木輕且尺寸大；建築不可過高；不站上積木。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-047",
+    "title_zh": "神創造的七彩世界",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_01",
+      "ot_09"
+    ],
+    "themes": [
+      "創造與起源",
+      "奇妙創造",
+      "觀察力",
+      "視覺探索"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 1:1–31｜2–3歲配對兩種顏色；4–6歲分類更多顏色與深淺。",
+    "materials": [
+      {
+        "name": "大型色紙",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "彩色圖卡",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "分類籃",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "展示不同顏色圖卡。",
+      "幼兒找出相同顏色。",
+      "把圖卡放入對應分類籃。"
+    ],
+    "safety_notes": "卡片尺寸足夠大、圓角且無小零件；避免強烈閃光。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-049",
+    "title_zh": "光影中的創造",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_01"
+    ],
+    "themes": [
+      "創造與起源",
+      "發光",
+      "神的大能",
+      "視覺探索"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 1:3–5｜2–3歲辨認影子；4–6歲預測距離變化。",
+    "materials": [
+      {
+        "name": "手電筒",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型動物剪影",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "白牆或白布",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "成人固定光源並投射剪影。",
+      "幼兒觀察影子的形狀。",
+      "成人移動物件，讓幼兒比較影子大小。"
+    ],
+    "safety_notes": "不可將光源直照眼睛；電線由成人管理；使用低熱LED燈。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-050",
+    "title_zh": "耶穌的十二門徒",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_30"
+    ],
+    "themes": [
+      "跟從耶穌",
+      "教會大家庭",
+      "友愛",
+      "視覺探索"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：馬太福音 10:1–4｜2–3歲配對2–3張；4–6歲增加卡片數量。",
+    "materials": [
+      {
+        "name": "大型人物圖卡",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "配對板",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "展示少量人物圖卡。",
+      "幼兒尋找相同圖卡或相同特徵。",
+      "將圖卡放到配對板上。"
+    ],
+    "safety_notes": "使用大型卡片；避免小型零件；圖像內容符合幼兒理解。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-051",
+    "title_zh": "彩虹分類站",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_04",
+      "ot_09"
+    ],
+    "themes": [
+      "信實",
+      "神的應許",
+      "秩序",
+      "視覺探索"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 9:12–17｜2–3歲只分兩色；4–6歲增加顏色與遠近。",
+    "materials": [
+      {
+        "name": "大型軟球",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "不同顏色收納籃",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "把大型軟球放在起點。",
+      "幼兒拿取一顆球。",
+      "依顏色放入相同顏色的籃子。"
+    ],
+    "safety_notes": "球體尺寸需避免吞嚥風險；球不可過硬；地面保持乾燥。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-052",
+    "title_zh": "大衛尋找歌利亞",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_22"
+    ],
+    "themes": [
+      "勇氣與得勝",
+      "不懼怕",
+      "倚靠神",
+      "視覺探索"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：撒母耳記上 17:1–54｜2–3歲比較大與小；4–6歲排列三至五個尺寸。",
+    "materials": [
+      {
+        "name": "大型人物圖片",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "不同尺寸圖卡",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "展示大小不同的人物圖。",
+      "幼兒找出最大與最小的圖。",
+      "依大小順序排列。"
+    ],
+    "safety_notes": "卡片圓角、尺寸足夠大；避免以恐懼畫面呈現故事。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-053",
+    "title_zh": "找出創造中的動物",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_01"
+    ],
+    "themes": [
+      "創造與起源",
+      "奇妙創造",
+      "觀察力",
+      "視覺探索"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 1:20–25｜2–3歲辨認熟悉動物；4–6歲依特徵分類。",
+    "materials": [
+      {
+        "name": "大型動物圖片",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "分類板",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "展示動物圖片。",
+      "幼兒辨認並說出或指認動物。",
+      "依生活環境或外形簡單分類。"
+    ],
+    "safety_notes": "圖片內容適齡；卡片無小零件；尊重幼兒不同語言表達方式。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-054",
+    "title_zh": "神奇鏡子",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "自我價值",
+      "寶貴價值",
+      "情緒管理",
+      "視覺探索"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：詩篇 139:13–16｜2–3歲模仿笑與驚訝；4–6歲辨認更多情緒。",
+    "materials": [
+      {
+        "name": "幼兒安全壓克力鏡",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "表情圖片卡",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "成人確認鏡面牢固無裂痕。",
+      "幼兒觀察自己的臉。",
+      "模仿表情卡並指出相同表情。"
+    ],
+    "safety_notes": "不用玻璃鏡；鏡子固定且不可拆下；避免照射強光。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-056",
+    "title_zh": "星星在哪裡",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_06",
+      "nt_28"
+    ],
+    "themes": [
+      "信心與順服",
+      "神的應許",
+      "盼望",
+      "視覺探索"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 15:1–6｜2–3歲卡片放在視線範圍；4–6歲加入簡單方向提示。",
+    "materials": [
+      {
+        "name": "大型星星圖卡",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "地板或牆面標記",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "在幼兒可安全到達的位置放置星星卡。",
+      "幼兒依提示尋找星星。",
+      "找到後依序放到指定區域。"
+    ],
+    "safety_notes": "卡片固定牢靠；不放在高處或需要攀爬的位置。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-057",
+    "title_zh": "耶穌走過的路",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_30",
+      "nt_42",
+      "nt_46"
+    ],
+    "themes": [
+      "跟從耶穌",
+      "同行",
+      "認識聖經",
+      "視覺探索"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：馬可福音 1–10章｜2–3歲追蹤短路線；4–6歲依序說出兩至三個地點。",
+    "materials": [
+      {
+        "name": "大型路線圖",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型人物模型",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "展示簡單路線圖。",
+      "教師移動人物模型示範路線。",
+      "幼兒用手指追蹤並指出下一個位置。"
+    ],
+    "safety_notes": "模型不可有可拆小零件；不讓幼兒把模型放入口中。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-058",
+    "title_zh": "觀察神奇的影子",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_12"
+    ],
+    "themes": [
+      "發光",
+      "耶穌的愛",
+      "引導",
+      "視覺探索"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：約翰福音 8:12｜2–3歲觀察影子；4–6歲嘗試配對輪廓。",
+    "materials": [
+      {
+        "name": "大型安全物件",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "低熱LED燈",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "白紙",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "成人把物件放在光源與白紙之間。",
+      "幼兒觀察影子輪廓。",
+      "可由成人描出輪廓，再讓幼兒比較物件與影子。"
+    ],
+    "safety_notes": "使用低熱光源；不可直照眼睛；電線與燈具由成人管理。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-059",
+    "title_zh": "聽聽創造的聲音",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_01"
+    ],
+    "themes": [
+      "創造與起源",
+      "感恩",
+      "專注",
+      "聽覺與節奏"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 1:1–31｜2–3歲選兩種聲音；4–6歲增加聲音組合。",
+    "materials": [
+      {
+        "name": "鳥叫、雨聲、風聲等音檔",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型圖片卡",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "播放器",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "播放一段短自然音。",
+      "幼兒聆聽並從圖片中指出可能來源。",
+      "重播並模仿聲音或動作。"
+    ],
+    "safety_notes": "音量保持舒適；避免突然大聲或連續播放刺激音效。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-060",
+    "title_zh": "挪亞方舟音樂會",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_04"
+    ],
+    "themes": [
+      "讚美",
+      "喜樂",
+      "合作",
+      "聽覺與節奏"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 6:19–7:9｜2–3歲模仿單一聲音；4–6歲創作簡單節奏。",
+    "materials": [
+      {
+        "name": "安全幼兒樂器",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "動物圖片卡",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "幼兒抽取動物卡。",
+      "模仿動物聲音或動作。",
+      "用樂器為動物出場配上簡單節奏。"
+    ],
+    "safety_notes": "樂器無尖角及可拆小零件；音量適中；不共用吹嘴樂器。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-061",
+    "title_zh": "大衛的豎琴",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "敬拜",
+      "平安",
+      "情緒管理",
+      "聽覺與節奏"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：撒母耳記上 16:14–23｜2–3歲自由撥奏；4–6歲模仿簡單節奏。",
+    "materials": [
+      {
+        "name": "幼兒安全弦樂或替代撥弦樂器",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "音樂播放器",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "教師示範輕撥樂器。",
+      "幼兒輪流撥弦並聆聽聲音。",
+      "比較高低或長短聲音。"
+    ],
+    "safety_notes": "使用適齡樂器；弦線不可鬆脫或纏繞；音量適中。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-062",
+    "title_zh": "耶利哥城的號角",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_17"
+    ],
+    "themes": [
+      "勇氣與得勝",
+      "順服",
+      "讚美",
+      "聽覺與節奏"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：約書亞記 6:1–20｜2–3歲模仿吹奏動作；4–6歲依節奏拍手。",
+    "materials": [
+      {
+        "name": "紙製號角道具",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "節奏音檔或拍手",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "教師播放短號角音效。",
+      "幼兒模仿吹奏動作或用拍手回應。",
+      "依慢、快節奏做簡單動作。"
+    ],
+    "safety_notes": "不使用共用吹嘴；音效音量適中；紙製道具不可有尖角。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-063",
+    "title_zh": "雨滴的聲音",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_24"
+    ],
+    "themes": [
+      "禱告",
+      "拯救與神蹟",
+      "天父的供應",
+      "聽覺與節奏"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：列王紀上 18:41–45｜2–3歲只分有聲與停止；4–6歲模仿強弱變化。",
+    "materials": [
+      {
+        "name": "雨聲音檔",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "沙鈴或雨聲筒",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "播放小雨聲，幼兒輕搖沙鈴。",
+      "播放大雨聲，幼兒稍微加強動作。",
+      "雨停時停止並安靜聆聽。"
+    ],
+    "safety_notes": "音量不可突然過大；樂器需牢固無小零件。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-064",
+    "title_zh": "聽聲音找動物",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_01",
+      "ot_02"
+    ],
+    "themes": [
+      "創造與起源",
+      "奇妙創造",
+      "表達",
+      "聽覺與節奏"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 2:19–20｜2–3歲提供兩張選項；4–6歲增加選項。",
+    "materials": [
+      {
+        "name": "動物聲音短音檔",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型動物圖片",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "播放一種動物聲音。",
+      "幼兒從圖片中選出對應動物。",
+      "模仿聲音或動作後換下一種。"
+    ],
+    "safety_notes": "音檔音量適中；避免突發驚嚇聲；圖片尺寸適齡。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-065",
+    "title_zh": "停！走！喜樂舞",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "敬拜",
+      "讚美",
+      "喜樂",
+      "守規矩",
+      "聽覺與節奏"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：詩篇 150:1–6｜2–3歲由成人示範停走；4–6歲加入姿勢指令。",
+    "materials": [
+      {
+        "name": "音樂播放器",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "安全活動空間",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "播放音樂，幼兒在原地或指定區域舞動。",
+      "音樂停止時停下動作。",
+      "重新播放並改變簡單動作。"
+    ],
+    "safety_notes": "活動空間淨空；音量適中；不以淘汰方式讓幼兒退出。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-066",
+    "title_zh": "保羅的腳步聲",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_50"
+    ],
+    "themes": [
+      "早期教會",
+      "喜樂",
+      "勇敢見證",
+      "聽覺與節奏"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：使徒行傳 16:16–34｜2–3歲只做慢與停；4–6歲增加速度變化。",
+    "materials": [
+      {
+        "name": "慢速與快速腳步音檔",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "軟墊",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "播放慢速腳步聲，幼兒慢慢踏步。",
+      "播放較快腳步聲，幼兒在原地加快踏步。",
+      "停止音檔後放鬆休息。"
+    ],
+    "safety_notes": "以原地踏步為主，不鼓勵奔跑；音量舒適。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-067",
+    "title_zh": "猜猜袋中的聲音",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "讚美",
+      "感恩",
+      "喜樂",
+      "聽覺與節奏"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：詩篇 100:1–5｜2–3歲辨認有聲／無聲；4–6歲比較聲音差異。",
+    "materials": [
+      {
+        "name": "牢固密封的大型聲音盒",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "鈴鐺或沙鈴（完全封裝）",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "教師先示範搖動聲音盒。",
+      "幼兒聆聽並猜測聲音特徵。",
+      "展示安全、完整的聲音來源。"
+    ],
+    "safety_notes": "聲音盒必須牢固封裝，幼兒不可拆開；不得含可取出小零件。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-068",
+    "title_zh": "小小節奏指揮家",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_50"
+    ],
+    "themes": [
+      "教會大家庭",
+      "同心",
+      "合作",
+      "讚美",
+      "聽覺與節奏"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：哥林多前書 12:12–27｜2–3歲模仿單拍；4–6歲模仿兩至四拍。",
+    "materials": [
+      {
+        "name": "幼兒安全鼓或沙鈴",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "教師示範兩拍簡單節奏。",
+      "幼兒模仿敲擊或搖動。",
+      "邀請幼兒輪流帶領大家模仿。"
+    ],
+    "safety_notes": "控制樂器音量；器材無尖角與小零件；不在耳邊敲擊。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-069",
+    "title_zh": "耶穌呼喚撒該",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_39"
+    ],
+    "themes": [
+      "愛與饒恕",
+      "接納",
+      "悔改",
+      "渴慕耶穌",
+      "聽覺與節奏"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：路加福音 19:1–10｜2–3歲聽到名字指認圖片；4–6歲依故事線索回應。",
+    "materials": [
+      {
+        "name": "簡短故事錄音或教師口述",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型角色卡",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "教師講述撒該故事。",
+      "聽到指定角色名字時，幼兒舉起對應角色卡。",
+      "結束後依故事順序排列角色卡。"
+    ],
+    "safety_notes": "不使用突然大聲呼喊；給予不想舉卡的幼兒其他回應方式。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-070",
+    "title_zh": "安靜聽神的創造",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_21"
+    ],
+    "themes": [
+      "聆聽神",
+      "平安",
+      "專注",
+      "聽覺與節奏"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：列王紀上 19:11–13｜2–3歲聆聽短片段；4–6歲辨認聲音並描述感受。",
+    "materials": [
+      {
+        "name": "自然聲音短音檔",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型圖片卡",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "播放舒緩自然聲音。",
+      "幼兒可閉眼、看圖或安靜坐著聆聽。",
+      "邀請幼兒指出聽到的聲音或分享感受。"
+    ],
+    "safety_notes": "不強迫閉眼或保持固定姿勢；音量舒適；允許幼兒移動或退出。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-071",
+    "title_zh": "伊甸園香草花園",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_02"
+    ],
+    "themes": [
+      "創造與起源",
+      "奇妙創造",
+      "感恩",
+      "嗅覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 2:8–15｜2–3歲只觀察與短暫聞香；4–6歲可比較氣味。",
+    "materials": [
+      {
+        "name": "已確認安全的新鮮香草（如羅勒、薄荷）",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "透明觀察盒",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "成人先確認植物種類與來源。",
+      "幼兒觀察葉片形狀與顏色。",
+      "在不揉碎、不入口的情況下輕聞氣味。"
+    ],
+    "safety_notes": "植物須確定無毒且無農藥殘留；不任意食用；對氣味敏感者可只觀察。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-072",
+    "title_zh": "尋找水果的香氣",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_01"
+    ],
+    "themes": [
+      "天父的供應",
+      "神的應許",
+      "感恩",
+      "嗅覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：民數記 13:23–27｜2–3歲辨認一至兩種水果；4–6歲比較氣味。",
+    "materials": [
+      {
+        "name": "完整且清潔的香蕉、橘子、蘋果等水果",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "托盤",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "展示完整水果。",
+      "幼兒觀察外觀並在適當距離聞香。",
+      "描述或指出喜歡的氣味，不要求品嘗。"
+    ],
+    "safety_notes": "確認接觸過敏資訊；水果保持完整，不讓幼兒自行剝皮或入口。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-073",
+    "title_zh": "香香的茶園",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "平安",
+      "神的愛",
+      "保護",
+      "嗅覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：詩篇 23:1–3｜2–3歲只聞一種樣本；4–6歲比較兩種狀態。",
+    "materials": [
+      {
+        "name": "乾燥茶葉密封嗅聞盒",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "泡水後茶葉密封展示盒",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "成人將乾茶葉放入牢固嗅聞盒。",
+      "幼兒觀察乾燥茶葉並聞香。",
+      "成人另備泡水後密封樣本，讓幼兒比較氣味。"
+    ],
+    "safety_notes": "不提供含咖啡因茶飲；茶葉不得散落或入口；不使用熱水讓幼兒接觸。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-074",
+    "title_zh": "花朵的秘密",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "奇妙創造",
+      "天父的愛",
+      "觀察力",
+      "嗅覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：雅歌 2:1–2｜2–3歲只看花；4–6歲可比較不同花香。",
+    "materials": [
+      {
+        "name": "確認無毒、無農藥的花朵",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "透明觀察盒",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "成人確認花種安全。",
+      "幼兒觀察花瓣、顏色與形狀。",
+      "在不摘食的情況下輕聞花香。"
+    ],
+    "safety_notes": "不使用不明花朵；確認花粉過敏；不讓幼兒摘食或把花放入口鼻。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-075",
+    "title_zh": "神預備的果實",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "聖靈充滿",
+      "愛心",
+      "喜樂",
+      "恩典",
+      "嗅覺與味覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：加拉太書 5:22–23｜2–3歲以觀察聞香為主；4–6歲可在個別安全評估後小量品嘗。",
+    "materials": [
+      {
+        "name": "經確認安全且清潔的水果",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "個別餐具",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "洗手用品",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "事前取得照顧者提供的過敏與飲食資訊。",
+      "幼兒先觀察、聞香。",
+      "僅在確認可食、切成適齡安全大小並由成人監督下品嘗。"
+    ],
+    "safety_notes": "必須先確認過敏、吞嚥能力、飲食限制；避免整顆葡萄、堅果、硬塊及其他窒息高風險食物；不強迫品嘗。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-076",
+    "title_zh": "酸甜滋味探索",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "認識聖經",
+      "恩典",
+      "表達",
+      "嗅覺與味覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：詩篇 119:103｜2–3歲可只聞香；4–6歲可選擇是否品嘗。",
+    "materials": [
+      {
+        "name": "經確認安全的香蕉與橘子等水果",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "個別餐具",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "展示完整水果並觀察顏色。",
+      "幼兒聞香並描述或指認。",
+      "經照顧者同意及安全切分後，提供極少量品嘗。"
+    ],
+    "safety_notes": "避免強酸刺激；先確認過敏及吞嚥能力；不可使用整顆或硬質食物；不強迫吃。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-077",
+    "title_zh": "香料的故事",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_28"
+    ],
+    "themes": [
+      "敬拜",
+      "耶穌降生與童年",
+      "感恩",
+      "嗅覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：出埃及記 30:22–38｜2–3歲只接觸一種低刺激氣味；4–6歲可比較兩種。",
+    "materials": [
+      {
+        "name": "肉桂棒等已確認安全的完整香料",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "密封嗅聞盒",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "成人將完整香料放入牢固密封盒。",
+      "幼兒觀察外觀並聞香。",
+      "比較不同香料的氣味。"
+    ],
+    "safety_notes": "不使用精油、粉末或易揚塵材料；不入口；留意氣喘及氣味敏感。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-078",
+    "title_zh": "豐盛的感恩餐桌",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_37",
+      "nt_43"
+    ],
+    "themes": [
+      "愛與饒恕",
+      "感恩",
+      "分享",
+      "家庭祝福",
+      "嗅覺與味覺"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：路加福音 15:22–24｜2–3歲以圖片和完整水果觀察為主；4–6歲可分類並描述。",
+    "materials": [
+      {
+        "name": "水果照片",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "已確認安全的完整水果",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "托盤",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "展示多種水果照片及實物。",
+      "幼兒觀察顏色、形狀並聞香。",
+      "以圖片分類水果；若安排品嘗須另行完成過敏與吞嚥風險確認。"
+    ],
+    "safety_notes": "食物品嘗非必要；需事先取得照顧者資訊；不使用窒息高風險食物。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-079",
+    "title_zh": "幫挪亞動物排隊",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_04"
+    ],
+    "themes": [
+      "信心與順服",
+      "秩序",
+      "觀察力",
+      "精細動作"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 6:19–20｜2–3歲配對兩種動物；4–6歲依特徵排序。",
+    "materials": [
+      {
+        "name": "大型動物卡",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "分類板",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "將大型動物卡放在桌面。",
+      "幼兒拿取卡片並找出相同動物。",
+      "依教師提示排成一列或兩列。"
+    ],
+    "safety_notes": "卡片尺寸大、圓角且無可拆小件。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-080",
+    "title_zh": "耶穌的魚網",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_30"
+    ],
+    "themes": [
+      "跟從耶穌",
+      "順服",
+      "神蹟",
+      "精細動作"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：路加福音 5:1–11｜2–3歲直接放入大網格；4–6歲可依顏色分類。",
+    "materials": [
+      {
+        "name": "大孔洞軟網布",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型布魚",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "托盤",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "將軟網平放在桌面或地墊。",
+      "幼兒把大型布魚放入網格中。",
+      "再逐一取出並分類。"
+    ],
+    "safety_notes": "網布不可套在幼兒身上或頭部；網孔不可造成手指卡住；魚道具不可過小。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-081",
+    "title_zh": "建造巴別塔積木",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_05"
+    ],
+    "themes": [
+      "創造與起源",
+      "謙卑",
+      "合作",
+      "精細動作"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 11:1–9｜2–3歲堆疊兩至三塊；4–6歲依範例建構。",
+    "materials": [
+      {
+        "name": "大型積木",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "平穩桌面或地墊",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "幼兒拿取積木。",
+      "嘗試對齊並堆疊。",
+      "完成後拆除並重新排列。"
+    ],
+    "safety_notes": "積木須大且輕；不堆高到可能倒向幼兒的高度。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-082",
+    "title_zh": "穿越紅海的線條",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_14"
+    ],
+    "themes": [
+      "拯救與神蹟",
+      "引導",
+      "神的大能",
+      "精細動作"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：出埃及記 14:21–31｜2–3歲使用大孔與短繩；4–6歲可完成連續路徑。",
+    "materials": [
+      {
+        "name": "大型穿線板",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "粗而短的穿線繩",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "教師示範把繩端穿過大孔。",
+      "幼兒將繩子穿入下一個孔。",
+      "完成簡單路徑後取出繩子。"
+    ],
+    "safety_notes": "繩子需短且不可繞頸；活動全程成人監督；穿線板無尖角。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-083",
+    "title_zh": "大衛的五顆石頭",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_22"
+    ],
+    "themes": [
+      "勇氣與得勝",
+      "專注",
+      "倚靠神",
+      "精細動作"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：撒母耳記上 17:40｜2–3歲放置一至三球；4–6歲完成五個位置。",
+    "materials": [
+      {
+        "name": "大型軟布球",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "五個大型平面圓標記",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "把五個圓標記放在桌面或地墊。",
+      "幼兒拿取布球並放到標記上。",
+      "依序完成五個位置。"
+    ],
+    "safety_notes": "不用真正小石頭；布球不可有可拆小件；不投擲。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-085",
+    "title_zh": "小小牧羊人夾夾樂",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_38"
+    ],
+    "themes": [
+      "耶穌的比喻",
+      "神的愛",
+      "保護",
+      "精細動作"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：路加福音 15:4–7｜2–3歲使用低夾力大型夾；4–6歲可依圖卡夾取。",
+    "materials": [
+      {
+        "name": "幼兒適用大型安全夾",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "厚紙板",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型羊圖卡",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "教師示範夾子開合。",
+      "幼兒將夾子夾在厚紙板邊緣。",
+      "把羊圖卡移到指定位置。"
+    ],
+    "safety_notes": "夾子尺寸與夾力須適齡；避免夾手、夾臉；不可使用小型金屬夾。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-086",
+    "title_zh": "裝滿恩典的瓶子",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_31"
+    ],
+    "themes": [
+      "恩典",
+      "神的愛",
+      "祝福",
+      "精細動作"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：以弗所書 3:16–19｜2–3歲使用寬口容器；4–6歲可用漏斗增加難度。",
+    "materials": [
+      {
+        "name": "大型透明塑膠容器",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型布球",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "寬口漏斗（可選）",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "成人檢查容器無裂痕且開口不會卡手。",
+      "幼兒拿取大型布球放入容器。",
+      "倒出布球並重複操作。"
+    ],
+    "safety_notes": "不用玻璃瓶；布球不可過小；不可將手伸入狹窄瓶口。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-087",
+    "title_zh": "小小建築師",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "同心",
+      "教會大家庭",
+      "智慧與忠心",
+      "精細動作"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：哥林多前書 3:9–11｜2–3歲排列紙杯；4–6歲依圖卡建構。",
+    "materials": [
+      {
+        "name": "大型紙杯",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型積木",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "平坦桌面",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "示範把紙杯正放或倒放。",
+      "幼兒排列紙杯並疊成低塔。",
+      "加入積木完成簡單造型。"
+    ],
+    "safety_notes": "紙杯不可套住頭部；塔保持低矮；材料不可有尖角。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-088",
+    "title_zh": "神的話語拼圖",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "認識聖經",
+      "智慧",
+      "專注",
+      "精細動作"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "靜態",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：提摩太後書 3:16｜2–3歲使用兩片拼圖；4–6歲增加片數。",
+    "materials": [
+      {
+        "name": "大型聖經故事拼圖",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "平坦桌面",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "展示完整圖案。",
+      "幼兒觀察拼圖片形狀。",
+      "旋轉並組合拼片，完成圖畫。"
+    ],
+    "safety_notes": "拼片須大且完整，避免小片與尖角；依年齡選擇難度。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-089",
+    "title_zh": "挪亞方舟大冒險",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_04"
+    ],
+    "themes": [
+      "信心與順服",
+      "保護",
+      "喜樂",
+      "多感官整合"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 6–9章｜2–3歲只做一個動作與配對；4–6歲完成兩至三步任務。",
+    "materials": [
+      {
+        "name": "大型動物圖卡",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "軟墊",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "開放式遊戲隧道",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "動物聲音音檔",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "播放一種動物聲音並展示圖片。",
+      "幼兒模仿動物走路或爬行。",
+      "自主通過開放式隧道。",
+      "在終點找到相對應的大型動物卡。"
+    ],
+    "safety_notes": "隧道兩端開放、通風且穩固；音量適中；避免排隊推擠。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-090",
+    "title_zh": "伊甸園探索任務",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_02"
+    ],
+    "themes": [
+      "創造與起源",
+      "奇妙創造",
+      "感恩",
+      "多感官整合"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 2:8–20｜2–3歲探索一種素材；4–6歲依兩種特徵分類。",
+    "materials": [
+      {
+        "name": "安全大型葉片",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "觀察盒",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "圖片卡",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "收集籃",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "教師篩選安全自然素材。",
+      "幼兒觀察顏色與形狀。",
+      "觸摸葉片紋路，選擇是否聞安全植物氣味。",
+      "依特徵分類並收集。"
+    ],
+    "safety_notes": "不採食植物、不碰不明昆蟲；確認植物安全與過敏；可只看不摸。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-091",
+    "title_zh": "耶穌平靜風浪",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_33"
+    ],
+    "themes": [
+      "耶穌的神蹟",
+      "平安",
+      "不懼怕",
+      "信靠",
+      "多感官整合"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：馬可福音 4:35–41｜2–3歲只觀察小水波；4–6歲可比較輕推與不推。",
+    "materials": [
+      {
+        "name": "淺水盆",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "大型塑膠船",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "風浪音檔",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "播放舒緩風浪音效。",
+      "幼兒觀察船在水面的位置。",
+      "用手指輕推水面形成小水波。",
+      "音效停止時觀察水面平靜。"
+    ],
+    "safety_notes": "水量極少且成人全程近距離監督；水不入口；音效不突然大聲；地面立即擦乾。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-092",
+    "title_zh": "大衛的讚美舞蹈",
+    "activity_type": "sensory",
+    "story_ids": [
+      "*"
+    ],
+    "themes": [
+      "敬拜",
+      "讚美",
+      "喜樂",
+      "多感官整合"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：撒母耳記下 6:14–15｜2–3歲坐姿揮動；4–6歲加入方向與節奏變化。",
+    "materials": [
+      {
+        "name": "音樂播放器",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "短款彩色舞動布巾",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "播放節奏舒緩的讚美音樂。",
+      "幼兒揮動短布巾並模仿教師動作。",
+      "音樂停止時把布巾放下並休息。"
+    ],
+    "safety_notes": "布巾須短且不可遮臉或纏頸；音量適中；空間保持寬敞。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-094",
+    "title_zh": "彩虹之約工作坊",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_04"
+    ],
+    "themes": [
+      "信實",
+      "神的應許",
+      "盼望",
+      "多感官整合"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 9:12–17｜2–3歲用兩種顏色自由排列；4–6歲依彩虹順序完成。",
+    "materials": [
+      {
+        "name": "幼兒適用黏土",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "彩虹圖片卡",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "大型塑膠模具",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "觀察彩虹圖片並辨認顏色。",
+      "幼兒搓揉不同顏色黏土。",
+      "把黏土搓成長條並依序排列。",
+      "分享作品。"
+    ],
+    "safety_notes": "確認黏土成分及過敏；不可食用；避免小型裝飾物。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-095",
+    "title_zh": "建造信心方舟",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_04"
+    ],
+    "themes": [
+      "信心與順服",
+      "合作",
+      "保護",
+      "多感官整合"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 6:13–22｜2–3歲搬放大型布料；4–6歲分工建構。",
+    "materials": [
+      {
+        "name": "大型紙箱",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型布料",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型軟積木",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "成人先確認紙箱無釘子、無尖角且兩端開放。",
+      "幼兒搬運輕質材料。",
+      "共同排列軟積木與布料，搭建方舟外觀。",
+      "在方舟旁分享合作過程。"
+    ],
+    "safety_notes": "紙箱不可封閉或套住幼兒；剪裁由成人完成；不讓幼兒站上結構。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-096",
+    "title_zh": "但以理的獅子坑",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_25"
+    ],
+    "themes": [
+      "智慧與忠心",
+      "禱告",
+      "保護",
+      "不懼怕",
+      "多感官整合"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：但以理書 6:1–28｜2–3歲直接找布偶；4–6歲加入路線任務。",
+    "materials": [
+      {
+        "name": "大型獅子布偶",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "短而開放的遊戲隧道",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "溫和獅子聲音音檔",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "講述但以理故事並展示獅子布偶。",
+      "播放適中音量的獅子聲音。",
+      "幼兒可選擇爬過隧道或繞行。",
+      "在終點找到獅子布偶並帶回。"
+    ],
+    "safety_notes": "隧道不可封閉；不以聲音驚嚇幼兒；提供繞行選項；成人全程看顧。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-097",
+    "title_zh": "好撒馬利亞人的愛",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_36"
+    ],
+    "themes": [
+      "耶穌的比喻",
+      "愛人如己",
+      "憐憫",
+      "同理心",
+      "多感官整合"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：路加福音 10:25–37｜2–3歲為娃娃蓋毯；4–6歲依故事順序完成照顧任務。",
+    "materials": [
+      {
+        "name": "大型布娃娃",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "軟墊",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "小布毯",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "地面路線標記",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "幼兒在指定區域找到布娃娃。",
+      "沿寬敞路線走到休息區。",
+      "用布毯輕輕覆蓋娃娃。",
+      "分享幫助他人的方式。"
+    ],
+    "safety_notes": "只包覆布娃娃，不緊束幼兒身體；不搬運真人；路線無障礙。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-098",
+    "title_zh": "神創造世界感官闖關",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_01"
+    ],
+    "themes": [
+      "創造與起源",
+      "奇妙創造",
+      "感恩",
+      "多感官整合"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 1:1–31｜2–3歲每次體驗一站且時間短；4–6歲可依順序完成多站任務。",
+    "materials": [
+      {
+        "name": "觸覺站：大型布料或黏土",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "聽覺站：自然聲音",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "視覺站：顏色卡",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "動作站：地面標記",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "教師先逐站檢查材料與安全。",
+      "幼兒依序體驗觸覺、聽覺、視覺及動作站。",
+      "每站以簡單任務完成後前往下一站。",
+      "最後共同完成創造主題圖卡。"
+    ],
+    "safety_notes": "各站需有成人看顧；避免同時提供大量刺激；材料依年齡分級；保留退出與安靜區。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-099",
+    "title_zh": "五餅二魚感官分享站",
+    "activity_type": "sensory",
+    "story_ids": [
+      "nt_35"
+    ],
+    "themes": [
+      "耶穌的神蹟",
+      "分享",
+      "慷慨",
+      "天父的供應",
+      "多感官整合"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 10,
+    "prep_difficulty": "中",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：約翰福音 6:1–14｜2–3歲以拿取與放入籃子為主；4–6歲可依故事數量與角色分配道具。",
+    "materials": [
+      {
+        "name": "大型布製麵包與魚",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "分享籃",
+        "quantity": "適量",
+        "advance_prep": true
+      },
+      {
+        "name": "顏色分類卡",
+        "quantity": "適量",
+        "advance_prep": true
+      }
+    ],
+    "steps": [
+      "展示大型布製食物道具並講述五餅二魚故事。",
+      "幼兒觀察、觸摸並辨認道具。",
+      "輪流把道具放入分享籃，再分送給不同位置的玩偶或圖片。",
+      "一起整理並分享『如何與人分享』。"
+    ],
+    "safety_notes": "只使用大型布製道具，不使用小型食物模型；不可真的分食道具；避免爭搶，成人引導輪流。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
+  },
+  {
+    "id": "SEN-100",
+    "title_zh": "創造日感官故事地圖",
+    "activity_type": "sensory",
+    "story_ids": [
+      "ot_01"
+    ],
+    "themes": [
+      "創造與起源",
+      "奇妙創造",
+      "秩序",
+      "多感官整合"
+    ],
+    "age_groups": [
+      "3-4",
+      "5-6"
+    ],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "經文連結：創世記 1:1–2:3｜2–3歲只配對兩種圖片；4–6歲可依創造故事順序完成多步驟任務。",
+    "materials": [
+      {
+        "name": "大型創造日圖片卡",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "自然聲音音檔",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "地面平面標記",
+        "quantity": "適量",
+        "advance_prep": false
+      },
+      {
+        "name": "大型布製動植物",
+        "quantity": "適量",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "依序展示光、天空、植物、動物等大型圖片卡。",
+      "播放相應自然聲音，邀請幼兒指出圖片。",
+      "幼兒沿地面標記走到指定圖片區。",
+      "把大型布製動植物放到對應區域，完成故事地圖。"
+    ],
+    "safety_notes": "音量適中；圖片及道具不可有小零件；地面標記止滑；活動路線保持暢通。 活動前確認幼兒健康、過敏、吞嚥能力及照顧者提供的注意事項。"
   }
 ]

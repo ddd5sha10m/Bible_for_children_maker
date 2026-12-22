@@ -5,8 +5,10 @@ from __future__ import annotations
 import json
 import sqlite3
 from datetime import datetime
+from pathlib import Path
 from typing import Optional
 
+from app.config import DATA_DIR
 from app.database.models import Activity, ActivityMaterial, ImageResult, Story, StoryScene
 
 
@@ -284,3 +286,92 @@ class ActivityRepository:
     def get_activity(self, activity_id: str) -> Optional[Activity]:
         row = self._conn.execute("SELECT * FROM activities WHERE id = ?", (activity_id,)).fetchone()
         return self._row_to_activity(row) if row else None
+
+    def upsert_activity(self, activity: Activity) -> None:
+        """Insert or update an activity and replace its material rows atomically."""
+        with self._conn:
+            self._conn.execute(
+                """
+                INSERT OR REPLACE INTO activities (
+                    id, title_zh, activity_type, story_ids, themes, age_groups,
+                    duration_minutes, min_kids, max_kids, prep_minutes,
+                    prep_difficulty, energy_level, parent_participation,
+                    solo_child_alternative, steps, safety_notes
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    activity.id,
+                    activity.title_zh,
+                    activity.activity_type,
+                    json.dumps(activity.story_ids, ensure_ascii=False),
+                    json.dumps(activity.themes, ensure_ascii=False),
+                    json.dumps(activity.age_groups, ensure_ascii=False),
+                    int(activity.duration_minutes),
+                    int(activity.min_kids),
+                    int(activity.max_kids),
+                    int(activity.prep_minutes),
+                    activity.prep_difficulty,
+                    activity.energy_level,
+                    activity.parent_participation,
+                    activity.solo_child_alternative,
+                    json.dumps(activity.steps, ensure_ascii=False),
+                    activity.safety_notes,
+                ),
+            )
+            self._conn.execute("DELETE FROM activity_materials WHERE activity_id = ?", (activity.id,))
+            for mat in activity.materials:
+                self._conn.execute(
+                    """
+                    INSERT INTO activity_materials (activity_id, name, quantity, advance_prep)
+                    VALUES (?, ?, ?, ?)
+                    """,
+                    (
+                        activity.id,
+                        mat.name,
+                        mat.quantity,
+                        1 if mat.advance_prep else 0,
+                    ),
+                )
+
+    def delete_activity(self, activity_id: str) -> bool:
+        """Delete an activity and its linked materials. Returns True if a row was deleted."""
+        with self._conn:
+            self._conn.execute("DELETE FROM activity_materials WHERE activity_id = ?", (activity_id,))
+            cur = self._conn.execute("DELETE FROM activities WHERE id = ?", (activity_id,))
+            return cur.rowcount > 0
+
+    def export_activities_to_json(self, output_path: Optional[Path] = None) -> Path:
+        """Write all activities from SQLite back to data/activities.json for persistent sync."""
+        target = output_path or (DATA_DIR / "activities.json")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        payload = [
+            {
+                "id": act.id,
+                "title_zh": act.title_zh,
+                "activity_type": act.activity_type,
+                "story_ids": act.story_ids,
+                "themes": act.themes,
+                "age_groups": act.age_groups,
+                "duration_minutes": act.duration_minutes,
+                "min_kids": act.min_kids,
+                "max_kids": act.max_kids,
+                "prep_minutes": act.prep_minutes,
+                "prep_difficulty": act.prep_difficulty,
+                "energy_level": act.energy_level,
+                "parent_participation": act.parent_participation,
+                "solo_child_alternative": act.solo_child_alternative,
+                "materials": [
+                    {
+                        "name": m.name,
+                        "quantity": m.quantity,
+                        "advance_prep": m.advance_prep,
+                    }
+                    for m in act.materials
+                ],
+                "steps": act.steps,
+                "safety_notes": act.safety_notes,
+            }
+            for act in self.list_activities()
+        ]
+        target.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        return target

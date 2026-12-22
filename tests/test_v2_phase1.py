@@ -32,18 +32,20 @@ class TestV2Phase1Foundation(unittest.TestCase):
             self.assertTrue(st.age_5_6_guide.strip(), f"{st.id} missing age_5_6_guide")
             self.assertTrue(st.teaching_notes.strip(), f"{st.id} missing teaching_notes")
 
-    def test_activity_library_covers_all_8_categories_and_materials(self) -> None:
+    def test_activity_library_covers_all_9_categories_and_materials(self) -> None:
         activities = self.activity_repo.list_activities()
-        self.assertGreaterEqual(len(activities), 30)
+        self.assertGreaterEqual(len(activities), 137)
         types_present = {a.activity_type for a in activities}
         self.assertEqual(types_present, set(ACTIVITY_TYPE_LABELS_ZH.keys()))
+        sensory_acts = [a for a in activities if a.activity_type == "sensory"]
+        self.assertEqual(len(sensory_acts), 85)
         for act in activities:
             self.assertTrue(act.steps, f"{act.id} missing steps")
             self.assertTrue(act.safety_notes.strip(), f"{act.id} missing safety_notes")
             self.assertTrue(act.solo_child_alternative.strip(), f"{act.id} missing solo_child_alternative")
 
     def test_recommendation_engine_respects_craft_and_story_match(self) -> None:
-        # David & Goliath with avoid craft -> should recommend 勇敢投球遊戲, NOT a craft
+        # David & Goliath with avoid craft -> should recommend a direct ot_22 match, NOT a craft
         rec_no_craft = self.rec_engine.recommend(
             LessonConditions(story_id="ot_22", prep_minutes=15, teacher_count=1, craft_pref="避免")
         )
@@ -52,7 +54,7 @@ class TestV2Phase1Foundation(unittest.TestCase):
         self.assertIsNotNone(rec_no_craft.backup_activity)
         assert rec_no_craft.primary_activity is not None
         self.assertNotEqual(rec_no_craft.primary_activity.activity_type, "craft")
-        self.assertEqual(rec_no_craft.primary_activity.id, "act_move_01")
+        self.assertIn("ot_22", rec_no_craft.primary_activity.story_ids)
         self.assertIsNotNone(rec_no_craft.parent_guide)
         assert rec_no_craft.parent_guide is not None
         self.assertEqual(rec_no_craft.parent_guide.estimated_minutes, "3–5 分鐘")
@@ -64,6 +66,14 @@ class TestV2Phase1Foundation(unittest.TestCase):
         assert rec_craft.primary_activity is not None
         self.assertEqual(rec_craft.primary_activity.activity_type, "craft")
         self.assertTrue(rec_craft.materials_summary)
+
+        # Sensory activity recommendation for 3-4 age profile
+        rec_sensory = self.rec_engine.recommend(
+            LessonConditions(story_id="ot_22", prep_minutes=15, teacher_count=1, age_profile="3-4較多", craft_pref="避免")
+        )
+        assert rec_sensory.primary_activity is not None
+        self.assertIn("ot_22", rec_sensory.primary_activity.story_ids)
+        self.assertIn(rec_sensory.primary_activity.activity_type, {"sensory", "movement", "story_interaction"})
 
 
 if __name__ == "__main__":
