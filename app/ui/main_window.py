@@ -18,6 +18,7 @@ from PySide6.QtWidgets import (
 )
 
 from app.config import ASSETS_DIR, DEFAULT_POLICY
+from app.connectors.church_scripture_stories import ChurchScriptureStoriesConnector
 from app.connectors.freebibleimages import FreeBibleimagesPreschoolConnector
 from app.connectors.openverse import OpenverseConnector
 from app.connectors.sweet_publishing import SweetPublishingConnector
@@ -52,6 +53,7 @@ class MainWindow(QMainWindow):
         self._search_engine = SearchEngine(
             connectors=[
                 FreeBibleimagesPreschoolConnector(),
+                ChurchScriptureStoriesConnector(),
                 SweetPublishingConnector(),
                 OpenverseConnector(),
                 WikimediaConnector(),

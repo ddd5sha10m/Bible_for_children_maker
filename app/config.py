@@ -24,10 +24,14 @@ def _resolve_writable_data_dir() -> Path:
 
 BASE_DIR = _resolve_base_dir()
 DATA_DIR = BASE_DIR / "data"
+CORE_DATA_DIR = DATA_DIR / "core"
+QUARTERS_DIR = DATA_DIR / "quarters"
+STAGING_DIR = DATA_DIR / "staging"
 ASSETS_DIR = BASE_DIR / "assets"
-STORIES_JSON_PATH = DATA_DIR / "stories.json"
-SCENES_JSON_PATH = DATA_DIR / "scenes.json"
-DUAL_TRACK_LESSONS_JSON_PATH = DATA_DIR / "dual_track_lessons.json"
+STORIES_JSON_PATH = CORE_DATA_DIR / "stories.json"
+SCENES_JSON_PATH = CORE_DATA_DIR / "scenes.json"
+ACTIVITIES_JSON_PATH = CORE_DATA_DIR / "activities.json"
+DUAL_TRACK_LESSONS_JSON_PATH = CORE_DATA_DIR / "dual_track_lessons.json"
 
 WRITABLE_DATA_DIR = _resolve_writable_data_dir()
 DEFAULT_DB_PATH = WRITABLE_DATA_DIR / "bible_story_finder.db"

@@ -25,6 +25,7 @@ if not (_PROJECT_ROOT / "app" / "connectors" / "freebibleimages.py").is_file():
     print("請確認複製或解壓縮到這台電腦時，整個 app/ 子資料夾（包含 connectors、core、database、services、ui）都有完整複製。")
     raise SystemExit(1)
 
+from app.connectors.church_scripture_stories import ChurchScriptureStoriesConnector
 from app.connectors.freebibleimages import FreeBibleimagesPreschoolConnector
 from app.connectors.openverse import OpenverseConnector
 from app.connectors.sweet_publishing import SweetPublishingConnector
@@ -113,6 +114,7 @@ def main(argv: list[str] | None = None) -> int:
             search_engine = SearchEngine(
                 connectors=[
                     FreeBibleimagesPreschoolConnector(),
+                    ChurchScriptureStoriesConnector(),
                     SweetPublishingConnector(),
                     OpenverseConnector(),
                     WikimediaConnector(),

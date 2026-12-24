@@ -1,4 +1,4 @@
-"""SQLite database initialization, safe migrations, and JSON seeding utilities (V1 + V2.0)."""
+"""SQLite database initialization, safe migrations, and JSON seeding utilities (V1 + V2.0 + Quarterly Packs)."""
 
 from __future__ import annotations
 
@@ -7,9 +7,13 @@ import sqlite3
 from pathlib import Path
 from typing import Optional
 
-from app.config import DATA_DIR, DEFAULT_DB_PATH, SCENES_JSON_PATH, STORIES_JSON_PATH
-
-ACTIVITIES_JSON_PATH = DATA_DIR / "activities.json"
+from app.config import (
+    ACTIVITIES_JSON_PATH,
+    DEFAULT_DB_PATH,
+    QUARTERS_DIR,
+    SCENES_JSON_PATH,
+    STORIES_JSON_PATH,
+)
 
 SCHEMA_SQL = """
 PRAGMA foreign_keys = ON;
@@ -29,7 +33,10 @@ CREATE TABLE IF NOT EXISTS stories (
     memory_verse_simple TEXT NOT NULL DEFAULT '',
     age_3_4_guide TEXT NOT NULL DEFAULT '',
     age_5_6_guide TEXT NOT NULL DEFAULT '',
-    teaching_notes TEXT NOT NULL DEFAULT ''
+    teaching_notes TEXT NOT NULL DEFAULT '',
+    status TEXT NOT NULL DEFAULT 'approved',
+    quarter_tag TEXT NOT NULL DEFAULT 'core',
+    source_pack TEXT NOT NULL DEFAULT 'core'
 );
 
 CREATE TABLE IF NOT EXISTS story_scenes (
@@ -74,6 +81,9 @@ CREATE TABLE IF NOT EXISTS images (
     license_status TEXT NOT NULL DEFAULT 'unverified',
     verified_at TEXT,
     is_downloadable INTEGER NOT NULL DEFAULT 0,
+    status TEXT NOT NULL DEFAULT 'approved',
+    quarter_tag TEXT NOT NULL DEFAULT 'core',
+    source_pack TEXT NOT NULL DEFAULT 'core',
     FOREIGN KEY (source_id) REFERENCES sources(id)
 );
 
@@ -132,7 +142,10 @@ CREATE TABLE IF NOT EXISTS activities (
     parent_participation TEXT NOT NULL DEFAULT '可選',
     solo_child_alternative TEXT NOT NULL DEFAULT '',
     steps TEXT NOT NULL DEFAULT '[]',            -- JSON array
-    safety_notes TEXT NOT NULL DEFAULT ''
+    safety_notes TEXT NOT NULL DEFAULT '',
+    status TEXT NOT NULL DEFAULT 'approved',
+    quarter_tag TEXT NOT NULL DEFAULT 'core',
+    source_pack TEXT NOT NULL DEFAULT 'core'
 );
 
 CREATE TABLE IF NOT EXISTS activity_materials (
@@ -209,6 +222,7 @@ CREATE TABLE IF NOT EXISTS lesson_sessions (
 
 DEFAULT_SOURCES = [
     ("freebibleimages", "FreeBibleimages 學齡前繪本", "https://www.freebibleimages.org", "https://www.freebibleimages.org/illustrations/", "active"),
+    ("church_scripture_stories", "經文故事兒童繪本（ChurchofJesusChrist.org）", "https://www.churchofjesuschrist.org/study/scriptures/scripture-stories?lang=yue", "https://www.churchofjesuschrist.org/study/manual/", "active"),
     ("sweet_publishing", "Sweet Publishing 兒童聖經繪本", "https://commons.wikimedia.org/wiki/Commons:Bible_Illustrations", "https://commons.wikimedia.org/w/api.php", "active"),
     ("openverse", "Openverse", "https://openverse.org", "https://api.openverse.org/v1/images/", "active"),
     ("wikimedia", "Wikimedia Commons", "https://commons.wikimedia.org", "https://commons.wikimedia.org/w/api.php", "active"),
@@ -255,9 +269,25 @@ class Database:
             ("age_3_4_guide", "TEXT NOT NULL DEFAULT ''"),
             ("age_5_6_guide", "TEXT NOT NULL DEFAULT ''"),
             ("teaching_notes", "TEXT NOT NULL DEFAULT ''"),
+            ("status", "TEXT NOT NULL DEFAULT 'approved'"),
+            ("quarter_tag", "TEXT NOT NULL DEFAULT 'core'"),
+            ("source_pack", "TEXT NOT NULL DEFAULT 'core'"),
         ]:
             if col_name not in story_cols:
                 self._conn.execute(f"ALTER TABLE stories ADD COLUMN {col_name} {col_def}")
+
+        for table_name in ("activities", "images"):
+            cols = {
+                row["name"]
+                for row in self._conn.execute(f"PRAGMA table_info({table_name})").fetchall()
+            }
+            for col_name, col_def in [
+                ("status", "TEXT NOT NULL DEFAULT 'approved'"),
+                ("quarter_tag", "TEXT NOT NULL DEFAULT 'core'"),
+                ("source_pack", "TEXT NOT NULL DEFAULT 'core'"),
+            ]:
+                if col_name not in cols:
+                    self._conn.execute(f"ALTER TABLE {table_name} ADD COLUMN {col_name} {col_def}")
 
     def initialize(self) -> None:
         """Create all V1 & V2 tables, apply safe column migrations, and seed default sources."""
@@ -278,11 +308,51 @@ class Database:
         scenes_path: Path = SCENES_JSON_PATH,
         replace_existing: bool = False,
         activities_path: Optional[Path] = ACTIVITIES_JSON_PATH,
+        quarters_dir: Optional[Path] = QUARTERS_DIR,
     ) -> tuple[int, int]:
-        """Load curated stories, scenes, and (if present) V2.0 activities JSON into SQLite."""
-        stories_data = json.loads(stories_path.read_text(encoding="utf-8"))
-        scenes_data = json.loads(scenes_path.read_text(encoding="utf-8"))
+        """Load core stories, scenes, activities, and enabled quarterly packs into SQLite."""
+        stories_count, scenes_count = self._seed_stories_and_scenes(
+            stories_path=stories_path,
+            scenes_path=scenes_path,
+            replace_existing=replace_existing,
+            default_status="approved",
+            quarter_tag="core",
+            source_pack="core",
+        )
 
+        if activities_path and activities_path.exists():
+            self.seed_activities(
+                activities_path,
+                replace_existing=replace_existing,
+                default_status="approved",
+                quarter_tag="core",
+                source_pack="core",
+            )
+
+        if quarters_dir and quarters_dir.exists():
+            self.seed_quarterly_packs(quarters_dir=quarters_dir, replace_existing=replace_existing)
+
+        return stories_count, scenes_count
+
+    def _seed_stories_and_scenes(
+        self,
+        stories_path: Optional[Path],
+        scenes_path: Optional[Path],
+        replace_existing: bool = False,
+        default_status: str = "approved",
+        quarter_tag: str = "core",
+        source_pack: str = "core",
+    ) -> tuple[int, int]:
+        stories_data = (
+            json.loads(stories_path.read_text(encoding="utf-8"))
+            if stories_path and stories_path.exists()
+            else []
+        )
+        scenes_data = (
+            json.loads(scenes_path.read_text(encoding="utf-8"))
+            if scenes_path and scenes_path.exists()
+            else []
+        )
         sql_mode = "INSERT OR REPLACE" if replace_existing else "INSERT OR IGNORE"
 
         with self._conn:
@@ -292,8 +362,9 @@ class Database:
                     {sql_mode} INTO stories (
                         id, testament, title_zh, title_en, aliases,
                         bible_reference, summary, keywords_en, category, is_active,
-                        core_message, memory_verse_simple, age_3_4_guide, age_5_6_guide, teaching_notes
-                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                        core_message, memory_verse_simple, age_3_4_guide, age_5_6_guide, teaching_notes,
+                        status, quarter_tag, source_pack
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                     """,
                     (
                         item["id"],
@@ -311,6 +382,9 @@ class Database:
                         item.get("age_3_4_guide", ""),
                         item.get("age_5_6_guide", ""),
                         item.get("teaching_notes", ""),
+                        item.get("status", default_status),
+                        item.get("quarter_tag", quarter_tag),
+                        item.get("source_pack", source_pack),
                     ),
                 )
 
@@ -335,17 +409,17 @@ class Database:
                     ),
                 )
 
-        if activities_path and activities_path.exists():
-            self.seed_activities(activities_path, replace_existing=replace_existing)
-
         return len(stories_data), len(scenes_data)
 
     def seed_activities(
         self,
         activities_path: Path = ACTIVITIES_JSON_PATH,
         replace_existing: bool = False,
+        default_status: str = "approved",
+        quarter_tag: str = "core",
+        source_pack: str = "core",
     ) -> int:
-        """Load curated V2.0 preschool activities and materials into SQLite."""
+        """Load preschool activities and materials JSON into SQLite."""
         if not activities_path.exists():
             return 0
         activities_data = json.loads(activities_path.read_text(encoding="utf-8"))
@@ -364,8 +438,9 @@ class Database:
                     {sql_mode} INTO activities (
                         id, title_zh, activity_type, story_ids, themes, age_groups,
                         duration_minutes, min_kids, max_kids, prep_minutes, prep_difficulty,
-                        energy_level, parent_participation, solo_child_alternative, steps, safety_notes
-                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                        energy_level, parent_participation, solo_child_alternative, steps, safety_notes,
+                        status, quarter_tag, source_pack
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                     """,
                     (
                         act["id"],
@@ -384,6 +459,9 @@ class Database:
                         act.get("solo_child_alternative", ""),
                         json.dumps(act.get("steps", []), ensure_ascii=False),
                         act.get("safety_notes", ""),
+                        act.get("status", default_status),
+                        act.get("quarter_tag", quarter_tag),
+                        act.get("source_pack", source_pack),
                     ),
                 )
                 if replace_existing or not exists_before:
@@ -404,6 +482,54 @@ class Database:
                             ),
                         )
         return len(activities_data)
+
+    def seed_quarterly_packs(
+        self,
+        quarters_dir: Path = QUARTERS_DIR,
+        replace_existing: bool = False,
+    ) -> dict[str, dict[str, int]]:
+        """Scan data/quarters/*/ and seed enabled quarterly packs (defaulting to draft status)."""
+        summary: dict[str, dict[str, int]] = {}
+        if not quarters_dir.exists():
+            return summary
+
+        for pack_dir in sorted(p for p in quarters_dir.iterdir() if p.is_dir()):
+            manifest_path = pack_dir / "manifest.json"
+            manifest: dict[str, object] = {}
+            if manifest_path.exists():
+                manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+                if manifest.get("enabled") is False:
+                    continue
+
+            quarter_tag = str(manifest.get("quarter_tag") or pack_dir.name)
+            default_status = str(manifest.get("default_status") or "draft")
+            source_pack = pack_dir.name
+
+            stories_file = pack_dir / "stories.json"
+            scenes_file = pack_dir / "scenes.json"
+            activities_file = pack_dir / "activities.json"
+
+            s_cnt, sc_cnt = self._seed_stories_and_scenes(
+                stories_path=stories_file if stories_file.exists() else None,
+                scenes_path=scenes_file if scenes_file.exists() else None,
+                replace_existing=replace_existing,
+                default_status=default_status,
+                quarter_tag=quarter_tag,
+                source_pack=source_pack,
+            )
+            a_cnt = (
+                self.seed_activities(
+                    activities_path=activities_file,
+                    replace_existing=replace_existing,
+                    default_status=default_status,
+                    quarter_tag=quarter_tag,
+                    source_pack=source_pack,
+                )
+                if activities_file.exists()
+                else 0
+            )
+            summary[quarter_tag] = {"stories": s_cnt, "scenes": sc_cnt, "activities": a_cnt}
+        return summary
 
     def close(self) -> None:
         self._conn.close()

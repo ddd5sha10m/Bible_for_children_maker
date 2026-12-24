@@ -25,6 +25,10 @@ class Story:
     age_3_4_guide: str = ""
     age_5_6_guide: str = ""
     teaching_notes: str = ""
+    # Content lifecycle & quarterly pack metadata
+    status: str = "approved"  # draft / approved / archived
+    quarter_tag: str = "core"
+    source_pack: str = "core"
 
 
 @dataclass
@@ -73,6 +77,9 @@ class ImageResult:
     verified_at: Optional[datetime] = None
     is_downloadable: bool = False
     relevance_score: float = 0.0
+    status: str = "approved"  # draft / approved / archived
+    quarter_tag: str = "core"
+    source_pack: str = "core"
 
 
 # --- V2.0 Module 3 & 4 Domain Models ---
@@ -104,6 +111,9 @@ class Activity:
     materials: list[ActivityMaterial] = field(default_factory=list)
     steps: list[str] = field(default_factory=list)
     safety_notes: str = ""
+    status: str = "approved"  # draft / approved / archived
+    quarter_tag: str = "core"
+    source_pack: str = "core"
 
 
 @dataclass
