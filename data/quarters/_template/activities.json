@@ -1,0 +1,32 @@
+[
+  {
+    "id": "act_YYYY_QX_01",
+    "title_zh": "範例季度活動（請替換）",
+    "activity_type": "sensory",
+    "story_ids": ["*"],
+    "themes": ["愛", "合作", "服事"],
+    "age_groups": ["3-4", "5-6"],
+    "duration_minutes": 12,
+    "min_kids": 2,
+    "max_kids": 15,
+    "prep_minutes": 5,
+    "prep_difficulty": "低",
+    "energy_level": "混合",
+    "parent_participation": "可選",
+    "solo_child_alternative": "單一孩童時由老師一對一陪伴完成。",
+    "materials": [
+      {
+        "name": "範例道具（如彩色絲巾或軟球）",
+        "quantity": "每人1份",
+        "advance_prep": false
+      }
+    ],
+    "steps": [
+      "角色開場：邀請孩子化身為幫忙耶穌的小幫手，說明今天要一起完成的趣味任務。",
+      "核心體驗與選擇權：讓孩子自己選擇喜歡的工具或路線完成主要遊戲動作。",
+      "即時回饋與慶祝：完成瞬間全班拍手擊掌，一起喊出對應今天主題的歡呼口訣！"
+    ],
+    "safety_notes": "全程由成人陪同，留意地面防滑與道具大小安全。",
+    "engagement_indicators": ["有故事與角色", "有選擇權", "即時回饋"]
+  }
+]

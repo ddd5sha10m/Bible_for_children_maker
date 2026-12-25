@@ -8,7 +8,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Optional
 
-from app.config import DATA_DIR
+from app.config import ACTIVITIES_JSON_PATH
 from app.database.models import Activity, ActivityMaterial, ImageResult, Story, StoryScene
 
 
@@ -36,6 +36,9 @@ class StoryRepository:
             age_3_4_guide=row["age_3_4_guide"] or "",
             age_5_6_guide=row["age_5_6_guide"] or "",
             teaching_notes=row["teaching_notes"] or "",
+            status=row["status"] if "status" in row.keys() and row["status"] else "approved",
+            quarter_tag=row["quarter_tag"] if "quarter_tag" in row.keys() and row["quarter_tag"] else "core",
+            source_pack=row["source_pack"] if "source_pack" in row.keys() and row["source_pack"] else "core",
         )
 
     @staticmethod
@@ -52,7 +55,14 @@ class StoryRepository:
             life_application=row["life_application"] or "",
         )
 
-    def list_stories(self, active_only: bool = True, testament: Optional[str] = None) -> list[Story]:
+    def list_stories(
+        self,
+        active_only: bool = True,
+        testament: Optional[str] = None,
+        include_drafts: bool = False,
+        status: Optional[str] = None,
+        quarter_tag: Optional[str] = None,
+    ) -> list[Story]:
         query = "SELECT * FROM stories WHERE 1=1"
         params: list[object] = []
         if active_only:
@@ -60,9 +70,25 @@ class StoryRepository:
         if testament:
             query += " AND testament = ?"
             params.append(testament)
+        if status:
+            query += " AND status = ?"
+            params.append(status)
+        elif not include_drafts:
+            query += " AND status = 'approved'"
+        if quarter_tag:
+            query += " AND quarter_tag = ?"
+            params.append(quarter_tag)
         query += " ORDER BY id ASC"
         rows = self._conn.execute(query, params).fetchall()
         return [self._row_to_story(r) for r in rows]
+
+    def set_story_status(self, story_id: str, status: str) -> bool:
+        with self._conn:
+            cur = self._conn.execute(
+                "UPDATE stories SET status = ? WHERE id = ?",
+                (status, story_id),
+            )
+            return cur.rowcount > 0
 
     def get_story(self, story_id: str) -> Optional[Story]:
         row = self._conn.execute("SELECT * FROM stories WHERE id = ?", (story_id,)).fetchone()
@@ -88,8 +114,9 @@ class StoryRepository:
                 INSERT OR REPLACE INTO stories (
                     id, testament, title_zh, title_en, aliases,
                     bible_reference, summary, keywords_en, category, is_active,
-                    core_message, memory_verse_simple, age_3_4_guide, age_5_6_guide, teaching_notes
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    core_message, memory_verse_simple, age_3_4_guide, age_5_6_guide, teaching_notes,
+                    status, quarter_tag, source_pack
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 """,
                 (
                     story.id,
@@ -107,6 +134,9 @@ class StoryRepository:
                     story.age_3_4_guide,
                     story.age_5_6_guide,
                     story.teaching_notes,
+                    story.status,
+                    story.quarter_tag,
+                    story.source_pack,
                 ),
             )
 
@@ -178,8 +208,9 @@ class ImageRepository:
                 INSERT OR REPLACE INTO images (
                     id, source_id, external_id, title, creator, preview_url,
                     download_url, source_page_url, license_code, license_url,
-                    width, height, style, license_status, verified_at, is_downloadable
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    width, height, style, license_status, verified_at, is_downloadable,
+                    status, quarter_tag, source_pack
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 """,
                 (
                     image.id,
@@ -198,8 +229,19 @@ class ImageRepository:
                     image.license_status,
                     verified_str,
                     1 if image.is_downloadable else 0,
+                    image.status,
+                    image.quarter_tag,
+                    image.source_pack,
                 ),
             )
+
+    def set_image_status(self, image_id: str, status: str) -> bool:
+        with self._conn:
+            cur = self._conn.execute(
+                "UPDATE images SET status = ? WHERE id = ?",
+                (status, image_id),
+            )
+            return cur.rowcount > 0
 
     def list_by_license_status(self, status: str, limit: int = 50) -> list[ImageResult]:
         rows = self._conn.execute(
@@ -227,6 +269,9 @@ class ImageRepository:
                     license_status=r["license_status"],
                     verified_at=verified_at,
                     is_downloadable=bool(r["is_downloadable"]),
+                    status=r["status"] if "status" in r.keys() and r["status"] else "approved",
+                    quarter_tag=r["quarter_tag"] if "quarter_tag" in r.keys() and r["quarter_tag"] else "core",
+                    source_pack=r["source_pack"] if "source_pack" in r.keys() and r["source_pack"] else "core",
                 )
             )
         return results
@@ -271,17 +316,54 @@ class ActivityRepository:
             materials=self._get_materials(row["id"]),
             steps=json.loads(row["steps"] or "[]"),
             safety_notes=row["safety_notes"] or "",
+            status=row["status"] if "status" in row.keys() and row["status"] else "approved",
+            quarter_tag=row["quarter_tag"] if "quarter_tag" in row.keys() and row["quarter_tag"] else "core",
+            source_pack=row["source_pack"] if "source_pack" in row.keys() and row["source_pack"] else "core",
         )
 
-    def list_activities(self, activity_type: Optional[str] = None) -> list[Activity]:
+    def list_activities(
+        self,
+        activity_type: Optional[str] = None,
+        include_drafts: bool = False,
+        status: Optional[str] = None,
+        quarter_tag: Optional[str] = None,
+    ) -> list[Activity]:
+        query = "SELECT * FROM activities WHERE 1=1"
+        params: list[object] = []
         if activity_type:
-            rows = self._conn.execute(
-                "SELECT * FROM activities WHERE activity_type = ? ORDER BY id ASC",
-                (activity_type,),
-            ).fetchall()
-        else:
-            rows = self._conn.execute("SELECT * FROM activities ORDER BY id ASC").fetchall()
+            query += " AND activity_type = ?"
+            params.append(activity_type)
+        if status:
+            query += " AND status = ?"
+            params.append(status)
+        elif not include_drafts:
+            query += " AND status = 'approved'"
+        if quarter_tag:
+            query += " AND quarter_tag = ?"
+            params.append(quarter_tag)
+        query += " ORDER BY id ASC"
+        rows = self._conn.execute(query, params).fetchall()
         return [self._row_to_activity(r) for r in rows]
+
+    def set_activity_status(self, activity_id: str, status: str) -> bool:
+        with self._conn:
+            cur = self._conn.execute(
+                "UPDATE activities SET status = ? WHERE id = ?",
+                (status, activity_id),
+            )
+            return cur.rowcount > 0
+
+    def approve_quarter_pack(self, quarter_tag: str) -> dict[str, int]:
+        """Promote all draft stories, activities, and images in a quarter pack to approved."""
+        counts: dict[str, int] = {}
+        with self._conn:
+            for table in ("stories", "activities", "images"):
+                cur = self._conn.execute(
+                    f"UPDATE {table} SET status = 'approved' WHERE quarter_tag = ? AND status = 'draft'",
+                    (quarter_tag,),
+                )
+                counts[table] = cur.rowcount
+        return counts
 
     def get_activity(self, activity_id: str) -> Optional[Activity]:
         row = self._conn.execute("SELECT * FROM activities WHERE id = ?", (activity_id,)).fetchone()
@@ -296,8 +378,9 @@ class ActivityRepository:
                     id, title_zh, activity_type, story_ids, themes, age_groups,
                     duration_minutes, min_kids, max_kids, prep_minutes,
                     prep_difficulty, energy_level, parent_participation,
-                    solo_child_alternative, steps, safety_notes
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    solo_child_alternative, steps, safety_notes,
+                    status, quarter_tag, source_pack
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 """,
                 (
                     activity.id,
@@ -316,6 +399,9 @@ class ActivityRepository:
                     activity.solo_child_alternative,
                     json.dumps(activity.steps, ensure_ascii=False),
                     activity.safety_notes,
+                    activity.status,
+                    activity.quarter_tag,
+                    activity.source_pack,
                 ),
             )
             self._conn.execute("DELETE FROM activity_materials WHERE activity_id = ?", (activity.id,))
@@ -340,10 +426,21 @@ class ActivityRepository:
             cur = self._conn.execute("DELETE FROM activities WHERE id = ?", (activity_id,))
             return cur.rowcount > 0
 
-    def export_activities_to_json(self, output_path: Optional[Path] = None) -> Path:
-        """Write all activities from SQLite back to data/activities.json for persistent sync."""
-        target = output_path or (DATA_DIR / "activities.json")
+    def export_activities_to_json(
+        self,
+        output_path: Optional[Path] = None,
+        include_drafts: bool = True,
+        quarter_tag: Optional[str] = None,
+    ) -> Path:
+        """Write activities from SQLite back to JSON (defaults to data/core/activities.json)."""
+        target = output_path or ACTIVITIES_JSON_PATH
         target.parent.mkdir(parents=True, exist_ok=True)
+        # When exporting to the default core file, only write core activities so quarterly packs stay separate.
+        effective_quarter = quarter_tag if output_path is not None else (quarter_tag or "core")
+        acts = self.list_activities(
+            include_drafts=include_drafts,
+            quarter_tag=effective_quarter if output_path is None or quarter_tag is not None else None,
+        )
         payload = [
             {
                 "id": act.id,
@@ -370,8 +467,11 @@ class ActivityRepository:
                 ],
                 "steps": act.steps,
                 "safety_notes": act.safety_notes,
+                "status": act.status,
+                "quarter_tag": act.quarter_tag,
+                "source_pack": act.source_pack,
             }
-            for act in self.list_activities()
+            for act in acts
         ]
         target.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
         return target

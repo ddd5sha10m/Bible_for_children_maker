@@ -1,0 +1,19 @@
+[
+  {
+    "id": "q_YYYY_QX_story_01",
+    "testament": "NT",
+    "title_zh": "範例故事名稱（請替換）",
+    "title_en": "Sample Story Title",
+    "aliases": ["別名一", "別名二"],
+    "bible_reference": "羅馬書 12:1–21",
+    "summary": "用 1–2 句淺白中文說明本週故事或經文核心。",
+    "keywords_en": ["bible story", "jesus love"],
+    "category": "門徒與教會",
+    "is_active": true,
+    "core_message": "一句話讓孩子記住的核心信仰真理。",
+    "memory_verse_simple": "適合幼兒唸讀的簡短金句。",
+    "age_3_4_guide": "3–4 歲簡短動作與感官引導建議。",
+    "age_5_6_guide": "5–6 歲對話提問與生活應用建議。",
+    "teaching_notes": "給老師的備課提醒或神學注意事項。"
+  }
+]

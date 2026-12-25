@@ -37,6 +37,11 @@ from app.ui.lesson_page import NoWheelComboBox
 PREP_DIFF_OPTIONS = ["低", "中", "高"]
 ENERGY_OPTIONS = ["靜態", "動態", "混合"]
 PARENT_PARTICIPATION_OPTIONS = ["不需要", "可選", "建議"]
+STATUS_LABELS_ZH = {
+    "approved": "已發布",
+    "draft": "草稿",
+    "archived": "已封存",
+}
 
 
 def _materials_to_text(materials: list[ActivityMaterial]) -> str:
@@ -132,6 +137,13 @@ class ActivitiesPage(QWidget):
         filter_row.addWidget(self.new_btn)
         l_layout.addLayout(filter_row)
 
+        self.status_filter_combo = NoWheelComboBox()
+        self.status_filter_combo.addItem("全部狀態（含草稿）", None)
+        for key, label in STATUS_LABELS_ZH.items():
+            self.status_filter_combo.addItem(label, key)
+        self.status_filter_combo.currentIndexChanged.connect(self._apply_filter)
+        l_layout.addWidget(self.status_filter_combo)
+
         self.count_label = QLabel("共 0 筆活動")
         self.count_label.setObjectName("SubtitleLabel")
         l_layout.addWidget(self.count_label)
@@ -174,6 +186,21 @@ class ActivitiesPage(QWidget):
         for key, label in ACTIVITY_TYPE_LABELS_ZH.items():
             self.type_combo.addItem(label, key)
         form.addRow("活動類型：", self.type_combo)
+
+        status_row = QHBoxLayout()
+        self.status_combo = NoWheelComboBox()
+        for key, label in STATUS_LABELS_ZH.items():
+            self.status_combo.addItem(label, key)
+        self.quarter_edit = QLineEdit()
+        self.quarter_edit.setPlaceholderText("例如：core 或 2027_Q1")
+        self.quarter_edit.setMaximumWidth(160)
+        status_row.addWidget(QLabel("狀態："))
+        status_row.addWidget(self.status_combo)
+        status_row.addSpacing(16)
+        status_row.addWidget(QLabel("所屬季度／核心："))
+        status_row.addWidget(self.quarter_edit)
+        status_row.addStretch(1)
+        form.addRow("發布管理：", status_row)
 
         # Time row
         time_row = QHBoxLayout()
@@ -286,6 +313,11 @@ class ActivitiesPage(QWidget):
         self.revert_btn.setMinimumHeight(40)
         self.revert_btn.clicked.connect(self._on_revert_changes)
 
+        self.approve_btn = QPushButton("核准發布")
+        self.approve_btn.setProperty("secondary", True)
+        self.approve_btn.setMinimumHeight(40)
+        self.approve_btn.clicked.connect(self._on_approve_activity)
+
         self.save_btn = QPushButton("儲存並套用")
         self.save_btn.setMinimumHeight(40)
         self.save_btn.clicked.connect(self._on_save_activity)
@@ -293,21 +325,25 @@ class ActivitiesPage(QWidget):
         b_row.addWidget(self.delete_btn)
         b_row.addWidget(self.revert_btn)
         b_row.addStretch(1)
+        b_row.addWidget(self.approve_btn)
         b_row.addWidget(self.save_btn)
         outer.addWidget(bottom_bar)
 
     def refresh_list(self, select_id: Optional[str] = None) -> None:
-        self._all_activities = self._activity_repo.list_activities()
+        self._all_activities = self._activity_repo.list_activities(include_drafts=True)
         self._apply_filter(select_id=select_id)
 
     def _apply_filter(self, _value: object = None, select_id: Optional[str] = None) -> None:
         target_id = select_id if select_id is not None else self._current_activity_id
         keyword = self.search_edit.text().strip().lower()
         selected_type = self.type_filter_combo.currentData()
+        selected_status = self.status_filter_combo.currentData()
 
         filtered: list[Activity] = []
         for act in self._all_activities:
             if selected_type and act.activity_type != selected_type:
+                continue
+            if selected_status and act.status != selected_status:
                 continue
             if keyword:
                 haystack = " ".join(
@@ -315,6 +351,8 @@ class ActivitiesPage(QWidget):
                         act.id,
                         act.title_zh,
                         ACTIVITY_TYPE_LABELS_ZH.get(act.activity_type, act.activity_type),
+                        STATUS_LABELS_ZH.get(act.status, act.status),
+                        act.quarter_tag,
                         " ".join(act.themes),
                         " ".join(m.name for m in act.materials),
                         " ".join(act.steps),
@@ -329,7 +367,8 @@ class ActivitiesPage(QWidget):
         selected_row = -1
         for idx, act in enumerate(filtered):
             type_zh = ACTIVITY_TYPE_LABELS_ZH.get(act.activity_type, act.activity_type)
-            item = QListWidgetItem(f"[{type_zh}] {act.title_zh}")
+            status_prefix = f"[{STATUS_LABELS_ZH.get(act.status, act.status)}] " if act.status != "approved" else ""
+            item = QListWidgetItem(f"{status_prefix}[{type_zh}] {act.title_zh}")
             item.setData(Qt.ItemDataRole.UserRole, act.id)
             self.activity_list.addItem(item)
             if target_id and act.id == target_id:
@@ -357,16 +396,21 @@ class ActivitiesPage(QWidget):
         self.steps_edit.clear()
         self.safety_edit.clear()
         self.delete_btn.setEnabled(False)
+        self.approve_btn.setEnabled(False)
 
     def _load_activity_into_form(self, act: Activity) -> None:
         self._is_new_mode = False
         self._current_activity_id = act.id
-        self.mode_badge.setText(f"編輯活動｜{act.title_zh}")
+        status_zh = STATUS_LABELS_ZH.get(act.status, act.status)
+        self.mode_badge.setText(f"編輯活動｜{act.title_zh}（{status_zh}／{act.quarter_tag}）")
         self.id_edit.setText(act.id)
         self.title_edit.setText(act.title_zh)
 
         type_idx = self.type_combo.findData(act.activity_type)
         self.type_combo.setCurrentIndex(type_idx if type_idx >= 0 else 0)
+        status_idx = self.status_combo.findData(act.status)
+        self.status_combo.setCurrentIndex(status_idx if status_idx >= 0 else 0)
+        self.quarter_edit.setText(act.quarter_tag or "core")
 
         self.duration_spin.setValue(max(1, act.duration_minutes))
         self.prep_spin.setValue(max(0, act.prep_minutes))
@@ -389,6 +433,7 @@ class ActivitiesPage(QWidget):
         self.steps_edit.setPlainText("\n".join(act.steps))
         self.safety_edit.setPlainText(act.safety_notes)
         self.delete_btn.setEnabled(True)
+        self.approve_btn.setEnabled(act.status != "approved")
 
     def _on_list_selection_changed(
         self,
@@ -414,6 +459,10 @@ class ActivitiesPage(QWidget):
         self.id_edit.setText(new_id)
         self.title_edit.clear()
         self.type_combo.setCurrentIndex(0)
+        draft_idx = self.status_combo.findData("draft")
+        self.status_combo.setCurrentIndex(draft_idx if draft_idx >= 0 else 0)
+        self.quarter_edit.setText("core")
+        self.approve_btn.setEnabled(False)
         self.duration_spin.setValue(10)
         self.prep_spin.setValue(5)
         self.prep_diff_combo.setCurrentText("低")
@@ -491,7 +540,18 @@ class ActivitiesPage(QWidget):
             materials=materials,
             steps=steps,
             safety_notes=self.safety_edit.toPlainText().strip(),
+            status=str(self.status_combo.currentData() or "approved"),
+            quarter_tag=self.quarter_edit.text().strip() or "core",
+            source_pack=self.quarter_edit.text().strip() or "core",
         )
+
+    def _on_approve_activity(self) -> None:
+        if self._is_new_mode or not self._current_activity_id:
+            return
+        approved_idx = self.status_combo.findData("approved")
+        if approved_idx >= 0:
+            self.status_combo.setCurrentIndex(approved_idx)
+        self._on_save_activity()
 
     def _on_save_activity(self) -> None:
         activity = self._build_activity_from_form()
@@ -511,12 +571,13 @@ class ActivitiesPage(QWidget):
         self.activities_updated.emit()
 
         action_word = "新增" if was_new else "更新"
+        status_zh = STATUS_LABELS_ZH.get(activity.status, activity.status)
         QMessageBox.information(
             self,
             "已儲存並套用",
-            f"已{action_word}活動《{activity.title_zh}》！\n"
+            f"已{action_word}活動《{activity.title_zh}》（狀態：{status_zh}）！\n"
             f"• 程式資料庫與「教案產生器與匯出」選單已即時更新\n"
-            f"• 活動資料檔已同步：{json_path.name}",
+            f"• 核心活動檔已同步：{json_path.name}",
         )
 
     def _on_delete_activity(self) -> None:

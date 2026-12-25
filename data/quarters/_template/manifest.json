@@ -1,0 +1,8 @@
+{
+  "quarter_tag": "YYYY_QX",
+  "title": "YYYY QX 季度教材標題（例如：2027 Q2 使徒行傳）",
+  "date_range": "YYYY-MM-DD ~ YYYY-MM-DD",
+  "enabled": false,
+  "default_status": "draft",
+  "notes": "複製此 _template 資料夾並重新命名為新季度（如 2027_Q2），填入內容後將 enabled 改為 true。新資料預設以 draft（草稿）匯入，經老師審核核准發布後才會出現在正式教案產生器中。"
+}

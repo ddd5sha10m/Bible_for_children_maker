@@ -18,26 +18,27 @@
 
 ## 二、核心功能與內建資源說明
 
-專案目前內建 **50 篇精選聖經故事、203 個分鏡情節、52 個短時程幼兒活動與 50 篇（共 100 份）雙軌數位教案**，並通過 30 項自動化單元測試驗證。
+專案目前內建 **50 篇精選聖經故事、203 個分鏡情節、137 個互動升級版幼兒活動（涵蓋 9 大活動類型，全數具備 8 項兒童參與指標中至少 3 項）與 50 篇（共 100 份）雙軌數位教案**，並通過 38 項自動化單元測試驗證。
 
 ### 1. 聖經故事與主題庫（導覽列：`1. 找故事與插畫`）
 - **50 篇核心故事**：涵蓋舊約 25 篇、新約 25 篇，每篇均包含聖經出處、簡化核心信息、記憶句、分齡引導、神學教學注意事項與細分情節（共 203 個場景）。
 - **直覺中文搜尋與多故事主題瀏覽**：支援故事名、俗稱別名（如「耶穌變出食物」）或教學主題（如「勇敢」「分享」「饒恕」）搜尋；點選主題可一次列出對應的多篇故事，方便課程統籌規劃系列主題。
 
-### 2. 兒童繪本開源插畫搜尋、收藏與下載
-- **四大合法素材來源**：整合 **FreeBibleimages**（完整對應 50/50 篇兒童繪本故事組）、**Sweet Publishing**（CC BY-SA 3.0）、**Openverse**（限定插畫類別）與 **Wikimedia Commons**（`Openclipart` 維持停用）。
+### 2. 兒童繪本插畫搜尋、收藏與下載
+- **五大合法／外連預覽素材來源**：整合 **FreeBibleimages**（完整對應 50/50 篇兒童繪本故事組）、**耶穌基督後期聖徒教會《經文故事》繪本（粵語版，外連預覽模式）**、**Sweet Publishing**（CC BY-SA 3.0）、**Openverse**（限定插畫類別）與 **Wikimedia Commons**（`Openclipart` 維持停用）。
 - **彈性取得與合規紀錄**：
   - 支援直接下載的圖片可單張下載或批次打包成 ZIP，並自動附帶 `LICENSES.txt` 與 `README.txt` 授權紀錄。
-  - 需至原網站下載的繪本組（如 FreeBibleimages）以「外連預覽卡片」呈現，提供一鍵開啟原網址，讓老師自由前往複製或下載。
+  - 需遵守原網站版權條款或至原網站瀏覽的繪本組（FreeBibleimages、經文故事繪本）一律以「外連預覽卡片」呈現，不提供直接批次下載，改由老師一鍵開啟原網址瀏覽使用。
 - **一鍵加入教案與本機收藏（`我的收藏`）**：可直接點「＋加入教案」放進教學簡報，或存入本機 SQLite 收藏庫供日後重複使用。
 
-### 3. 雙軌數位教案產生器（導覽列：`2. 教案產生器與匯出`）
+### 3. 雙軌數位教案產生器與活動管理（導覽列：`2. 教案產生器與匯出`、`3. 活動管理與編輯`）
 - **年齡比例自動對應課程**：於步驟 1 點選「年齡比例」即可即時切換整份教案內容與 PDF 版面：
   - `幼稚園組（3–6歲混齡）`／`幼稚園組（3–4歲較多）`／`幼稚園組（5–6歲較多）` → 幼稚園感官遊戲與自制力彈性教案。
   - `國小組（7–12歲）` → 國小核心素養、閱讀理解與生活化自然／社會小發現教案。
   - `幼小混齡（幼稚園＋國小）` → 大小共好雙軌教案。
 - **防誤觸操作與內建敬拜歌單**：所有下拉選單均停用滑鼠滾輪誤觸（必須點擊才展開），並內建「🎵 開啟兒童跳舞敬拜歌單（YouTube）」一鍵開啟鈕。
-- **52 個短時程活動庫與即時並排預覽**：涵蓋 8 大活動類型（含 10 個感覺統合／職能治療遊戲與 10 個室內團體遊戲，均為 8–15 分鐘），系統依備課時間、教師人數與動靜偏好推薦暖身詩歌、主要活動與備用活動；切換選單時即時並排顯示完整玩法、材料與安全提醒。
+- **137 個短時程互動活動庫與即時並排預覽**：涵蓋 9 大活動類型（含 85 個感統探索活動與 52 個主日學敬拜／肢體／故事互動／繪本／角色扮演／手作／親子／討論活動，均為 8–15 分鐘）；所有活動皆依 **8 項幼兒參與指標**（即時回饋、可預測中帶有驚喜、身體參與、有選擇權、有故事與角色、成功率適中、社交互動、正向情緒與安全感）升級設計。系統依備課時間、教師人數與動靜偏好推薦暖身、主要與備用活動，切換選單時即時並排顯示完整玩法、材料與安全提醒。
+- **草稿／已發布審核與活動管理（`3. 活動管理與編輯`）**：支援依分類、關鍵字與狀態（全部／已發布／草稿／已封存）篩選，新增、修改、刪除活動並即時同步寫回核心 JSON，亦可單筆「核准發布」季度草稿。
 - **歷史教案累積**：支援將教案「儲存教案草稿」至本機 SQLite 資料庫，並可隨時「開啟舊教案」或「複製」改編。
 
 ### 4. 一鍵雙 PDF 匯出（PySide6 原生 HTML 轉 PDF）
@@ -74,8 +75,14 @@
 ## 四、macOS 開發與維護指令
 
 ```bash
-# 執行全部 30 項單元測試
+# 執行全部 38 項單元測試
 python3 -m unittest discover -s tests -v
+
+# 季度資料擴充 CLI（建立 → 驗證 → 草稿匯入 → 備份並核准發布）
+python3 scripts/quarter_pack_tool.py init 2027_Q2 --title "2027 Q2 使徒行傳" --dates "2027-04-04 ~ 2027-06-27"
+python3 scripts/quarter_pack_tool.py validate 2027_Q2
+python3 scripts/quarter_pack_tool.py import 2027_Q2
+python3 scripts/quarter_pack_tool.py approve 2027_Q2
 
 # 重新產出 50 篇雙軌數位教案（HTML + Markdown）
 python3 scripts/generate_dual_track_lessons.py
@@ -103,28 +110,96 @@ Bible_for_children_maker/
 ├── README.md                         # 完整專案功能與架構說明（本檔）
 ├── app/
 │   ├── config.py                     # 路徑與授權策略設定（相容 PyInstaller）
-│   ├── ui/                           # 桌面介面（主視窗、首頁、搜尋、結果、預覽、教案頁、收藏、管理者、背景執行緒）
+│   ├── ui/                           # 桌面介面（主視窗、首頁、搜尋、結果、預覽、教案頁、活動管理、收藏、管理者）
 │   ├── core/                         # 故事引擎、搜尋引擎、授權引擎、活動推薦、雙軌教案組裝、PDF 匯出
-│   ├── connectors/                   # FreeBibleimages、Sweet Publishing、Openverse、Wikimedia、Openclipart
+│   ├── connectors/                   # FreeBibleimages、經文故事繪本、Sweet Publishing、Openverse、Wikimedia
 │   ├── services/                     # 單張／ZIP 下載（含 LICENSES.txt）、收藏、本機快取
-│   └── database/                     # 原生 sqlite3 資料庫遷移、資料模型與存取層
+│   └── database/                     # 原生 sqlite3 資料庫遷移、草稿／發布狀態模型與存取層
 ├── data/
-│   ├── stories.json                  # 50 篇聖經故事（舊約 25＋新約 25）
-│   ├── scenes.json                   # 203 個分鏡情節（含金句、教學重點、生活應用）
-│   ├── activities.json               # 52 個短時程幼兒活動（含感統與室內團康）
-│   ├── dual_track_lessons.json       # 50 篇幼稚園×國小雙軌數位教案（含敬拜歌單連結）
+│   ├── core/                         # 【常駐核心資料】穩定不動的基礎教案庫（預設 approved）
+│   │   ├── stories.json              # 50 篇核心聖經故事（舊約 25＋新約 25）
+│   │   ├── scenes.json               # 203 個分鏡情節（含金句、教學重點、生活應用）
+│   │   ├── activities.json           # 137 個互動升級版幼兒活動（9 大類型，全含 8 項參與指標）
+│   │   ├── dual_track_lessons.json   # 50 篇幼稚園×國小雙軌數位教案
+│   │   └── preschool_sensory_lesson_database_100_zh-TW.json  # 幼兒感統教案主資料庫（v1.3.0）
+│   ├── quarters/                     # 【季度教材包】每季獨立資料夾，預設以 draft 匯入
+│   │   ├── _template/                # 標準空白範本（供 quarter_pack_tool.py init 複製）
+│   │   └── 2027_Q1/                  # 2027 第一季教材包範例（manifest.json + curriculum.json）
+│   ├── staging/                      # 【外部抓取暫存區】爬蟲／人工審查暫存，不自動載入
+│   ├── backups/                      # 核准發布前自動產生的 SQLite 備份（已加入 .gitignore）
 │   └── bible_story_finder.db         # 本機 SQLite 資料庫
-├── docs/
-│   ├── TEACHER_INTRO_GUIDE.md        # 給教會老師的淺白精簡介紹與共創回饋指南
-│   ├── DUAL_TRACK_LESSONS_50.html    # 離線互動 50 篇雙軌數位教案手冊
-│   ├── DUAL_TRACK_LESSONS_50.md      # 50 篇雙軌數位教案 Markdown 版
-│   ├── CHURCH_LAMINATION_GUIDE.html  # 教會列印護貝版工具書（含關聯圖與活動詳述）
-│   ├── CHURCH_LAMINATION_GUIDE.md    # 教會列印護貝版 Markdown 檔
-│   ├── MVP_SPEC.md                   # MVP 規格書摘要
-│   ├── USER_ACCEPTANCE_TEST.md       # Windows 部署與驗收指南
-│   ├── sprint2_verification_report.md
-│   └── sprint3_license_audit_30.md
-├── scripts/                          # 手冊產出、圖庫檢測與授權抽查腳本
+├── docs/                             # 離線互動教案手冊、列印護貝工具書與規格文件
+├── scripts/
+│   ├── quarter_pack_tool.py          # 每季資料擴充 CLI（init / validate / import / approve）
+│   ├── generate_dual_track_lessons.py
+│   └── generate_church_guide.py
 ├── assets/                           # 介面樣式（main.qss）與圖示資源
-└── tests/                            # 6 支測試套件，共 30 項單元測試
+└── tests/                            # 7 支測試套件，共 38 項單元測試
+```
+
+---
+
+## 六、每季資料擴充與維護指南（給後續維護者）
+
+為了讓教會每季依總會新教材安全更新內容、且**在確認發布前完全不影響既有正式教案**，本專案採用「**常駐核心（`data/core/`）＋季度教材包（`data/quarters/`）＋草稿審核狀態（`draft` / `approved` / `archived`）**」三層架構。
+
+### 1. 資料分層原則（不要直接覆蓋核心檔）
+- **`data/core/`（常駐核心）**：存放通用 50 篇聖經故事與 137 個經典活動，啟動時預設為 `approved`（已發布）。非全年度通用修正，請勿直接改動這裡。
+- **`data/quarters/<YYYY_QN>/`（季度教材包）**：每一季建立一個獨立資料夾（如 `2027_Q2/`）。所有季度內容預設為 `draft`（草稿），匯入 SQLite 後**不會出現在一般老師的搜尋結果或教案推薦中**，直到統籌者核准發布。
+- **`data/staging/`（暫存區）**：未來若從外部網站抓取新圖片、影片或文字草稿，先放此處人工確認版權與內容，整理完再放進對應季度包。
+
+### 2. 每季新增教材的標準 5 步驟
+
+#### 步驟 1：建立新季度資料夾（自動複製範本）
+```bash
+python3 scripts/quarter_pack_tool.py init 2027_Q2 \
+  --title "2027 Q2 使徒行傳" \
+  --dates "2027-04-04 ~ 2027-06-27"
+```
+此指令會從 `data/quarters/_template/` 複製出 `manifest.json`、`stories.json`、`scenes.json` 與 `activities.json`，並自動設定 `default_status: "draft"`。
+
+#### 步驟 2：填入本季故事、分鏡或活動資料
+依實際需要編輯對應檔案（若本季只需新增活動，其他檔案維持空陣列 `[]` 即可）：
+- **ID 命名建議加上季度前綴**，避免與核心庫重複：
+  - 故事：`q27q2_st_01` / 分鏡：`q27q2_sc_01` / 活動：`q27q2_act_01`
+- **活動欄位規範**：
+  - `activity_type` 必須為以下 9 種之一：`worship`、`movement`、`story_interaction`、`picture_book`、`role_play`、`craft`、`parent_child`、`discussion`、`sensory`。
+  - `duration_minutes` 建議介於 `8`–`15` 分鐘，且必須填寫 `steps` 與 `safety_notes`。
+  - `engagement_indicators` 建議從以下 8 項兒童參與指標中挑選至少 **3 項**並在步驟中具體呈現：`即時回饋`、`可預測中帶有驚喜`、`身體參與`、`有選擇權`、`有故事與角色`、`成功率適中`、`社交互動`、`正向情緒與安全感`。
+
+#### 步驟 3：執行自動格式與關聯驗證
+```bash
+python3 scripts/quarter_pack_tool.py validate 2027_Q2
+```
+工具會自動檢查：JSON 語法、ID 是否與核心庫重複、`story_id` 參照是否有效、`activity_type` 是否合法、活動時長與安全提醒是否齊備，以及互動指標是否符合規範。
+
+#### 步驟 4：以「草稿」狀態匯入 SQLite 並在桌面程式預覽
+```bash
+python3 scripts/quarter_pack_tool.py import 2027_Q2
+# 若修改 JSON 後想重新覆寫同季草稿，可加 --replace
+python3 scripts/quarter_pack_tool.py import 2027_Q2 --replace
+```
+匯入後開啟桌面程式 → 進入 **`3. 活動管理與編輯`** → 將上方狀態篩選切為 **`草稿`**，即可逐筆檢查玩法、調整內容，確認無誤前不會干擾現有老師備課。
+
+#### 步驟 5：確認無誤後核准發布（自動先備份資料庫）
+- **單筆發布**：在桌面程式 `3. 活動管理與編輯` 點選該活動 → 按 **`核准發布`**。
+- **整季批次發布（推薦）**：
+```bash
+python3 scripts/quarter_pack_tool.py approve 2027_Q2
+```
+執行 `approve` 前，工具會自動將目前的 `data/bible_story_finder.db` 備份至 `data/backups/bible_story_finder_<時間戳>.db`，再將該季所有 `draft` 轉為 `approved` 正式上線。
+
+### 3. 擴充新圖庫／影片來源（給開發者）
+1. 在 `app/connectors/` 新增繼承 `BaseConnector` 的類別（可參考 `church_scripture_stories.py`）。
+2. 若來源網站受版權保護、僅適合老師連回原站瀏覽，請務必設定 `is_downloadable=False` 與 `license_status="unverified"`，系統會自動以「外連預覽卡片」呈現、不開放批次下載。
+3. 於 `app/database/db.py`（`DEFAULT_SOURCES`）、`app/ui/main_window.py`、`main.py` 註冊新來源，並在 `tests/` 補上離線 mock 單元測試後執行 `python3 -m unittest discover -s tests -v` 確認全數通過。
+
+### 4. 建議的 Git 季度更新流程
+```bash
+git checkout main
+git checkout -b data/2027-q2-update
+# 完成 init / 編輯 / validate / 單元測試後提交
+git add data/quarters/2027_Q2
+git commit -m "data: 新增 2027 Q2 季度教材包（草稿）"
+# 審核通過後再合併回 main
 ```

@@ -117,7 +117,7 @@ class SearchEngine:
 
             for img in raw_items:
                 is_link_only_storybook = (
-                    img.source_id == "freebibleimages"
+                    img.source_id in {"freebibleimages", "church_scripture_stories"}
                     and not img.is_downloadable
                     and img.license_status == "unverified"
                 )
@@ -146,11 +146,11 @@ class SearchEngine:
             remaining = merged[verify_top_n:]
             need_check = [
                 img for img in to_verify
-                if not (img.source_id == "freebibleimages" and not img.is_downloadable)
+                if not (img.source_id in {"freebibleimages", "church_scripture_stories"} and not img.is_downloadable)
             ]
             link_only = [
                 img for img in to_verify
-                if (img.source_id == "freebibleimages" and not img.is_downloadable)
+                if (img.source_id in {"freebibleimages", "church_scripture_stories"} and not img.is_downloadable)
             ]
             audit_results = self._license_engine.verify_batch(need_check)
             kept: list[ImageResult] = list(link_only)
