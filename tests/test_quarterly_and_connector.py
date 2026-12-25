@@ -142,5 +142,88 @@ class TestChurchScriptureStoriesConnector(unittest.TestCase):
         self.assertIn("61-paul-compares-church-to-the-body-of-christ", matched[0])
 
 
+class TestQuarterPackToolCLI(unittest.TestCase):
+    def test_init_validate_import_and_approve_workflow(self) -> None:
+        from scripts import quarter_pack_tool as qtool
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            quarters_dir = tmp / "quarters"
+            quarters_dir.mkdir()
+            db_path = tmp / "workflow.db"
+            backups_dir = tmp / "backups"
+
+            # Prepare DB with core seed
+            db = Database(db_path)
+            db.initialize()
+            db.seed_from_json(activities_path=ACTIVITIES_JSON_PATH, quarters_dir=None)
+            base_count = len(ActivityRepository(db.conn).list_activities())
+            db.close()
+
+            # 1. init from template
+            pack_dir = qtool.init_pack(
+                "2027_Q3",
+                title="2027 Q3 測試季",
+                date_range="2027-07-04 ~ 2027-09-26",
+                quarters_dir=quarters_dir,
+            )
+            self.assertTrue((pack_dir / "manifest.json").is_file())
+
+            # 2. write one valid activity into the new quarter pack
+            (pack_dir / "activities.json").write_text(
+                json.dumps(
+                    [
+                        {
+                            "id": "q27q3_act_01",
+                            "title_zh": "CLI 測試活動",
+                            "activity_type": "sensory",
+                            "story_ids": ["ot_01"],
+                            "themes": ["創造", "感謝"],
+                            "age_groups": ["3-4", "5-6"],
+                            "duration_minutes": 10,
+                            "min_kids": 2,
+                            "max_kids": 12,
+                            "prep_minutes": 5,
+                            "prep_difficulty": "低",
+                            "energy_level": "動態",
+                            "parent_participation": "可選",
+                            "solo_child_alternative": "一對一互動",
+                            "materials": [{"name": "色卡", "quantity": "1組", "advance_prep": False}],
+                            "steps": ["孩子挑選色卡並跳到對應顏色地墊，全班一起拍手歡呼。"],
+                            "safety_notes": "留意跑跳空間。",
+                            "engagement_indicators": ["即時回饋", "身體參與", "有選擇權"],
+                        }
+                    ],
+                    ensure_ascii=False,
+                ),
+                encoding="utf-8",
+            )
+
+            # 3. validate passes
+            errors = qtool.validate_pack("2027_Q3", quarters_dir=quarters_dir)
+            self.assertEqual(errors, [])
+
+            # 4. import as draft -> approved count unchanged
+            imported = qtool.import_pack("2027_Q3", db_path=db_path, quarters_dir=quarters_dir)
+            self.assertEqual(imported["activities"], 1)
+
+            db = Database(db_path)
+            self.assertEqual(len(ActivityRepository(db.conn).list_activities()), base_count)
+            db.close()
+
+            # 5. approve -> creates backup and promotes draft to approved
+            backup_path, promoted = qtool.approve_pack(
+                "2027_Q3", db_path=db_path, backups_dir=backups_dir
+            )
+            self.assertIsNotNone(backup_path)
+            assert backup_path is not None
+            self.assertTrue(backup_path.is_file())
+            self.assertEqual(promoted["activities"], 1)
+
+            db = Database(db_path)
+            self.assertEqual(len(ActivityRepository(db.conn).list_activities()), base_count + 1)
+            db.close()
+
+
 if __name__ == "__main__":
     unittest.main()
